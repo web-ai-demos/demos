@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AlexPrintStudio — Graphic Tees, Web Templates &amp; Tech Buying Guides</title>
+    <link>https://web-ai-demos.github.io/demos/</link>
+    <atom:link href="https://web-ai-demos.github.io/demos/pinterest_feed.xml" rel="self" type="application/rss+xml" />
+    <description>Automated catalog of original graphic apparel, HTML5 Tailwind bundles, and curated buying guides.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 04 Dec 2026 20:00:01 +0000</lastBuildDate>
+    <item>
+      <title>Funny Software Developer Coffee Programmer Shirt | Cool Graphic Tee Gift</title>
+      <link>https://web-ai-demos.github.io/demos/pin/pin_pod_funny_software_developer_coffee_17963413/</link>
+      <guid isPermaLink="false">pin_pod_funny_software_developer_coffee_17963413</guid>
+      <pubDate>Fri, 04 Dec 2026 19:59:58 +0000</pubDate>
+      <description>Looking for the best Funny Software Developer Coffee Programmer Shirt? Printed on soft unisex t-shirts, hoodies, stickers, and mugs (S-5XL, worldwide shipping). #SoftwareDeveloper #ProgrammerGift #CodingShirt</description>
+      <enclosure url="https://web-ai-demos.github.io/demos/pins/pin_pod_funny_software_developer_coffee__1796341375.png" length="151237" type="image/png" />
+      <media:content url="https://web-ai-demos.github.io/demos/pins/pin_pod_funny_software_developer_coffee__1796341375.png" medium="image" type="image/png" width="1000" height="1500" />
+    </item>
+  </channel>
+</rss>
