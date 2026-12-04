@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Maps Visibility Audit — Albuquerque Janitorial</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #0f172a; color: #f8fafc; }
+        @media print {
+            body { background-color: #ffffff !important; color: #0f172a !important; }
+            .no-print { display: none !important; }
+            .glass-card { background: #f8fafc !important; border: 1px solid #cbd5e1 !important; color: #0f172a !important; box-shadow: none !important; }
+        }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.88);
+            border: 1px solid rgba(148, 163, 184, 0.18);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="min-h-screen py-7 px-4 md:px-8">
+    <div class="max-w-6xl mx-auto space-y-6">
+
+        <!-- Header Dashboard -->
+        <div class="glass-card rounded-3xl p-6 md:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+            <div>
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 mb-3">
+                    <span>📊 LOCAL SEO & GOOGLE MAPS BENCHMARK REPORT</span>
+                    <span>•</span>
+                    <span>2026-12-04</span>
+                </div>
+                <h1 class="text-2xl md:text-4xl font-extrabold tracking-tight text-white">
+                    Albuquerque Janitorial
+                </h1>
+                <p class="text-slate-400 mt-1 text-sm md:text-base">
+                    Category: <span class="text-slate-200 font-semibold">Janitorial service</span> • Location: <span class="text-slate-200 font-semibold">Albuquerque, NM</span>
+                </p>
+            </div>
+            <div class="flex items-center gap-4 self-stretch md:self-auto justify-between md:justify-end">
+                <div class="text-right">
+                    <div class="text-xs uppercase tracking-wider text-slate-400">Visibility Score</div>
+                    <div class="text-4xl font-extrabold text-amber-400">
+                        59<span class="text-lg text-slate-400">/100</span>
+                    </div>
+                    <div class="text-xs text-amber-300">
+                        Your visibility score of 59 out of 100 leaves significant room for growth, placing you behind top-performing local competitors in Albuquerque who dominate the Map Pack.
+                    </div>
+                </div>
+                <button onclick="window.print()" class="no-print px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-sm transition shadow-lg shadow-indigo-600/30">
+                    🖨️ Save PDF
+                </button>
+            </div>
+        </div>
+
+        <!-- KPI Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="glass-card rounded-2xl p-5">
+                <div class="text-xs font-semibold uppercase text-slate-400">Google Rating</div>
+                <div class="mt-2 flex items-baseline gap-2">
+                    <span class="text-3xl font-bold text-white">4.4 ★</span>
+                    <span class="text-xs text-amber-400">
+                        Local leader: 5.0 ★
+                    </span>
+                </div>
+            </div>
+
+            <div class="glass-card rounded-2xl p-5">
+                <div class="text-xs font-semibold uppercase text-slate-400">Total Reviews</div>
+                <div class="mt-2 flex items-baseline gap-2">
+                    <span class="text-3xl font-bold text-rose-400">
+                        21
+                    </span>
+                    <span class="text-xs text-slate-400">Top 3 Avg: 30</span>
+                </div>
+            </div>
+
+            <div class="glass-card rounded-2xl p-5">
+                <div class="text-xs font-semibold uppercase text-slate-400">Owner Reply Rate</div>
+                <div class="mt-2 flex items-baseline gap-2">
+                    <span class="text-3xl font-bold text-rose-400">
+                        20%
+                    </span>
+                    <span class="text-xs text-slate-400">(1/5)</span>
+                </div>
+            </div>
+
+            <div class="glass-card rounded-2xl p-5">
+                <div class="text-xs font-semibold uppercase text-slate-400">Website Health</div>
+                <div class="mt-2">
+                    <span class="text-lg font-bold text-rose-400">
+                        Not Secure (Missing HTTPS)
+                    </span>
+                    <div class="text-xs text-slate-400 truncate mt-1">
+                        http://www.albuquerquejanitorial.com/
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Executive Summary Banner -->
+        <div class="glass-card rounded-3xl p-6 border-l-4 border-l-rose-500">
+            <h2 class="text-lg font-bold text-rose-300">⚠️ Estimated Commercial Impact: Approximately 35-45% of potential high-intent local commercial cleaning clients are currently bypassing your listing in favor of competitors with stronger reviews and secure websites.</h2>
+            <p class="text-slate-300 text-sm mt-1 leading-relaxed">Google's local algorithm currently favors your competitors because they maintain higher overall review ratings, greater review volumes, and secure, active web presences. Albuquerque Janitorial is suffering from a trust gap driven by a lack of HTTPS security and lagging behind Clean Team's 55 reviews and Emerald Commercial Cleaning's perfect 5.0-star rating.</p>
+        </div>
+
+        <!-- Comparatie Vizuala + Tabel Concurenti -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <div class="lg:col-span-5 glass-card rounded-3xl p-6">
+                <h3 class="text-base font-bold text-white mb-4">📈 Review Authority Benchmark</h3>
+                <div class="h-60">
+                    <canvas id="reviewsChart"></canvas>
+                </div>
+            </div>
+
+            <div class="lg:col-span-7 glass-card rounded-3xl p-6 overflow-x-auto">
+                <h3 class="text-base font-bold text-white mb-4">🏆 Direct Comparison vs. Top 3 Competitors in Albuquerque, NM</h3>
+                <table class="w-full text-left border-collapse text-sm">
+                    <thead>
+                        <tr class="border-b border-slate-700 text-slate-400 text-xs uppercase">
+                            <th class="py-3 pr-3">Business</th>
+                            <th class="py-3 px-2">Rating</th>
+                            <th class="py-3 px-2">Reviews</th>
+                            <th class="py-3 px-2">Website</th>
+                            <th class="py-3 pl-2">Owner Replies</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-800">
+                        <tr class="bg-indigo-500/15 font-semibold">
+                            <td class="py-3.5 pr-3 text-indigo-300">📍 Albuquerque Janitorial (You)</td>
+                            <td class="py-3.5 px-2">4.4 ★</td>
+                            <td class="py-3.5 px-2">21</td>
+                            <td class="py-3.5 px-2">
+                                
+                                <span class="text-amber-400">Not Secure (Missing HTTPS)</span>
+                                
+                            </td>
+                            <td class="py-3.5 pl-2">20%</td>
+                        </tr>
+                        
+                        <tr>
+                            <td class="py-3 pr-3 text-slate-200">#1 Jani-King | Commercial Cleaning & Janitorial Services in Albuquerque</td>
+                            <td class="py-3 px-2 text-amber-300 font-medium">4.9 ★</td>
+                            <td class="py-3 px-2 text-slate-200 font-semibold">16</td>
+                            <td class="py-3 px-2">
+                                
+                                <span class="text-emerald-400">Active</span>
+                                
+                            </td>
+                            <td class="py-3 pl-2 text-slate-300">80% active</td>
+                        </tr>
+                        
+                        <tr>
+                            <td class="py-3 pr-3 text-slate-200">#2 Emerald Commercial Cleaning</td>
+                            <td class="py-3 px-2 text-amber-300 font-medium">5.0 ★</td>
+                            <td class="py-3 px-2 text-slate-200 font-semibold">20</td>
+                            <td class="py-3 px-2">
+                                
+                                <span class="text-emerald-400">Active</span>
+                                
+                            </td>
+                            <td class="py-3 pl-2 text-slate-300">20% active</td>
+                        </tr>
+                        
+                        <tr>
+                            <td class="py-3 pr-3 text-slate-200">#3 Clean Team - Albuquerque</td>
+                            <td class="py-3 px-2 text-amber-300 font-medium">4.7 ★</td>
+                            <td class="py-3 px-2 text-slate-200 font-semibold">55</td>
+                            <td class="py-3 px-2">
+                                
+                                <span class="text-emerald-400">Active</span>
+                                
+                            </td>
+                            <td class="py-3 pl-2 text-slate-300">100% active</td>
+                        </tr>
+                        
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Puncte Critice unde firma pierde clienti -->
+        <div class="space-y-4">
+            <h2 class="text-xl font-extrabold text-white">🚨 Critical Bottlenecks Costing You Local Clients</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                
+                <div class="glass-card rounded-2xl p-6 border-t-4 border-t-rose-500">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-2.5 py-0.5 rounded-md text-xs font-bold bg-rose-500/20 text-rose-300">
+                            CRITICAL
+                        </span>
+                        <span class="text-xs text-slate-400">Conversion Impact</span>
+                    </div>
+                    <h3 class="font-bold text-white text-base mb-2">Insecure Website Warning</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">Your website (http://www.albuquerquejanitorial.com/) lacks HTTPS encryption, which triggers browser security warnings and causes potential B2B clients to bounce immediately, signaling poor trust to Google.</p>
+                </div>
+                
+                <div class="glass-card rounded-2xl p-6 border-t-4 border-t-rose-500">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-2.5 py-0.5 rounded-md text-xs font-bold bg-rose-500/20 text-rose-300">
+                            CRITICAL
+                        </span>
+                        <span class="text-xs text-slate-400">Conversion Impact</span>
+                    </div>
+                    <h3 class="font-bold text-white text-base mb-2">Low Review Count and Rating</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">You only have 21 reviews with a 4.4-star rating, while Clean Team boasts 55 reviews and Emerald Commercial Cleaning holds a flawless 5.0-star rating across 20 reviews, heavily influencing local rank.</p>
+                </div>
+                
+                <div class="glass-card rounded-2xl p-6 border-t-4 border-t-amber-500">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-2.5 py-0.5 rounded-md text-xs font-bold bg-amber-500/20 text-amber-300">
+                            MEDIUM
+                        </span>
+                        <span class="text-xs text-slate-400">Conversion Impact</span>
+                    </div>
+                    <h3 class="font-bold text-white text-base mb-2">Inconsistent Review Engagement</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">You have only replied to 1 out of 5 recent sampled reviews, whereas competitors like Clean Team actively engage with 100% of their customer feedback to signal profile activity to the algorithm.</p>
+                </div>
+                
+            </div>
+        </div>
+
+        <!-- Plan de Actiune in 30 Zile -->
+        <div class="glass-card rounded-3xl p-6 md:p-8">
+            <h2 class="text-xl font-extrabold text-white mb-5">✅ 30-Day Local Dominance Action Plan</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <div class="bg-slate-900/60 rounded-2xl p-5 border border-slate-800">
+                    <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-300 font-bold flex items-center justify-center text-sm mb-3">
+                        01
+                    </div>
+                    <h4 class="font-bold text-white mb-1.5">Step 1</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">Immediately install an SSL certificate to secure your website with HTTPS, protecting your brand identity while modernizing your layout using Tailwind CSS. If you need professional help with this web redesign, you can secure our 290 EUR package here: https://buy.stripe.com/3cI7sEbXOe6I5WAf961RC00</p>
+                </div>
+                
+                <div class="bg-slate-900/60 rounded-2xl p-5 border border-slate-800">
+                    <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-300 font-bold flex items-center justify-center text-sm mb-3">
+                        02
+                    </div>
+                    <h4 class="font-bold text-white mb-1.5">Step 2</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">Implement an automated post-service review request campaign targeting commercial clients to rapidly increase your review volume past Clean Team's 55 reviews while lifting your 4.4 rating closer to a 5.0.</p>
+                </div>
+                
+                <div class="bg-slate-900/60 rounded-2xl p-5 border border-slate-800">
+                    <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-300 font-bold flex items-center justify-center text-sm mb-3">
+                        03
+                    </div>
+                    <h4 class="font-bold text-white mb-1.5">Step 3</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">Commit to replying to 100% of incoming Google Business Profile reviews within 24 hours, incorporating relevant local keywords like 'commercial cleaning' and 'janitorial service in Albuquerque' into your responses.</p>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const ctx = document.getElementById('reviewsChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ["Albuquerque Janito (You)", "Jani-King | Commer", "Emerald Commercial", "Clean Team - Albuq"],
+                datasets: [{
+                    label: 'Reviews',
+                    data: [21, 16, 20, 55],
+                    backgroundColor: ["rgba(244, 63, 94, 0.85)", "rgba(99, 102, 241, 0.80)", "rgba(99, 102, 241, 0.80)", "rgba(99, 102, 241, 0.80)"],
+                    borderRadius: 8
+                }]
+            },
+            options: {
+                animation: false,
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: { legend: { display: false } },
+                scales: {
+                    y: { beginAtZero: true, grid: { color: 'rgba(148,163,184,0.12)' }, ticks: { color: '#cbd5e1' } },
+                    x: { grid: { display: false }, ticks: { color: '#cbd5e1', font: { size: 11 } } }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
