@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House of Waterproofing | Premium Waterproofing & Building Materials in Belo Horizonte</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            850: '#0f291e',
+                            900: '#0a1d14',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- Sticky Glassmorphism Navbar -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200/80 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="#" class="flex items-center gap-3 group">
+                <img src="data:image/png;base64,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" alt="House of Waterproofing" class="h-10 md:h-12 w-auto object-contain max-w-[200px]" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1541888946425-d0fbb18fef7b?auto=format&fit=crop&w=150&q=80';" />
+                <div class="flex flex-col">
+                    <span class="font-extrabold text-lg md:text-xl tracking-tight text-brand-900 leading-none group-hover:text-brand-600 transition">House of</span>
+                    <span class="font-bold text-xs tracking-widest text-brand-600 uppercase mt-0.5">Waterproofing</span>
+                </div>
+            </a>
+
+            <!-- Navigation Links (Desktop) -->
+            <nav class="hidden lg:flex items-center gap-8 text-sm font-semibold text-slate-600">
+                <a href="#services" class="hover:text-brand-600 transition">Products & Services</a>
+                <a href="#why-us" class="hover:text-brand-600 transition">Why Us</a>
+                <a href="#reviews" class="hover:text-brand-600 transition">Reviews</a>
+                <a href="#faq" class="hover:text-brand-600 transition">FAQ</a>
+                <a href="#contact" class="hover:text-brand-600 transition">Contact</a>
+            </nav>
+
+            <!-- CTA Actions -->
+            <div class="flex items-center gap-3">
+                <a href="tel:+553134116171" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-brand-500/30 text-brand-700 font-semibold text-sm hover:bg-brand-50 transition">
+                    <i class="fa-solid fa-phone text-brand-600"></i>
+                    <span>(31) 3411-6171</span>
+                </a>
+                <a href="https://wa.me/553134116171" target="_blank" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm shadow-lg shadow-brand-600/20 transition transform hover:-translate-y-0.5">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Quick Quote</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 md:pt-40 md:pb-32 overflow-hidden bg-gradient-to-b from-brand-50/50 via-white to-white">
+        <!-- Decorative background elements -->
+        <div class="absolute top-0 right-0 -z-10 w-1/2 h-full bg-gradient-to-bl from-brand-100/40 to-transparent rounded-bl-full blur-3xl"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                
+                <!-- Left Column (Copy) -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <!-- Google Rating Badge -->
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 shadow-sm mx-auto lg:mx-0">
+                        <div class="flex text-amber-400 text-xs gap-0.5">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <span class="text-xs font-bold text-slate-700">4.3★ Rating <span class="text-slate-400 font-normal">| 459+ Verified Reviews in Belo Horizonte</span></span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight leading-[1.1]">
+                        Minas Gerais' Largest <span class="text-brand-600">Waterproofing</span> Specialist Since 1986.
+                    </h1>
+
+                    <p class="text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Protect your home or commercial building against leaks, structural moisture, and roof degradation. Founded by Civil Engineers in Belo Horizonte, offering premium products and expert contracting.
+                    </p>
+
+                    <!-- CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="https://wa.me/553134116171" target="_blank" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-base shadow-xl shadow-brand-600/25 transition transform hover:-translate-y-0.5">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span>Chat on WhatsApp</span>
+                        </a>
+                        <a href="#contact" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl bg-white border-2 border-slate-200 hover:border-brand-600 text-slate-700 font-bold text-base transition">
+                            <i class="fa-solid fa-calculator text-brand-600"></i>
+                            <span>Request Estimate</span>
+                        </a>
+                    </div>
+
+                    <!-- Trust indicators list -->
+                    <div class="grid grid-cols-3 gap-4 pt-8 border-t border-slate-100 max-w-lg mx-auto lg:mx-0">
+                        <div class="flex flex-col">
+                            <span class="text-2xl font-black text-slate-900">38+</span>
+                            <span class="text-xs text-slate-500 font-medium">Years of Experience</span>
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="text-2xl font-black text-slate-900">100%</span>
+                            <span class="text-xs text-slate-500 font-medium">Engineered Solutions</span>
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="text-2xl font-black text-slate-900">Ample</span>
+                            <span class="text-xs text-slate-500 font-medium">Parking at Store</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column (Visual Card & Highlights) -->
+                <div class="lg:col-span-5">
+                    <div class="relative mx-auto max-w-md lg:max-w-none">
+                        <!-- Main Card -->
+                        <div class="bg-brand-850 rounded-3xl p-8 text-white shadow-2xl relative overflow-hidden">
+                            <div class="absolute -right-10 -bottom-10 w-48 h-48 bg-brand-600/20 rounded-full blur-2xl"></div>
+                            
+                            <div class="relative z-10 space-y-6">
+                                <div class="inline-flex p-3 bg-white/10 rounded-2xl text-brand-400">
+                                    <i class="fa-solid fa-shield-halved text-3xl"></i>
+                                };
+                                <h3 class="text-2xl font-bold">Visit Our Store in Caiçara</h3>
+                                <p class="text-slate-300 text-sm leading-relaxed">
+                                    Come explore the region's largest inventory of membranes, sealants, coatings, and heavy waterproofing supplies with expert technical support on-site.
+                                </p>
+
+                                <div class="space-y-3 pt-2 text-sm text-slate-200">
+                                    <div class="flex items-start gap-3">
+                                        <i class="fa-solid fa-location-dot text-brand-400 mt-1"></i>
+                                        <span>R. Magnólia, 637 - Caiçaras, Belo Horizonte - MG</span>
+                                    </div>
+                                    <div class="flex items-center gap-3">
+                                        <i class="fa-solid fa-car text-brand-400"></i>
+                                        <span>Ample Parking Space Available</span>
+                                    </div>
+                                    <div class="flex items-center gap-3">
+                                        <i class="fa-solid fa-clock text-brand-400"></i>
+                                        <span>Mon-Fri: 08:00 - 17:30 | Sat: 08:00 - 12:00</span>
+                                    </div>
+                                </div>
+
+                                <div class="pt-4">
+                                    <a href="https://maps.google.com/?q=R.+Magnólia,+637+-+Caiçaras,+Belo+Horizonte+-+MG" target="_blank" class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl bg-brand-600 hover:bg-brand-500 text-white font-bold text-sm transition shadow-lg">
+                                        <i class="fa-solid fa-map-location-dot"></i>
+                                        <span>Get Directions (Easy Access via Pedro II)</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid (`#services`) -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-brand-600 font-bold tracking-wider uppercase text-xs px-3 py-1 bg-brand-50 rounded-full">Our Products & Solutions</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Complete Waterproofing & Building Protection</h2>
+                <p class="text-slate-600 text-base">Whether you are building from scratch or fixing severe leaks, we provide industry-leading materials and professional guidance.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Service 1 -->
+                <div class="bg-slate-50 rounded-3xl p-8 border border-slate-100 hover:border-brand-500/50 hover:shadow-xl transition group">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-100 text-brand-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-brand-600 group-hover:text-white transition duration-300">
+                        <i class="fa-solid fa-house-chimney-crack"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Leaking Roof Slabs</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        Rainwater infiltration through concrete roof slabs is a leading cause of property damage. Prevent mold, structural decay, and interior stains with our heavy-duty membranes.
+                    </p>
+                    <a href="https://wa.me/553134116171" target="_blank" class="inline-flex items-center gap-2 text-brand-600 font-bold text-sm group-hover:text-brand-700">
+                        <span>Get Slab Solutions</span>
+                        <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition"></i>
+                    </a>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-slate-50 rounded-3xl p-8 border border-slate-100 hover:border-brand-500/50 hover:shadow-xl transition group">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-100 text-brand-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-brand-600 group-hover:text-white transition duration-300">
+                        <i class="fa-solid fa-building"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Facade Waterproofing</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        Rain driven by wind constantly attacks building exterior walls. Our specialized facade treatments block moisture absorption while letting structures breathe properly.
+                    </p>
+                    <a href="https://wa.me/553134116171" target="_blank" class="inline-flex items-center gap-2 text-brand-600 font-bold text-sm group-hover:text-brand-700">
+                        <span>Protect Your Facade</span>
+                        <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition"></i>
+                    </a>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-slate-50 rounded-3xl p-8 border border-slate-100 hover:border-brand-500/50 hover:shadow-xl transition group">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-100 text-brand-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-brand-600 group-hover:text-white transition duration-300">
+                        <i class="fa-solid fa-droplet-slash"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Basement & Foundation Sealing</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        Stop rising damp and groundwater pressure before it compromises your foundation. We supply crystalline waterproofing and crystal-growth additives.
+                    </p>
+                    <a href="https://wa.me/553134116171" target="_blank" class="inline-flex items-center gap-2 text-brand-600 font-bold text-sm group-hover:text-brand-700">
+                        <span>Explore Foundations</span>
+                        <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition"></i>
+                    </a>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-slate-50 rounded-3xl p-8 border border-slate-100 hover:border-brand-500/50 hover:shadow-xl transition group">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-100 text-brand-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-brand-600 group-hover:text-white transition duration-300">
+                        <i class="fa-solid fa-water-ladder"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Swimming Pools & Reservoirs</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        High-performance flexible membranes and elastic coatings designed to withstand continuous water pressure and chemical treatment in pools and water tanks.
+                    </p>
+                    <a href="https://wa.me/553134116171" target="_blank" class="inline-flex items-center gap-2 text-brand-600 font-bold text-sm group-hover:text-brand-700">
+                        <span>Secure Pools & Tanks</span>
+                        <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition"></i>
+                    </a>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-slate-50 rounded-3xl p-8 border border-slate-100 hover:border-brand-500/50 hover:shadow-xl transition group">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-100 text-brand-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-brand-600 group-hover:text-white transition duration-300">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Polyurethane & Acrylic Membranes</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        Top-tier liquid-applied membranes that cure into seamless, highly elastic waterproofing barriers for balconies, terraces, and exposed decks.
+                    </p>
+                    <a href="https://wa.me/553134116171" target="_blank" class="inline-flex items-center gap-2 text-brand-600 font-bold text-sm group-hover:text-brand-700">
+                        <span>View Membranes</span>
+                        <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition"></i>
+                    </a>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-slate-50 rounded-3xl p-8 border border-slate-100 hover:border-brand-500/50 hover:shadow-xl transition group">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-100 text-brand-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-brand-600 group-hover:text-white transition duration-300">
+                        <i class="fa-solid fa-helmet-safety"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Engineering Technical Consulting</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        Leverage decades of civil engineering experience. Bring us your blueprint or leak problem, and our specialists will prescribe the exact system you need.
+                    </p>
+                    <a href="https://wa.me/553134116171" target="_blank" class="inline-flex items-center gap-2 text-brand-600 font-bold text-sm group-hover:text-brand-700">
+                        <span>Consult an Expert</span>
+                        <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us (`#why-us`) -->
+    <section id="why-us" class="py-20 bg-slate-900 text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#22c55e_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-brand-400 font-bold tracking-wider uppercase text-xs px-3 py-1 bg-brand-950 rounded-full">The House of Waterproofing Advantage</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Why Builders & Homeowners Trust Us</h2>
+                <p class="text-slate-400 text-base">We combine deep engineering heritage with unmatched product stock in Minas Gerais.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Pillar 1 -->
+                <div class="bg-slate-800/60 backdrop-blur border border-slate-700/60 rounded-3xl p-6 space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-brand-600/20 text-brand-400 flex items-center justify-center text-xl font-bold">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="text-lg font-bold">Founded by Engineers</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Established in 1986 by a Civil Engineer, ensuring professional guidance grounded in real structural science.
+                    </p>
+                </div>
+
+                <!-- Pillar 2 -->
+                <div class="bg-slate-800/60 backdrop-blur border border-slate-700/60 rounded-3xl p-6 space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-brand-600/20 text-brand-400 flex items-center justify-center text-xl font-bold">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+                    <h3 class="text-lg font-bold">MG's Largest Distributor</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        The biggest inventory and direct manufacturer partnerships in Minas Gerais for immediate product availability.
+                    </p>
+                </div>
+
+                <!-- Pillar 3 -->
+                <div class="bg-slate-800/60 backdrop-blur border border-slate-700/60 rounded-3xl p-6 space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-brand-600/20 text-brand-400 flex items-center justify-center text-xl font-bold">
+                        <i class="fa-solid fa-handshake-angle"></i>
+                    </div>
+                    <h3 class="text-lg font-bold">Transparent Pricing</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Honest, straightforward quotations tailored to your exact project scope with zero hidden costs.
+                    </p>
+                </div>
+
+                <!-- Pillar 4 -->
+                <div class="bg-slate-800/60 backdrop-blur border border-slate-700/60 rounded-3xl p-6 space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-brand-600/20 text-brand-400 flex items-center justify-center text-xl font-bold">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+                    <h3 class="text-lg font-bold">Fast Scheduling & Delivery</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Convenient store location at Caiçaras with ample parking and rapid fulfillment for urgent construction timelines.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Trust & Reviews (`#reviews`) -->
+    <section id="reviews" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <span class="text-brand-600 font-bold tracking-wider uppercase text-xs px-3 py-1 bg-brand-50 rounded-full">Customer Feedback</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Trusted by 459+ Clients in Belo Horizonte</h2>
+                    <p class="text-slate-600 text-base">See what engineers, contractors, and homeowners have to say about our store and waterproofing solutions.</p>
+                </div>
+                <div class="flex items-center gap-3 bg-white p-4 rounded-2xl border border-slate-200 shadow-sm">
+                    <div class="text-amber-400 text-2xl flex gap-1">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div>
+                        <div class="font-extrabold text-slate-900 text-lg">4.3 / 5.0</div>
+                        <div class="text-xs text-slate-500 font-medium">Google Maps Verified</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                
+                <!-- Review 1 -->
+                <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="flex text-amber-400 text-sm gap-0.5">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-700 text-sm italic leading-relaxed">
+                            "The absolute best store for waterproofing in BH. They helped me solve a recurring roof slab leak that two other contractors failed to fix. Excellent technical advice!"
+                        </p>
+                    </div>
+                    <div class="pt-6 mt-6 border-t border-slate-100 flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-brand-100 text-brand-700 font-bold flex items-center justify-center">
+                            MR
+                        </div>
+                        <div>
+                            <div class="font-bold text-slate-900 text-sm">Marcos R.</div>
+                            <div class="text-xs text-slate-500">Homeowner in Pampulha</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="flex text-amber-400 text-sm gap-0.5">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-700 text-sm italic leading-relaxed">
+                            "As a civil engineer, Casa do Impermeabilizante is my go-to supplier for all commercial projects. Huge stock, fair prices, and very easy parking at Rua Magnólia."
+                        </p>
+                    </div>
+                    <div class="pt-6 mt-6 border-t border-slate-100 flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-brand-100 text-brand-700 font-bold flex items-center justify-center">
+                            CS
+                        </div>
+                        <div>
+                            <div class="font-bold text-slate-900 text-sm">Carlos S.</div>
+                            <div class="text-xs text-slate-500">Civil Engineer & Contractor</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="flex text-amber-400 text-sm gap-0.5">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <p class="text-slate-700 text-sm italic leading-relaxed">
+                            "Great customer service! They took the time to explain the difference between acrylic and polyurethane coatings for my balcony. Quick WhatsApp response too."
+                        </p>
+                    </div>
+                    <div class="pt-6 mt-6 border-t border-slate-100 flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-brand-100 text-brand-700 font-bold flex items-center justify-center">
+                            AF
+                        </div>
+                        <div>
+                            <div class="font-bold text-slate-900 text-sm">Ana Fernanda L.</div>
+                            <div class="text-xs text-slate-500">Property Manager</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive FAQ (`#faq`) -->
+    <section id="faq" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-4">
+                <span class="text-brand-600 font-bold tracking-wider uppercase text-xs px-3 py-1 bg-brand-50 rounded-full">Got Questions?</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Frequently Asked Questions</h2>
+                <p class="text-slate-600 text-base">Everything you need to know about our products, store visits, and waterproofing solutions.</p>
+            </div>
+
+            <div class="space-y-4">
+                
+                <!-- FAQ 1 -->
+                <details class="group bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden transition">
+                    <summary class="flex items-center justify-between p-6 cursor-pointer font-bold text-slate-900 text-lg select-none">
+                        <span>Where is the store located and is there parking?</span>
+                        <span class="w-8 h-8 rounded-full bg-white flex items-center justify-center text-brand-600 shadow-sm group-open:rotate-180 transition duration-300">
+                            <i class="fa-solid fa-chevron-down text-sm"></i>
+                        </span>
+                    </summary>
+                    <div class="px-6 pb-6 text-slate-600 text-sm leading-relaxed border-t border-slate-200/60 pt-4">
+                        We are located at <strong>R. Magnólia, 637 - Caiçaras, Belo Horizonte - MG, 31230-060</strong>. We feature an <strong>ample parking space</strong> right at the store for your convenience. Access is very straightforward: Av. Pedro II >> Av. Catalão >> 2nd street on the right.
+                    </div>
+                </details>
+
+                <!-- FAQ 2 -->
+                <details class="group bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden transition">
+                    <summary class="flex items-center justify-between p-6 cursor-pointer font-bold text-slate-900 text-lg select-none">
+                        <span>What are your operating hours?</span>
+                        <span class="w-8 h-8 rounded-full bg-white flex items-center justify-center text-brand-600 shadow-sm group-open:rotate-180 transition duration-300">
+                            <i class="fa-solid fa-chevron-down text-sm"></i>
+                        </span>
+                    </summary>
+                    <div class="px-6 pb-6 text-slate-600 text-sm leading-relaxed border-t border-slate-200/60 pt-4">
+                        Our store and customer service team are open from <strong>Monday to Friday, 08:00 to 17:30</strong>, and on <strong>Saturdays from 08:00 to 12:00</strong>.
+                    </div>
+                </details>
+
+                <!-- FAQ 3 -->
+                <details class="group bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden transition">
+                    <summary class="flex items-center justify-between p-6 cursor-pointer font-bold text-slate-900 text-lg select-none">
+                        <span>How can I get a quote for my leaking roof slab or facade?</span>
+                        <span class="w-8 h-8 rounded-full bg-white flex items-center justify-center text-brand-600 shadow-sm group-open:rotate-180 transition duration-300">
+                            <i class="fa-solid fa-chevron-down text-sm"></i>
+                        </span>
+                    </summary>
+                    <div class="px-6 pb-6 text-slate-600 text-sm leading-relaxed border-t border-slate-200/60 pt-4">
+                        You can quickly reach out via WhatsApp at <strong>+55 31 3411-6171</strong>, fill out our quick appointment form on this page, or email <strong>comercial@casadoimpermeabilizante.com.br</strong> with details or photos of your project.
+                    </div>
+                </details>
+
+                <!-- FAQ 4 -->
+                <details class="group bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden transition">
+                    <summary class="flex items-center justify-between p-6 cursor-pointer font-bold text-slate-900 text-lg select-none">
+                        <span>Do you offer web redesign packages or digital consulting?</span>
+                        <span class="w-8 h-8 rounded-full bg-white flex items-center justify-center text-brand-600 shadow-sm group-open:rotate-180 transition duration-300">
+                            <i class="fa-solid fa-chevron-down text-sm"></i>
+                        </span>
+                    </summary>
+                    <div class="px-6 pb-6 text-slate-600 text-sm leading-relaxed border-t border-slate-200/60 pt-4">
+                        Yes! For businesses looking for high-converting web redesign services like this agency-grade landing page, we offer our complete Web Redesign package for 290 EUR. You can securely purchase or inquire about the Web Redesign package directly via our secure Stripe checkout link: <a href="https://buy.stripe.com/3cI7sEbXOe6I5WAf961RC00" target="_blank" class="text-brand-600 font-bold underline hover:text-brand-700">https://buy.stripe.com/3cI7sEbXOe6I5WAf961RC00</a>.
+                    </div>
+                </details>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Location (`#contact`) -->
+    <section id="contact" class="py-20 bg-slate-900 text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left: Info & Map Direction -->
+                <div class="lg:col-span-6 space-y-8">
+                    <div class="space-y-4">
+                        <span class="text-brand-400 font-bold tracking-wider uppercase text-xs px-3 py-1 bg-brand-950 rounded-full">Get In Touch</span>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Visit Our Store or Request an Estimate</h2>
+                        <p class="text-slate-400 text-base leading-relaxed">
+                            Have questions about waterproofing materials or need expert engineering guidance? Our team in Belo Horizonte is ready to assist you.
+                        </p>
+                    </div>
+
+                    <div class="space-y-6 text-slate-300 text-sm">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-brand-600/20 text-brand-400 flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <strong class="text-white block text-base mb-1">Store Address</strong>
+                                R. Magnólia, 637 - Caiçaras, Belo Horizonte - MG, 31230-060, Brazil
+                                <div class="text-brand-400 text-xs mt-1 font-semibold">How to get here: Av. Pedro II &gt;&gt; Av. Catalão &gt;&gt; 2nd street on the right</div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-brand-600/20 text-brand-400 flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <strong class="text-white block text-base mb-1">Phone Numbers</strong>
+                                <a href="tel:+553134116171" class="hover:text-brand-400 transition">+55 (31) 3411-6171</a> | 
+                                <a href="tel:+553134116666" class="hover:text-brand-400 transition">(31) 3411-6666</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-brand-600/20 text-brand-400 flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <strong class="text-white block text-base mb-1">Official Email</strong>
+                                <a href="mailto:comercial@casadoimpermeabilizante.com.br" class="hover:text-brand-400 transition">comercial@casadoimpermeabilizante.com.br</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <a href="https://maps.google.com/?q=R.+Magnólia,+637+-+Caiçaras,+Belo+Horizonte+-+MG" target="_blank" class="inline-flex items-center gap-3 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-sm transition border border-white/10">
+                            <i class="fa-solid fa-map-location-dot text-brand-400"></i>
+                            <span>Open in Google Maps</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right: Interactive Appointment Form -->
+                <div class="lg:col-span-6">
+                    <div class="bg-white text-slate-900 rounded-3xl p-8 sm:p-10 shadow-2xl relative">
+                        <h3 class="text-2xl font-extrabold mb-2">Request Quick Appointment</h3>
+                        <p class="text-slate-500 text-sm mb-6">Fill out the form below and our commercial team will contact you promptly.</p>
+
+                        <form id="quoteForm" class="space-y-4" onsubmit="handleFormSubmit(event)">
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Your Full Name</label>
+                                <input type="text" required placeholder="e.g. John Silva" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-600 focus:outline-none text-sm transition">
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Phone / WhatsApp</label>
+                                    <input type="tel" required placeholder="(31) 99999-9999" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-600 focus:outline-none text-sm transition">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Service / Product Needed</label>
+                                    <select class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-600 focus:outline-none text-sm transition">
+                                        <option>Roof Slab Leakage</option>
+                                        <option>Facade Waterproofing</option>
+                                        <option>Basement / Foundation</option>
+                                        <option>Pools & Reservoirs</option>
+                                        <option>Store Product Inquiry</option>
+                                        <option>Web Redesign Package (290 EUR)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Project Details / Message</label>
+                                <textarea rows="3" required placeholder="Describe your waterproofing need or inquiry..." class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-600 focus:outline-none text-sm transition"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full py-4 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm shadow-lg shadow-brand-600/20 transition">
+                                Submit Request Now
+                            </button>
+
+                            <div id="formSuccess" class="hidden p-4 rounded-xl bg-brand-50 border border-brand-200 text-brand-800 text-center text-sm font-semibold">
+                                Thank you! Your request has been sent successfully. We will contact you shortly.
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Mobile CTA Button -->
+    <div class="fixed bottom-6 right-6 z-40 sm:hidden">
+        <a href="https://wa.me/553134116171" target="_blank" class="w-14 h-14 rounded-full bg-brand-600 hover:bg-brand-700 text-white flex items-center justify-center text-2xl shadow-2xl transition transform hover:scale-105">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Clean Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+            <div class="flex items-center gap-3">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQ8AAAA4CAYAAADjJ32fAAAABHNCSVQICAgIfAhkiAAAAAlwSFlzAAALEgAACxIB0t1+/AAAABZ0RVh0Q3JlYXRpb24gVGltZQAxMS8xNy8xNb3GOI0AAAAcdEVYdFNvZnR3YXJlAEFkb2JlIEZpcmV3b3JrcyBDUzbovLKMAAAgAElEQVR4nO2dd3hUxfrHvzOnbcumbHpCCQFj6ChIUVEEFOQqgoDYwQuBpSgg9u6Vi3qVYski6kX9WRAUu14vKCIKAUWK9JBCGunZZPtp8/tjd0NAFJQSvO7neXjInjPnnHfmzHnnnXfemSE4C2GMnd9QMcNm4npO07VDI5XGlaCsBCIDGMTmdBQEKmMIkGgI0UPA67UzPHJjflTH/yoiIWtbMQsRIvxPwhhr/pu0ohy/wF//fFvm3noP0VzjNXlnHJQaUEJw4mJq0EkcqCFboXrgfSTO2Y6oy1+WCKk7nXJHiPBX4axTHipjaXL5XQ9R74dTmOIG9EYQYgAjwu+8EwGBBqZ7ABoNQgUQ69Aav572t+g2/9h8WoSPEOEvxFmlPHyMtSM1T3+u1i3qzGluEGICAzv+hSeEDjAFGjE7Wdy9D0Wl3P7CKbpxhAh/SVoqD9qKcgAAAqVPdVfr3+xMdTdwShUHAFCASOCZK4Z6Nj7PmGfAKbx5hAh/aVpdebD6J1SiVIDCCJxSxXEYnUjg1XXwNNWs9uvs4tPykAgR/mK0uvIwt//CLVr6guOdOF3Kg+guiLHtsfGHXaZlLy9bxBgznJYHRYjwF6LVlYcYc/H6gzXJM8qqUmEwaQA0BF0xJ+OOCV/LwFQnBFMqWNzzWLniK+z8ect5ACLWR4QIJ0mrKw8A2O5/9bP38ybgi/UdYbDEwhClgJA66CyA36dECAAdTK8H0+pgEAiM7W5CY8wHuO+RL7BmzSrERMecplxEiPDXgm9tAQBg9MUo3yCMefT99/VHP924F9cOcWNAHxNMYiHgKQCoAOgMiipDV1QwRkAYADAwAhBKIAoiCM8AYgCiLgf4ziipuQTrPvPjnbf/geKiXejcpSs6ZHZwAFjfylmOEOFPT6sP1bZkz96Cvq/++7VXt+3Y18VqjUaSrRYjh/ZHWhsJ8K1HnM2PpHgKTogCCAu6SAiDPxANZ0NbNLgzoVIdm3Y24Ye8gygs2IWSg/tgsZjQo3sPnN+n94szpk2f0dr5jBDhz8pZFedxNIyxuDVfr7nt008+n1N+qC6lrKwGdbU1MEcZkJmZjZS0RBgkAyjHgekUDDK8Hi+KC4txqMIJTXdBU11Q5QDS09ORnJyMHj17Fo0bN+6T9u3a3dHa+YsQ4c/MWa08wjDGLAcKC/++4fvv+ns8nuG7d+9GYUEBz1HeFAgEoGkaNKaBgIDneRiMBpjNJjAdWkpKiqdjx45QFGXRqFGj9rRv3355a+cnQoT/Bf4UyuNYPHBvrmnC34c+UVNTA6fTCbfHA4DBZDbDFheHxKQkUJC327dvvw8ACCGuVhY5QoT/KVpVedQ1bLnQUn1vFrFc8oDX+y7hA7XgqAxAB9GMAA1AA4UGC6hkgsFylc6ca/6h2az1UvxXTYSQdWda5ggRIgRpFeVRu7l3lDHO9I6uNY7glUMgzAvGcSDMAAaCoPdTQ3D0mADgQIgH0BkAAbpgBeUywTgpjybcAc48dD5PyMdnSv4IESK0gvJw7RthIsrPGzji7UGYAkZEHA4E+7WoUoagIgmdZzoADwALGKGglotBowavEuPs157+HESIEAFoBeWh/WSIVQVSo1ELR046cjQovK47QbhkMD5tjanDqy8QvvNHp0TYENOmTbuDMdau5TFN05CamuZt377d/AkTJnhO5fNOhq+//vqGTz/9tI/X62WEkCIAuQ6HQ/sj97Lb7WMADACCFcVqtTpdLteTDodDPpUy/5lhjKW/9tprd65du5aZzWYAWOxwOA4e77rJkyencRx3JyEEAH4CsMrhcHhPs7inlDfeeEO84/Y7pIOHys5MkJie9i/GPJ/4RHmDRVHNCEV4/QFaTAemMYDuAZH3DVEq7hzCGt+IJdG3OE+FvCtXrnxy9erV93AcBwDw+/0ghECSJNTW1qC6ukoG8PipeNYpYhxjbCRjDKGKuQfAmj94r5Gapt3EcRwopaivr0cgEGgA8Pwpk/bPTypjbJau6+Hf5wK48uhE06dPt+q6fhvP81uff/75ddXV1bb4+PjZgiCE39MYANcAEKdMmTKNUrrf4XB8fsZy8Qf47rvvptx9z91PrF295syEp/OJM5pq6AO5RZWdYLD4wXHs1MyBIxwYpVCavoG7+qnXmHPDKZnwtm/fvtsIIWCMgVJa1K9fP71bt+5QVQWapoExZjwVzzmFTBIEYTHPN7cFv3cVpWaGDh36SO8+fXS/3w9ZlpGd3RmDBg2KxPQfyTZN0/onJCRoIQUiHiuRruspABYGAoFvHn/88XdXrlz55KjRo6GqajiJFQDeeOONZwVBWKjr+mdvvf32+DOSgxA5OTmr5syZU/jss88+a7fbj1tvNE0z1tTUWL/+6mvrGVEehBB9n3Pg0+9vvM77+iobAApDlAaOnrwGIYyCEgsE1TdS9y4f2uBhf2OMpZ3MPQ8ePNjIGEN0dHRgyhT7jJycnOuGDB1aEAgEwkm4kxb8FHLZZZfVZmRkVIiiGO6T/uGCHT16dGFTY9Nz4dYxJTX1nokTJzpOnbR/fggh8qRJk/anpKQwTdMAQDlWOofDsW/AgAGPcxyHzI6dxgmCMHzQoMEwGAzh96QBwM033/xUhw4dcimlSEpK7s8Ys52pvHAc187r9Wbs379/DgDpeOlFUTQkJSVDkgxnbm7LkJ6krrCk9qGlL3HPTnxoOW76WxUG91NhsMiQ3QS6zuOP13kCsDoQdcfsL1YXPmwmO2cBuOuPyhpuwRsbGyu7d+8aNiM/W7Bg4aqCggNZuq5XAQBjLNlutxtCJigAYFLOJM/5vc6vCf/Ozc1N3LFjh6llGkEQXM8991zzuqp2u719+G+z2Yy6htrqZa++9pt94erqanNubm5CWVkZBEFAQ0NDagszGgBw3nnn0X79+rVt6eQSRbFy8eLF/t+6988/7ygwm83QNA35+/c3AEjOyckxcuF+3HFwOBzFoXzFAohueU5VVSQmJmLevHnF4WM5OTmE47hm/5LZbEZBQUHVBx984Js5c2aKqqpHV2q/w+GofPHFF6MLCwtj3W43KP31djAQCCArKwv33HNPccvjLcs9hNPhcDgBgDHGvfzyy202bNgAo9GIpqYm3Hzzzbj88ssPUkpZSUmJUdO08Es12+329j6fDxdffAn+/veJxbt37xZXrVqVvHr16heio6Nrrhs/nlM1fZHL5WrpdNTtdjsdNGiQMnfu3Hf797/whi5du9ibXO4vp06durtlnQEAg8HAFi5ceBAA7rrrrhhVVWP8/sOvMlzuqq6ljx01WklOTT2WhexzOBxVofynA6CEEBBCPIQQEwD3rxYkAELIO/ZpM3a+/96KMzsxrkPb+AW6rpU9+bTlzqWf/nDBq+/9gDHDVYwZ7IQoeuH3iQD5Yw5VxiQojd/UXjWk7ZQv//PTTdu3b9/co0ePlScjL8dx/K7de41dOp/rA+CbM2f28MPPY/xLS5f+B0CP8DFd1/Gfz/9T89JLL42cMmXKxqeefuqCgwcPfgEgLnQNCCEIBAKVr7zyyqJOWee8+O47y1cwxoaHK1RTUxO6dO62W1bkEaIgFv+abEuWLJna0NDwDM/zYIyhpKQEoUoAMKYCwEUXXbRaUZTLWj7b7/fvWLp06cjJkyeXEkKO6VQ1mUyGUJcNLndTQ1VV/R5d1+t4no9uqYh+jTvuuOPZxYsXz2WMPUYImdnyHKUUTU1NmDVr1rxFixY9OGvWrKhAILAKwJCWZXDhhRf+vGrVqktzcnJWcBx30VEfUtNNN910mdVq7Q1gyfHkEQQBlZWVePTRR1+rqqrKcTgcit1uXwZgQsuyAVA6fvz4wcuXL89fs2bNNzt37rxIkqRwmeD777+Hy+XqCKCgurrayw4XxsWMsSJRFLF//z488MCDtwqCsJsx9oMgCNA0zTlm9KiZq1atusbpdPZgjD1CCKEAXAASsrOzK9977z05K+tcPjk5afWTTz35I0dpFWOspWxoampiubm5ubfddtuKRYsW/d+BAwfaCoLQnGbKlCmvv/TSSxMApNvi45cDaFbIYVEJIU673T7S4XB8q2naTgDRoTpk1nV99cuvvDJw186d1/v9/nPC12qahri4OPTq1eu96667bgOA/AkTbj3zU/Ip5Vbcd8/UKx5+4Pbnz79oqrzssz6Y9Gg7/JwPGCx/aICgGaYBFjOvVVZW4auvvhpyMvdSFAVJSckpbdu2nX6s81/+d/XYggMHeoTMVgDBD6OkpCRh9+7dKwGgvKz8vMbGxriw/4QxBlmWoet6Ms/zEz7+8KN7ZVkeHq4c4UpQWlLSecGCBb/6UdjtdnN5efncQCCA8L2PIKQUVFVtVhzhf5qmdT906NDu//73v/2OVwY+nw/Dh414whYf+3HPnr2ifT7fEedbPrfl34FA4M6lS5c+YjQaPwMQODqNoijw+XwPPPfc87cTQuYSQoa0TEMIQVlZWbcFCxY8KwjCW+EPpAVWk8n0RXFxcZyu6+8e3UIfLRelFF6vF5WVlRMATAydGn502TDG2sTHx69+4oknBq5ateoir9eLsLEVVkBr1qx5Jz09Pbp79+6X8jxPj36O09mA2tqa11evXp0I4CWO48AYi0lJSbmNUvrRuVmdnmSMhU1ECYCbMbbTZDKJhYUFNP9Avvv++x98iFIOjDHwPI/QPaAoCjEajdM3bdo0sKioqO3RhiCl9NapU6e+wVMuT5Sk1S1la1EmMQC+GDt2TN+2bdu+Y7PZoChKOF33qsrKWzmOczDGZgOYzRibTSmd7Xa7Z2/evPmIOtMq63kQQpy9eva8/d67p2XOe/yOYfHtx6z95+vD8elXNhgMGn5v94UAIEwAF907/quNzvu3bt2KvLy8kxpK5XkeNTXV1W63e9mxzu/dvbtMVdVvQy/wAQStixsopQgEAhQAZFn2EULgcrlw7bVjsXDhQpx/fm94vR74fH53jx49YjMyMuB0OmGfNgMLFixAt27d0dTYiAP5B47phAtnmVJqlGUZycnJmDdvHkaNGgVFUcKVhAAAY8wTCATQuUsXzJs3DwMGXAhZllFeXm588803j+scUxQFUVHmLJ4jV06ZOgUpKSlQFAWaps0GkDFw4MBqr9eLxMREXH/99Q8ByABQFrKEZi9cuPBLAA8BgNvtxqhRozBv3jxYrVZomobi4qKbGhsbDUBQUc2cORMLFixAv379UV9fj507dybk5uYukWX5TUIIdF1XY2Ji5oc+poT8/Hxy7rnnPihJUjjfT4XkypdlGbGxsbjhhhueB5BBKf05pGTCTnW31+vF8OHDsWDBAowZMwahLkW7srKyPikpKWstFgs0TcsDEMcYc/A8D0ppn379+nUSRXGPruvM5/MhMzMT8+bNwz333ANRDL629evX73vooYemtvjAXQBgt9vjcThEwuhwODzjb7h+jdFohKqqMJnMw8xm020WixkulwtTpkxBXFxc6JwJ+/btu3v9+vXvKopSZTQa0bNnz8VPP/30j+3atUeoMbnZbrdH5ebmTgawyefzoXfv3pg3bx4mTJwAr9cLAKaYmNgbHnzwQbssy9tCXT6PIAjtioqKCtxuN7weD4ZefgUWLFiAqfZpcLvd8Hq9R7QerbqeByGkDEAZgC9/2HJg0fvvL7s5KeGduN7ZTgTkExeNgQCMgE+duLf2x6qYgwcPIjk5+WRlg6Iockpy4jH3fJk1e9Z6AJfMmDHjDlVV8wkh6QBsoWt1AFAUhRcEASaTCd999y22bt2C1NQ0XHzxwGfbtm27fPjw4dlV1bWT8zZuFAwGCQ0NDVAUJThjmDHfsZ7bAp0xBkEQYLPZEBMT80sLBMGulMUSBZvNBnPwYwDHcbBYLCekocOtOs9xCH+kjLFyh8NRfOWVV6q6roPneXTp0uWQw+EottvtMqUUVVVV4WHzGuCw6Wuz2cJli9jY2Kxu3bqlr1u3DqIo4uOPP4bRaERlZSVEUUR0TIyNMXbBAw88YK6rqwMhhO7du3fZrFmzLv3yyy/7y7Js9ng8sS0sjyqHw1E8YsSIQLjVzszMrA3JFXYONDuGJEnCDz/8gKKiIjidTphMJui6Dp/PV/bwww9fdu+99+Z4vd4AgHQAUeHrQmVXoOs6Y4xBkiTYbDYYjcbm8oqJiRHtdvuvOj4JIVBVVQEAs8lsopRC13WIomi2xcXi3vvuh9vtwrvvLkfJwYMwBeNJ3njyySf/BQArVqy4YcOGDd0OHTp0sLaufmSLERwXDjv0PUzXYTKZYLPZUN9Q31xHBEHwA4Db7faGlIf+wgsvlNjt9o4AYDQasfWnLSgtOQiPxwtJknC0hXdWLAYEAH3O7zjr4zy2ONDo+a+i/rsjAf877A8NKi/UEGn6tEcee+YtSZKQlZV10lYVIYTa7XbqcDh0u93eHcDDCIa5zlZV1SuK4su6rt/EGIOu6yCEHOG4GzNmXP2369dV1VRXJZWUlEBVVezatQspKSl3dszs+N2BwiLt/ZUr9AMHDuCDD96HpmkwGo1gjKFr124DGGMXEEJ+c7+ZcGVoUXmOlQgAoGvaLyrA76GFcpIAIOwwZIzB7XaHLSUKAC1aXBFoVsbN9woqNYs1KirKqqoqzGYztm3bBkVRIEkSVFVBhw6Z/QBsysrKwpo1a2CxWCgANnDgQHtFRUUmY2zXgQMHMlqIKIbkomG5fD5f2ML6RX3geR6lpaUoLy8Hx3EIj1bFxsZ2vPPOOxfX19dP4jjOpGkaKKXNZRceniWhA2FHtSyfeBydLMvI6NAhmzGWsv679c3OcUqCYkZbo1BSUoLdu3eDFwTIsrxPkqQHAeDhhx/ulp+f/7Ysy0nl5eV47NFHIElSy1GcMBxrIV/LLnY4HaU0/KLCFYMCAC8IqKqqQnl5OSil4YbjiFCIs0Z5AMDV/UiRuzR1VqDJ+qmI37EEIfPCYhtX4wq8uGDE0Ev7JiYmsBEjRvgeeuihPySHqqrhERfN4XDoAHDgQL6pU6dzrg0V+g6O47aEFYcoShAEHqqqQpZlEELY1KlTybBhl3/yyScf7c3IyPy4qamxYyAQgKIoKC8vR3lF+QfOxkZs374dMTExsFgsoJRClmX4fD54vZ4GAPUnKvNRJXVEDWpWGCeoOBobna6YmNgjr/2N+/9GumOmIYSEuoU1BxhjZQaD4VK/34/Ro0cjISEBfn8AjU1N6NQp6LNr+UGkpaVZCSE/AdgOAP/85z+zf6dczWlUVUX37t0bCgoKHmOMCYwxE4AyRVF2ybKcRykFpRRGoxGKokBRlLCPiQXFOvJxLRsOFkRvcSycWAfAeJ5H5aFDRQCqOJ7/RXzSjh0/Y+HCBaCUIjYuFgMGDHjy1VdfPQQAdXV1cbIsJ3EcB5PJhKioKISXqTgqvwzkcBkcx9nNwmnCfjSe57/gef5LABxjzALg2yPy+1t3aw04fdSVPPOEJssdH6b7ACEVSHi28zdrVs+uravLzM7Odvfq1evZPypDQmJi+EVEb922bTZjbNbtd8y5pUXLolNKBSDYl79i2DDMnz8f142/PtynxJIlS5jdbr82EAisS0pKSs3JycHj/3gCUVHWoGO1tBR+nw88z8Pj8WDS5CmYP38+srM7gzEdRUVFewghB44ln8vlCiupwwfJEa8y3MSHErCWP34TxtigQYMGXxmOafmV+hZuwppvabFYjhhaDo/kaJqmtzgWfgZ4nkdVVVXh9u3bt4iiCEVRMPCSgRg0aBAYGL5b/y00LWhNtfwom5oaG35FFiDUJWGMNctlNBqPHvIOy0NUVUVWVlZjbm7uYk3TtgG4GUCS1+v1KYriDAQCaNe+HebPn4/+/fvD4wm60QRBkIFftm4t30fIOd1ceuE8hI+Fui0eQogettIYYxAlETrT8cGHH4TT44phw8AYezEuLq5u2rRpn/i8XlPIB4Tx48dj/vz5SE9PR2jYVg8PNwPBPRT1Zkf1Yes03C3Wdf2IPEiSRFvkY7XD4VgM4ONQ2WQdkV+cRWh1+zP8tbP2UTVPOCGjiOlguguGzJVwKoMx9tqRoBxFzpTJ88ZeO/bBPyrHdxu+r3zt38uSBEGALT4eRqMRPp8PNdXVoJSCMfaYxWJZ6fV6t6mqylutVphMJgQCATidznBFWQhgDyFkqdvths1mg9VqRW1tLVRVhcUSVWw2mxZXVVUtBIC4uDgIgoDGxiYEAn4QQnwA7nY4HL/Y5e7111+3lJaWOouLizmj0Yjo6GgEAgG4XK5wBd5CKb2NMbZF13XeYDDAYrHA4/XC6/GERwYGL1my5Ouj7z1v3ryVTU1NYxoaGqDrOtq2bYcbb7oJ77zzNirKy6DrDIyxA507dx7ToUOHL1etWpVkNpthMBhe8Hg8swCUAEjVNK16wIABt+zatauTy+V6PjRPBpJ02LdjNBq3AnhRUZRXdF1HTEwMeJ6Hy+VCdXU1BgwYAJstHuvWfdP8YUZHx8wdOnToW0OGDK5c+vJS+/59+592u92W0PmquLi4Ef0vHPD6Rx982CVkyq/weDw3IjiXpBuCPraRAFYyxjoYjUbV7/eXIhjtaVMUBXFxcf+SJGlSZWVlrNFoRGxsLFwuFzweT9gS+a5r164zq6urt+7fvx8WiwVWqxW6rsPpdEKWZfTt23dGVVXV48XFxXGUUsTFxXklg+HfhyoqRnMcl4Lgt7fZZDIt0XXdIcuy5Pf7cW52Nvr174fX/r0MoihC13WkpqXC2eBsbphSUlIeaGpqmtfU1IT4+PhQmdZDlhUQQrwAJgOYC+BcXdeNoihizpy5kBUFjz/2CKxWK3ie/3D2nXMee/H5F152uVy9OY7TNVV9ZcgVVyzatHFjntvttlJKGwA4ARgBJAOYkZub+2K4rpw1lofOWCfNszCPKt8K7EQUBwGYVgcp5U4w01W4/965KCsvxcCBA11jRo9ZcDKyZHU6Z+7466/Pk2U5r/LQobyCAwfyKg8dyuM4Lg9AHiGk6plnntnFGLuK5/m8xsbGvLKysry6urpwmk0AzgOgMsbyLBZLntvtzistLc3TNC2PUpqnaeqDjz/++CKO42ZxHJdXXV2dV1ZWluf3+zaHPgQjgGNaT7fccot3wsSJcxMSEor8fj8qKyvR2NjYsuU7X9O0IdHR0XaO4+Dz+VBZWQmvxwNd19GtWzfMnDnz6BYcAFBaWvqTLMuglEIURezatRM7duxAlCUKfp8/HEvSsaqqarooil9wHAdVVeFyuWYgGBZfAACqqiYyxv6TkpISyxgDx3FobGxEZWUlVFVFVFQUMjMz/2/x4sWvMsbmEkJQV1eHyspK+P1+mEwmWCxR2+rq6naEuwuapkEUxWcYY4NC4rp0XXe3MMeTXC7XfaIofkUpDcs1DoAJwO5QmnRN0+wZGRnTDAYD3G43j+AokY0xhvT0dGfnzp0X9evXbzAhZGdodKpZcQCAx+O5qLi4eCSl9FOe5yHLMiorK1FdXR02+wM8z9cxxuoJIeA4Dk6n01RVWTlDEIRUHB4Nu4DjuH/7fD7oug5JkrBr505s+XHLPovFUh8e/i0rKYPX621+viCKn428ZuRr4caovLw8rDgQyutbCM63MQbnJ9Vh7dqvER1tRWxsLFRVhSAI17jd7qeHDh06vUfPHpqqqpTj+ZxPP/7Y2dTUdBmlNAAgNlQ24dGHI4L1zgqfh1cu6hwoy1kL13uJgPEEzCECqFUQooeAxs/D0qXL8PXar9CjRw955DUjHySEnLCv4FgkJCS8CeDN46VzOBz/AfCf4yQ75lBvmNzc3MUAFrc8ZrfbhyOoPJqOdU1oNGfRnDlzXuF5/vJfSbNl/vz5B+12ewml1BKueJIkoUePHqVdunTZeqzrlixZMv+ll1/euWnjRkGSJHAch5TkZHTO7oy8vI2QDAYQQlBdXb37iiuu2Dt9+vTXdF23EUJkh8Pht9vtVwO4LHQ7T0VFxTnhPjTHcS9wHLfW7/ejXbt2mDlz5te33347HA7Hs3a7fQfP880jGgaDARMnTlgFAHfeeddojydcFAwANgBAzuScN2+55ZaPzWZzc5yILMtFlw8ZunXatGlvM8bSCCEMQSf3rQBWAADHcQfuvvvuHVOmTLmQ5/nmYTlVVXHdddc1ZGdnVwComDVr1iWBQOBSQThyVJtSitLS0o3Lli17bNq0acMZY8aWaURRLJg4ceJ2AMunTZs2uoUfodRsNrvdbnd2WOHxglBBKW1gjHVhjMFkMmHWHXd8kpOTk8JxXO9gmsOfKcdxeOD++3cDmPj0009/0tjY2Dw83AIZwFYAfYPX8FBUBUmJCejRowfWrVuHqKgoaJpWPmzYsM3fb/i+T/7+/IxAIACz2ex2OBxb7HZ7HwCdjrrvEXWm1bstnoYP7qM1D8+EUpIS1GXHi4CmgFYHmPvC0GE1PvhwPR59ZC5S01Ix1W7/6pqrR55UcFiEU0tOTk4Ox3EvhX6OdTgc77WqQBFOipZO11azPLyM9ScVD05HzXM3skARCDWdwFUETG0ANfWA1OFLfPHlJjz26FxYoiwYfNng/JFXXT3ltAse4XchSZIxNBMZCMXBRPjf4IwrDx9jF7KS2VlawaVLOXkPR7UAQM04flQpAVNrQMznQ8r8Fp99thGPPDoXPC+gX99+BXPnzr2UEFJxJvIQ4cTp37//nm3btr3f2NgISun+1pYnwqnjjHVbvIyZ9ca8d6nz3yM43+dgaj0YNeJE9BcDA9NqIEYNBN9+LVZ9+BkeeuA+UEpxyy03w2633xIVFfV/pz8XESL8tTmj3RYPY5lK1adPkcIru3JKQRaUYugkCqBWnNgcFgam1cNguxo09X28+fbHeGr+wzAZDRg7bhwmT578aERxRIhw5jltlkejtz6Kr5k+lcq+GZq2qy2v1obC3QSc8MQ3poExF4xpsxCwPIVnn1mI5e8sQ5zNhgEDBuy8+0aTkL0AAAtKSURBVK67noyNjX3rdOWhtdAYs/iCu+5i0+cEF45AZP+ZCGcFLS2PU648th68QswiXd8igW2XM2W3lWhegJ7IKEpLCMBkMOaBscMC1CkTcc/cOVj/7ddIS0/FVVeN2D171l2DCSGVp1r+1mb3e21oSt/Z+wycnMiLEgLCeWWW6Eu6tLZcESIAp0l5HNp/zSAjq7tH0HZ3obqeDjCA/Nas8l+DAEyBTppgavcOauUrMSXnBvz042Z06NAe48YN2z1lysOXEEJqT5XsrUVRwfujTcqTMMpx2SCNf5eUraDRGYSP6t8elqsQYJmQdcuqwoKf387PL+bbtUtzX3DB2M9aW+4If11OmfLYX3IwPTowf6pR3jiYR0M/jrnBKMDYSbhSmA7G6mFs/xpc3M2YcNPV+PGHTcjufA4mTRr785gxt19ECDlm8NTZzKZKltTGM7c9WE0vUfffagysM2kkvjslhTAaYkHNFwNJt8Hnikd+KcGe3Tuw/aeNKC2tgNFoQLdu56B//1439ukz5u3WzkuEvy4npzx0kPKiu9tJ/k0zJeKfSFEeS5kvtKPKya4LTKCpVRBS7oKY8DTuu+9uLF/+f8jK6ohJk8ZuHTPm9sGEkGOGVZ9NfFLFLF1cufGS3HgBJzjHSdpbEPQ2FzK4kom+Dzw08FI7cPGdAcO1qKhKxZ78aKz7fjXy921HYcE+eDx+pKQmoWOHtkV9+/X4+oILur/QpcuIba2dtwh/bf6Q8vimjHHZTbPG8tg/TUTlxTyrAEEADMLvuc1vo3tBzL0gZqzBSy+9hqefehQdO2bgttvGbBk/fvYVhJBjLszTqjBGK/dPNCtCv76cWnFllLISOkm/EsSZxemV4JgPTK8Hx0kQDVYgYSx0tRecSjb++1Uhfvr5ANZ/sxrO+nIE5ADS0lPRtk2Kp0+fbvmdO2cuuOKKSZGRpAhnDb9LeRQc+DYrTv3HcKO+/0aNsd6UeUAICymNU7H5ShgdOgvAdM565B9MxNVX9YfNZsMNN/xt27Rpjw0+2fkqp5KD+9ecz+Pti63aWwAbOp5jxdkgjVYdBlC9HlSvCy6dIURBjB0AGAdApX1xqLYNvtu4DZt/3IsfNn2FqspSMDCkpaYgJSUB3bp18rVpk5p7443XPMNx59QSQn5jhZ8IEc48J6Q8SvY92i2abplOlfIbOdRaKHMhONv19IzuEiZDE1Nh6rQLjz/+D7z11ssYOvTin1544a1LCSGtNlRZXLB8VLR/PmFcSifGx02R/N+DI0KaykGkej04zR1aBhHgqQY+tidg7A0Y+kGlA7Bh0wEUlqr4/OMVqKosRmFhPqKiTIiJiUZmZlukpiZU9OrVeWPXrufkdu36t72RKNkIZzO/GSRWVjSpizWw5R6qvj2OEqdEmQoGCgYRp9bSOBKd6WB8AgDghx83o337dN/w4Zfcf6YUR3HR2r4G9U4YvIVQpZsepNr6eIk1GvTAcz0JqQWnHgJRvUFFofsgqCqoZIZg7QsY2gC20YDcAXv3O1FRb8SHq1ahovxzbN/2I3TdD4PBgKSkeFx++UVITIzb26tXdsG552b+o3v3qwsJITXHlzBChLOLZjOiIP/NcxLISw9ycvnNhLlAwcDO4HIfDAwgKoxZn+HdD/3Y/N3buxYsfKXrqXzGDwUsrY38mGDyvwy36Y6xPA71lfRPwGmGZI1PvJBgFzjdD45J0BFcxZ3oLkBXQIgIztQGnGgDiesJmMeivqoJXrkrduyswrpv16C+oQF5G9bC53WCMYb4+Dikp6cgJiaqoXPnzHKPJ/DEbbeNUtLTL/no1/ZMiRDhbOYX3Zbq/JnTDeqmFwRWBKJrYL8nCvSUSiaDiNHgE2egwXt5gxidNc5rkjalnID1sdLFjO3d4E3Kl4hzPQpV+nt/nsrDRGU1OPVHCEzjZTIgR8ABiaACBCKCi7TJAFRQFoDONID5QSGBcjFgBiOEhL6A6UrAx8OldUFVrRFff70eTW4VG7//FgUFO6DIXrhcbsTFxSA5OQnx8TF6x45tnV6v/9mrr77Me9FFQ98jJLHs9BdghAinlyOUR+menOdj9G9niCiHjtbev5mAMB8YfKBSJnShB3S+QxOcHy3SdX+DzlPonAKmSxB1PwgJgGoMhHLEyQ2bI5ImK2Vl4LUKUFAroUYw5gNjflDo4JgfDAw6U4LxJKAAkSDwBvBmK2DpD4hdgqtTGgah3puA7/O2wu2VsHffXnz3zRdwe2pRVVkFQoDExARYLGbExlqRmdkWLpdn2aWXXuDs0SPr/ays4dsJIb+5dV+ECH82jlAe9XsuZlZuGzRdhKbxIK1hcRxBMGIETAWYAgYNINFgoCBUCX7wTAJIAIAGMBEUOghzIbiqIgcGHYzJAHQQaMHNsDkRvMSBiEmA1B0Q2gAkCrD2g+LthB92bIPXb4XbI2H16s9wsDgfPq8TxUUFIESDJEkwm82Ii4tBmzYpsFhM9TZb9Nru3bPqAoHA/LFjbwchfHFrllyECKebI5RH9d7Jt7rrN/4rLe5QgmgF4OfAVAYQAk1nUDX6q0ton1kYAAbCFDCm4fDyqxoo1SBQHYQCOpFAxXRA6ggYjABvBQwXQA90QUFxCdx+AbxwDrbvKMeGDd/CF6hHo7MWe/bsht/nAqU6BEFAdHQU4uNjkZhog8fj/6lbt3PkjIy0ysLC8ift9uuRkNCvjBBS3ooFEiHCGecXPo9b/z7pHdWzaXw7mxf9zxfQ+ZwGiBoQa5VhtjGA44MKRCeADGhq2JkatBKCm1gg1BVgaLHjYeiJAAg7/HfzaYag34EEfxIGAhVBi0IDcDjMgeMIqBAFSG0AKQbgKaBHAUISoHdEY1McPF4dChGhchkoKafYvPkn1NcFA1Irqyqwe9cuuJoaoOt+qGoABARxcdGIjo6CzRYLnuf9NlvsoczMNqivd76YkdGmaOjQ/lp6+qUfneqXECHCn5FfKI8vvnht7OqvN7+6Y2tBlNffiCZPI6iso2tHBdnZKgwiD+g84qNVnNuJID1NgMR5QOEP7hFLKUSeQhAM4EUJ4CjAKQANKgeQUFcDBCB68H8W+ocAwBQoKoWqiFD1JDA+HqCJAE0GQKETHX5ZRnW9B4XFZlTWGeELABoDdF1FdVUD9uwpQG1VHWRVhqb6IAcaEfB7YDIbYDRKMJlMsFqjABB/fHyMnJqahMTEOL2srGpBly6ZrvPO64KMjLS10dF9trfCO4kQ4U/BMYPEGGNx6797687VX24wqqo2zu31pRUdrEV1rQuqokJTKCiRYTDq0DQfoKughIDnJJiNRiTYohCfEIvEhERYoywwGABB1ECIAEpEEBgAwoNRAsYomMZB1QG/7IXX70ZDoxN1NfWod3rR1OSFPwAwXQzuE0I0qKoGn88Fd1M9mO6HQeJBCA0qLlGE2WIEx/OIspgQGxuNmBgrYmKtqKqsXRETE1Wend0B7dqlQZaVFwYOPL9GFLsHC6AVA9AiRPizcdwIU8ZYLFAZtXLFCjCm9RIl6dqyskMoLCxDcfEhtGuXOjoQUMxenx8ejw9erw9erx9erx+yLENRVWgaAwtuEITQQoIIOkLDux6y8B4goJQDz3HgeQ6CwEMQeIhi8J8kiTAYJBiNBhiNBpiMBgRkJb+uriEvMdGGtLQkJCXZkJAQh5KSQ7mE6BWXXTYAHTv2ARALQkjJmSjUCBH+Cpz0lHzGPAOAcsvBg+XYu7cAhYWlMJuNvW22mHlebwCBgB8+XwCyrCAQUKCqKjRNB2M6dJ2B44J7gPJ8UGGIoghRFGAwSJAkEUajhOrquoerq+s2pacno23bNGRkpCE1NRGUxgBI2RtRChEinHlaKo//Bx4zBr1B6KRXAAAAAElFTkSuQmCC" alt="House of Waterproofing" class="h-8 w-auto object-contain filter brightness-0 invert opacity-80" onerror="this.style.display='none';" />
+                <span class="text-white font-bold text-sm">House of Waterproofing</span>
+            </div>
+
+            <p class="text-xs text-slate-500">
+                &copy; 2026 House of Waterproofing. All rights reserved. Belo Horizonte, MG, Brazil.
+            </p>
+
+            <div class="flex items-center gap-6 text-xs font-medium">
+                <a href="#faq" class="hover:text-white transition">Privacy Policy</a>
+                <a href="#faq" class="hover:text-white transition">Terms of Service</a>
+                <a href="https://buy.stripe.com/3cI7sEbXOe6I5WAf961RC00" target="_blank" class="text-brand-400 hover:text-brand-300 transition">Web Redesign (290 EUR)</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script for Form Submission Simulation -->
+    <script>
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const form = document.getElementById('quoteForm');
+            const successMsg = document.getElementById('formSuccess');
+            
+            form.reset();
+            successMsg.classList.remove('hidden');
+            
+            setTimeout(() => {
+                successMsg.classList.add('hidden');
+            }, 6000);
+        }
+    </script>
+</body>
+</html>
