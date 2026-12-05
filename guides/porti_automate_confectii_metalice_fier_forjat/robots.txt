@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web-ai-demos.github.io/demos/guides/porti_automate_confectii_metalice_fier_forjat/sitemap.xml
