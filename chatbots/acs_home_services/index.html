@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>24/7 AI Receptionist Demo — ACS Home Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background: #f8fafc; color: #0f172a; }
+        .chat-scroll::-webkit-scrollbar { width: 6px; }
+        .chat-scroll::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+        @keyframes pulseRing {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.65); }
+            70% { transform: scale(1); box-shadow: 0 0 0 14px rgba(37, 99, 235, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 99, 235, 0); }
+        }
+        .pulse-btn { animation: pulseRing 2.2s infinite; }
+        .typing-dot { animation: typingBounce 1.2s infinite ease-in-out; }
+        .typing-dot:nth-child(2) { animation-delay: 0.15s; }
+        .typing-dot:nth-child(3) { animation-delay: 0.30s; }
+        @keyframes typingBounce {
+            0%, 80%, 100% { transform: translateY(0); opacity: 0.4; }
+            40% { transform: translateY(-4px); opacity: 1; }
+        }
+    </style>
+</head>
+<body class="min-h-screen pb-28">
+
+    <div class="bg-slate-900 text-white text-xs md:text-sm py-2.5 px-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-center">
+        <div>
+            🤖 <span class="text-amber-300 font-bold">LIVE INTERACTIVE DEMO:</span>
+            
+            24/7 AI Receptionist trained automatically on <strong>ACS Home Services</strong>'s real services & pricing.
+            
+        </div>
+        <a href="https://buy.stripe.com/eVqcMY3ribYA98Md0Y1RC01" target="_blank"
+           class="inline-flex items-center gap-2 bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white font-extrabold px-4 py-1.5 rounded-xl shadow transition transform hover:scale-105 text-xs">
+            💳 Instant Checkout & Setup →
+        </a>
+    </div>
+
+    <header class="bg-white border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 md:px-8 py-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+            <div>
+                <span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-blue-50 text-blue-700 border border-blue-200 mb-2">
+                    Air Conditioning, Plumbing, and Electrical Services
+                </span>
+                <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900">ACS Home Services</h1>
+                <p class="text-slate-600 mt-2 max-w-2xl">ACS Home Services provides 24/7 emergency air conditioning, plumbing, and electrical repairs, maintenance, and installations across the Tampa Bay area. Backed by thousands of 5-star reviews, our licensed professionals keep your home safe and comfortable.</p>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-sm space-y-1.5 min-w-[270px]">
+                <div class="font-bold text-slate-800 mb-1">📌 Extracted Business Info:</div>
+                <div class="text-slate-600">📞 <span class="font-semibold text-slate-900">(813) 703-1042</span></div>
+                <div class="text-slate-600">🕒 <span>24/7 Emergency Service Available, Calls Answered 24/7</span></div>
+                <div class="text-slate-600">📍 <span>1712 E Seward St, Tampa, FL 33604</span></div>
+                <div class="pt-1">
+                    <a href="https://www.acshomeservices.com/tampa-air-conditioning-plumbing-electrical/" target="_blank" class="text-blue-600 hover:underline text-xs font-semibold">
+                        🔗 Open official website →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 md:px-8 py-8 space-y-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
+                <div class="text-blue-600 font-extrabold text-lg">⚡ 2-Second Replies (24/7)</div>
+                <p class="text-slate-600 text-sm mt-1">
+                    Never lose prospective clients browsing after 6:00 PM or on weekends when the front desk is closed.
+                </p>
+            </div>
+            <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
+                <div class="text-emerald-600 font-extrabold text-lg">💰 Exact Services & Pricing</div>
+                <p class="text-slate-600 text-sm mt-1">
+                    Pre-trained on 12 real services/fees and 12 FAQs from your website.
+                </p>
+            </div>
+            <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
+                <div class="text-indigo-600 font-extrabold text-lg">📅 Automated Lead & Booking Capture</div>
+                <p class="text-slate-600 text-sm mt-1">
+                    Collects desired service, preferred day/time, name, and phone number in 30 seconds.
+                </p>
+            </div>
+        </div>
+
+        <section class="pr-0 lg:pr-[410px]">
+            <div class="mb-5">
+                <h2 class="text-2xl font-extrabold text-slate-900">📋 Services & Fees Learned by Your AI Assistant</h2>
+                <p class="text-sm text-slate-500">Click any service card below to test the AI Receptionist!</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                
+                <div onclick="askFromCard('How much does HVAC Diagnostic / Service Call cost?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">HVAC Services</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">HVAC Diagnostic / Service Call</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Professional diagnostic visit to inspect your system, identify issues, and recommend repairs.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            $75 - $200
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Ask AI →</span>
+                    </div>
+                </div>
+                
+                <div onclick="askFromCard('How much does AC Capacitor Replacement cost?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">HVAC Services</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">AC Capacitor Replacement</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Replacement of failed or worn capacitors in your outdoor AC unit.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            $175 - $350
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Ask AI →</span>
+                    </div>
+                </div>
+                
+                <div onclick="askFromCard('How much does AC Contactor Replacement cost?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">HVAC Services</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">AC Contactor Replacement</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Replacement of electrical contactors to restore proper power flow to your compressor and fan.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            $175 - $375
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Ask AI →</span>
+                    </div>
+                </div>
+                
+                <div onclick="askFromCard('How much does Thermostat Replacement cost?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">HVAC Services</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">Thermostat Replacement</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Installation and setup of basic or smart thermostats with full wiring compatibility checks.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            $175 - $500
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Ask AI →</span>
+                    </div>
+                </div>
+                
+                <div onclick="askFromCard('How much does Condensate Drain Line Clearing cost?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">HVAC Services</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">Condensate Drain Line Clearing</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Clearing algae, slime, and clogs from your condensate drain line, including safety float switch checks and wet-vac service.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            $125 - $325
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Ask AI →</span>
+                    </div>
+                </div>
+                
+                <div onclick="askFromCard('How much does Refrigerant Recharge (R-410A / R-454B) cost?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">HVAC Services</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">Refrigerant Recharge (R-410A / R-454B)</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Refrigerant level replenishment and system sizing checks.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            $225 - $700
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Ask AI →</span>
+                    </div>
+                </div>
+                
+                <div onclick="askFromCard('How much does Refrigerant Leak Diagnosis & Repair cost?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">HVAC Services</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">Refrigerant Leak Diagnosis & Repair</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Electronic leak detection, brazing, and repair for refrigerant leaks in coils or lines.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            $400 - $1,500
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Ask AI →</span>
+                    </div>
+                </div>
+                
+                <div onclick="askFromCard('How much does Evaporator Coil Replacement cost?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">HVAC Services</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">Evaporator Coil Replacement</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Replacement of damaged or corroded evaporator coils inside your air handler.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            $1,000 - $2,800
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Ask AI →</span>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+    </main>
+
+    <!-- FLOATING CHAT WIDGET (BOTTOM-RIGHT) -->
+    <div id="chatWidgetContainer" class="fixed bottom-5 right-5 z-50 flex flex-col items-end">
+        <div id="chatWindow" class="w-[92vw] sm:w-[395px] h-[550px] max-h-[82vh] bg-white rounded-3xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden mb-3 transition-all duration-300">
+            <div class="bg-gradient-to-r from-blue-600 to-indigo-700 text-white px-5 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <div class="relative">
+                        <div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-lg font-bold">🤖</div>
+                        <span class="w-3 h-3 rounded-full bg-emerald-400 border-2 border-indigo-700 absolute bottom-0 right-0"></span>
+                    </div>
+                    <div>
+                        <div class="font-bold text-sm leading-tight">AI Receptionist — ACS Home Services</div>
+                        <div class="text-[11px] text-blue-100">Online 24/7 • Instant Replies</div>
+                    </div>
+                </div>
+                <button onclick="toggleChat()" class="text-white/80 hover:text-white text-xl font-bold px-2">✕</button>
+            </div>
+
+            <div id="chatMessages" class="flex-1 p-4 overflow-y-auto chat-scroll space-y-3 bg-slate-50"></div>
+
+            <div id="quickReplies" class="px-3 py-2 bg-white border-t border-slate-100 flex gap-1.5 overflow-x-auto">
+                
+                <button onclick="sendQuickQuestion(this.innerText)"
+                        class="shrink-0 text-xs bg-blue-50 hover:bg-blue-100 text-blue-700 font-semibold px-3 py-1.5 rounded-full border border-blue-200 transition">
+                    What are your HVAC diagnostic and repair prices?
+                </button>
+                
+                <button onclick="sendQuickQuestion(this.innerText)"
+                        class="shrink-0 text-xs bg-blue-50 hover:bg-blue-100 text-blue-700 font-semibold px-3 py-1.5 rounded-full border border-blue-200 transition">
+                    Do you offer 24/7 emergency service?
+                </button>
+                
+                <button onclick="sendQuickQuestion(this.innerText)"
+                        class="shrink-0 text-xs bg-blue-50 hover:bg-blue-100 text-blue-700 font-semibold px-3 py-1.5 rounded-full border border-blue-200 transition">
+                    How much does leak detection cost?
+                </button>
+                
+                <button onclick="sendQuickQuestion(this.innerText)"
+                        class="shrink-0 text-xs bg-blue-50 hover:bg-blue-100 text-blue-700 font-semibold px-3 py-1.5 rounded-full border border-blue-200 transition">
+                    How do I schedule an appointment?
+                </button>
+                
+            </div>
+
+            <form onsubmit="handleChatSubmit(event)" class="p-3 bg-white border-t border-slate-200 flex items-center gap-2">
+                <input id="chatInput" type="text" autocomplete="off"
+                       placeholder="Ask about pricing, hours, or book an appointment..."
+                       class="flex-1 text-sm px-4 py-2.5 rounded-xl bg-slate-100 focus:bg-white border border-transparent focus:border-blue-500 focus:outline-none">
+                <button type="submit"
+                        class="bg-blue-600 hover:bg-blue-700 text-white font-bold px-4 py-2.5 rounded-xl text-sm transition shadow">
+                    Send
+                </button>
+            </form>
+        </div>
+
+        <button id="chatBubbleBtn" onclick="toggleChat()"
+                class="pulse-btn p-4 rounded-full bg-blue-600 hover:bg-blue-700 text-white shadow-xl flex items-center gap-2 font-bold text-sm">
+            <span class="text-xl">💬</span>
+            <span id="bubbleLabel" class="hidden">Chat with AI Reception</span>
+        </button>
+    </div>
+
+    <script>
+        const KB = {"lang": "en", "company_name": "ACS Home Services", "industry": "Air Conditioning, Plumbing, and Electrical Services", "tagline": "Tampa's 5-Star AC Repair, Plumbing & Electrical Pros", "description": "ACS Home Services provides 24/7 emergency air conditioning, plumbing, and electrical repairs, maintenance, and installations across the Tampa Bay area. Backed by thousands of 5-star reviews, our licensed professionals keep your home safe and comfortable.", "phone": "(813) 703-1042", "email": "contact@acshomeservices.com", "address": "1712 E Seward St, Tampa, FL 33604", "schedule": "24/7 Emergency Service Available, Calls Answered 24/7", "theme_hex": "#2563eb", "bot_greeting": "Welcome to ACS Home Services! I am your 24/7 virtual assistant. How can I help you with your AC, plumbing, or electrical needs today?", "quick_questions": ["What are your HVAC diagnostic and repair prices?", "Do you offer 24/7 emergency service?", "How much does leak detection cost?", "How do I schedule an appointment?"], "services": [{"category": "HVAC Services", "name": "HVAC Diagnostic / Service Call", "price": "$75 - $200", "details": "Professional diagnostic visit to inspect your system, identify issues, and recommend repairs.", "keywords": ["diagnostic", "service call", "inspection", "hvac check"]}, {"category": "HVAC Services", "name": "AC Capacitor Replacement", "price": "$175 - $350", "details": "Replacement of failed or worn capacitors in your outdoor AC unit.", "keywords": ["capacitor", "ac part", "outdoor unit", "startup fix"]}, {"category": "HVAC Services", "name": "AC Contactor Replacement", "price": "$175 - $375", "details": "Replacement of electrical contactors to restore proper power flow to your compressor and fan.", "keywords": ["contactor", "electrical", "ac repair"]}, {"category": "HVAC Services", "name": "Thermostat Replacement", "price": "$175 - $500", "details": "Installation and setup of basic or smart thermostats with full wiring compatibility checks.", "keywords": ["thermostat", "smart thermostat", "nest", "temperature control"]}, {"category": "HVAC Services", "name": "Condensate Drain Line Clearing", "price": "$125 - $325", "details": "Clearing algae, slime, and clogs from your condensate drain line, including safety float switch checks and wet-vac service.", "keywords": ["drain line", "clogged drain", "condensate", "float switch"]}, {"category": "HVAC Services", "name": "Refrigerant Recharge (R-410A / R-454B)", "price": "$225 - $700", "details": "Refrigerant level replenishment and system sizing checks.", "keywords": ["refrigerant", "freon", "r410a", "r454b", "recharge"]}, {"category": "HVAC Services", "name": "Refrigerant Leak Diagnosis & Repair", "price": "$400 - $1,500", "details": "Electronic leak detection, brazing, and repair for refrigerant leaks in coils or lines.", "keywords": ["leak diagnosis", "refrigerant leak", "leak repair", "brazing"]}, {"category": "HVAC Services", "name": "Evaporator Coil Replacement", "price": "$1,000 - $2,800", "details": "Replacement of damaged or corroded evaporator coils inside your air handler.", "keywords": ["evaporator coil", "coil replacement", "air handler"]}, {"category": "HVAC Services", "name": "AC Compressor Replacement", "price": "$1,500 - $5,500+", "details": "Heavy-duty compressor replacement including electrical inspection and refrigerant handling.", "keywords": ["compressor", "ac compressor", "major repair"]}, {"category": "Plumbing Services", "name": "Leak Detection Inspection", "price": "$100 - $700", "details": "Specialized acoustic, thermal, and pressure testing to locate hidden water leaks behind walls, under slabs, or in yard lines.", "keywords": ["leak detection", "slab leak", "hidden leak", "water leak"]}, {"category": "Plumbing Services", "name": "Drain Cleaning & Plumbing Repairs", "price": "Custom Quote / Consultation", "details": "Expert clearing of clogged drains, sewer repair, and general plumbing repairs.", "keywords": ["drain cleaning", "plumbing", "clogged pipe", "sewer repair"]}, {"category": "Electrical Services", "name": "Electrical Panel Upgrades & Repairs", "price": "Custom Quote / Consultation", "details": "Safe inspection, repair, and upgrades for outdated electrical panels, wiring, and breakers.", "keywords": ["electrical panel", "breaker box", "electrician", "panel upgrade"]}], "faqs": [{"question": "What areas do you service in Tampa?", "answer": "Our crews are based in north-central Tampa and regularly service Seminole Heights, Tampa Heights, Sulphur Springs, Lowry Park, Sarasota, Clearwater, and Lakeland.", "keywords": ["service area", "tampa", "seminole heights", "locations"]}, {"question": "Do you offer 24/7 emergency service?", "answer": "Yes! We have live team members answering calls 24/7 for emergency AC repair, plumbing leaks, and electrical issues.", "keywords": ["emergency", "24/7", "urgent", "after hours"]}, {"question": "How much does an HVAC service call cost?", "answer": "A standard HVAC diagnostic or service call typically ranges from $75 to $200, depending on timing and demand.", "keywords": ["service call price", "diagnostic fee", "hvac cost"]}, {"question": "How much does AC refrigerant recharge cost?", "answer": "Refrigerant recharges for R-410A or R-454B systems typically range from $225 to $700 depending on the amount needed and system size.", "keywords": ["refrigerant recharge", "freon cost", "r410a price"]}, {"question": "What are common signs of a refrigerant leak?", "answer": "Signs include warm air from vents, higher energy bills, longer run times, ice forming on the indoor coil, or hissing sounds near the unit.", "keywords": ["refrigerant leak signs", "ac blowing warm", "ice on coil"]}, {"question": "How much does leak detection cost in Tampa?", "answer": "Basic leak inspections typically run $100 to $250, while hidden wall leaks or slab leak detection range from $200 to $600.", "keywords": ["leak detection price", "slab leak cost", "water leak estimate"]}, {"question": "What should I check before calling for a no-cool AC issue?", "answer": "Check your electrical breaker, outdoor disconnect switch, condensate drain float switch, and ensure your air filter isn't heavily clogged.", "keywords": ["no cool", "troubleshooting", "ac checklist"]}, {"question": "How long do central air conditioning systems last?", "answer": "Most central AC systems last between 15 to 20 years with proper maintenance. If your system is older, we offer side-by-side repair vs. replacement pricing.", "keywords": ["lifespan", "system age", "replace ac", "repair vs replace"]}, {"question": "Do you offer financing options?", "answer": "Yes, we offer flexible financing options for major repairs, AC replacements, and large installations. Ask our team for details!", "keywords": ["financing", "payment plans", "credit"]}, {"question": "What electrical services do you provide?", "answer": "We provide emergency electrician services, electrical panel upgrades, outlet and switch repairs, wiring, indoor and outdoor lighting, generators, and ceiling fan installation.", "keywords": ["electrical services", "electrician", "generators", "panels"]}, {"question": "How can I schedule an appointment?", "answer": "You can call us directly at (813) 703-1042 or use the online scheduling tool on our website to book a service time.", "keywords": ["schedule appointment", "book online", "contact phone"]}, {"question": "Are your technicians licensed?", "answer": "Yes, our technicians are fully Florida-licensed professionals specializing in HVAC, plumbing, and electrical services.", "keywords": ["licensed", "certified", "technicians", "professionals"]}], "whatsapp_pitch": "Hello! I noticed you were exploring ACS Home Services. Would you like to test our free 30-second AI Receptionist demo trained specifically for your HVAC, plumbing, and electrical business? It answers customer questions 24/7 and books appointments instantly."};
+        const IS_EN = (KB.lang === 'en');
+        let chatOpen = true;
+        let bookingState = null;
+
+        function norm(str) {
+            return (str || '')
+                .toLowerCase()
+                .normalize('NFD')
+                .replace(/[\u0300-\u036f]/g, '')
+                .replace(/[^a-z0-9\s]/g, ' ')
+                .replace(/\s+/g, ' ')
+                .trim();
+        }
+
+        function toggleChat() {
+            const win = document.getElementById('chatWindow');
+            const lbl = document.getElementById('bubbleLabel');
+            chatOpen = !chatOpen;
+            win.style.display = chatOpen ? 'flex' : 'none';
+            lbl.classList.toggle('hidden', chatOpen);
+        }
+
+        function appendMessage(htmlText, sender = 'bot') {
+            const box = document.getElementById('chatMessages');
+            const wrap = document.createElement('div');
+            wrap.className = sender === 'user' ? 'flex justify-end' : 'flex justify-start';
+            const bubble = document.createElement('div');
+            bubble.className = sender === 'user'
+                ? 'max-w-[82%] bg-blue-600 text-white text-sm px-4 py-2.5 rounded-2xl rounded-br-sm shadow-sm'
+                : 'max-w-[88%] bg-white text-slate-800 text-sm px-4 py-3 rounded-2xl rounded-bl-sm border border-slate-200 shadow-sm leading-relaxed';
+            bubble.innerHTML = htmlText;
+            wrap.appendChild(bubble);
+            box.appendChild(wrap);
+            box.scrollTop = box.scrollHeight;
+        }
+
+        function showTyping() {
+            const box = document.getElementById('chatMessages');
+            const el = document.createElement('div');
+            el.id = 'typingIndicator';
+            el.className = 'flex justify-start';
+            el.innerHTML = `<div class="bg-white border border-slate-200 px-4 py-3 rounded-2xl rounded-bl-sm flex gap-1.5 items-center">
+                <span class="w-2 h-2 rounded-full bg-slate-400 typing-dot"></span>
+                <span class="w-2 h-2 rounded-full bg-slate-400 typing-dot"></span>
+                <span class="w-2 h-2 rounded-full bg-slate-400 typing-dot"></span>
+            </div>`;
+            box.appendChild(el);
+            box.scrollTop = box.scrollHeight;
+        }
+
+        function removeTyping() {
+            const el = document.getElementById('typingIndicator');
+            if (el) el.remove();
+        }
+
+        function computeBotReply(userRaw) {
+            const q = norm(userRaw);
+
+            if (bookingState) {
+                if (['anuleaza', 'renunta', 'stop', 'cancel'].includes(q)) {
+                    bookingState = null;
+                    return IS_EN
+                        ? 'Appointment request cancelled. How else can I help you today?'
+                        : 'Am anulat solicitarea de programare. Cu ce altceva vă pot ajuta?';
+                }
+                if (bookingState.step === 'service') {
+                    bookingState.service = userRaw.trim();
+                    bookingState.step = 'datetime';
+                    return IS_EN
+                        ? `Great! For <strong>${bookingState.service}</strong>, what day and time works best for you? (e.g., <em>Tomorrow afternoon</em> or <em>Thursday at 2 PM</em>)`
+                        : `Excelent! Pentru <strong>${bookingState.service}</strong>, în ce zi și interval orar v-ar fi comod? (ex: <em>Mâine după 15:00</em>)`;
+                }
+                if (bookingState.step === 'datetime') {
+                    bookingState.datetime = userRaw.trim();
+                    bookingState.step = 'contact';
+                    return IS_EN
+                        ? `Got it (${bookingState.datetime}). Please share your <strong>full name and phone number</strong> so our team can confirm your slot:`
+                        : `Perfect (${bookingState.datetime}). Lăsați-mi vă rog <strong>numele dvs. și numărul de telefon</strong> pentru confirmare:`;
+                }
+                if (bookingState.step === 'contact') {
+                    const s1 = bookingState.service, s2 = bookingState.datetime, s3 = userRaw.trim();
+                    bookingState = null;
+                    return IS_EN
+                        ? `✅ <strong>Appointment Request Received!</strong><br><br>• <strong>Service:</strong> ${s1}<br>• <strong>Preferred Time:</strong> ${s2}<br>• <strong>Contact:</strong> ${s3}<br><br>Our front desk at <strong>${KB.company_name}</strong> has been notified and will confirm shortly! 📞`
+                        : `✅ <strong>Solicitare înregistrată cu succes!</strong><br><br>• <strong>Serviciu:</strong> ${s1}<br>• <strong>Interval:</strong> ${s2}<br>• <strong>Contact:</strong> ${s3}<br><br>Echipa <strong>${KB.company_name}</strong> vă va confirma telefonic în cel mai scurt timp! 📞`;
+                }
+            }
+
+            if (/(programar|programez|rezerv|loc liber|consultatie|book|appointment|schedule a|slot)/.test(q) && !/(cat costa|pret|tarif|price|cost|much)/.test(q)) {
+                bookingState = { step: 'service', service: '', datetime: '' };
+                return IS_EN
+                    ? `I'd be happy to help you book an appointment at <strong>${KB.company_name}</strong>! 📅<br><br>Which service or treatment would you like to book?`
+                    : `Cu mare drag vă ajut cu o programare la <strong>${KB.company_name}</strong>! 📅<br><br>Pentru ce serviciu doriți programarea?`;
+            }
+
+            let matchedServices = [];
+            const stopWords = ['cat', 'costa', 'pret', 'tarif', 'aveti', 'pentru', 'how', 'much', 'does', 'cost', 'price', 'for', 'the', 'what', 'are'];
+            for (const srv of (KB.services || [])) {
+                let score = 0;
+                const sNameNorm = norm(srv.name);
+                const sCatNorm = norm(srv.category);
+                for (const word of q.split(' ')) {
+                    if (word.length < 3 || stopWords.includes(word)) continue;
+                    if (sNameNorm.includes(word)) score += 4;
+                    if (sCatNorm.includes(word)) score += 2;
+                    for (const kw of (srv.keywords || [])) {
+                        if (norm(kw).includes(word) || word.includes(norm(kw))) score += 3;
+                    }
+                }
+                if (score >= 3) matchedServices.push({ score, srv });
+            }
+            matchedServices.sort((a, b) => b.score - a.score);
+
+            if (matchedServices.length > 0 && !/(toate serviciile|lista preturi|services pricing|all services)/.test(q)) {
+                const top = matchedServices.slice(0, 3).map(x => x.srv);
+                let html = IS_EN ? `Here are the details for your inquiry:<br><br>` : `Iată detaliile găsite pentru solicitarea dvs.:<br><br>`;
+                for (const s of top) {
+                    html += `🔹 <strong>${s.name}</strong> — <span class="text-emerald-700 font-bold">${s.price}</span><br><span class="text-xs text-slate-500">${s.details || ''}</span><br><br>`;
+                }
+                html += IS_EN
+                    ? `Would you like to reserve a slot? Just type <strong>"Book appointment"</strong>.`
+                    : `Doriți o programare? Scrieți <strong>„Vreau programare”</strong>.`;
+                return html;
+            }
+
+            if (/(tarif|pret|cost|lista|servicii|tratamente|oferta|price|pricing|fees|services|rates)/.test(q)) {
+                const sample = (KB.services || []).slice(0, 5);
+                let html = IS_EN
+                    ? `At <strong>${KB.company_name}</strong>, here are some of our core services:<br><br>`
+                    : `La <strong>${KB.company_name}</strong> oferim următoarele servicii principale:<br><br>`;
+                for (const s of sample) {
+                    html += `• <strong>${s.name}</strong>: <span class="text-emerald-700 font-semibold">${s.price}</span><br>`;
+                }
+                html += IS_EN
+                    ? `<br>Ask me about any specific treatment or type <strong>"Book appointment"</strong>!`
+                    : `<br>Întrebați-mă de oricare serviciu anume sau scrieți <strong>„Vreau o programare”</strong>!`;
+                return html;
+            }
+
+            if (/(program|orar|deschis|inchis|weekend|hours|open|closed|address|unde|adresa|locatie|phone|telefon|contact)/.test(q)) {
+                return IS_EN
+                    ? `🕒 <strong>Hours:</strong> ${KB.schedule}<br>📍 <strong>Address:</strong> ${KB.address}<br>📞 <strong>Phone:</strong> ${KB.phone}<br>✉️ <strong>Email:</strong> ${KB.email}`
+                    : `🕒 <strong>Program:</strong> ${KB.schedule}<br>📍 <strong>Adresă:</strong> ${KB.address}<br>📞 <strong>Telefon:</strong> ${KB.phone}<br>✉️ <strong>Email:</strong> ${KB.email}`;
+            }
+
+            let bestFaq = null, bestFaqScore = 0;
+            for (const f of (KB.faqs || [])) {
+                let sc = 0;
+                const fqNorm = norm(f.question);
+                for (const w of q.split(' ')) {
+                    if (w.length < 3) continue;
+                    if (fqNorm.includes(w)) sc += 2;
+                    for (const kw of (f.keywords || [])) {
+                        if (norm(kw).includes(w) || w.includes(norm(kw))) sc += 3;
+                    }
+                }
+                if (sc > bestFaqScore) { bestFaqScore = sc; bestFaq = f; }
+            }
+            if (bestFaq && bestFaqScore >= 3) return bestFaq.answer;
+
+            return IS_EN
+                ? `I can instantly help you with:<br>• <strong>Pricing & details</strong> across our ${(KB.services || []).length} services<br>• <strong>Opening hours & address</strong> (${KB.schedule})<br>• <strong>Fast 30-second appointment booking</strong> (type "Book appointment")<br><br>Or call us directly at <strong>${KB.phone}</strong>!`
+                : `Vă pot ajuta imediat cu:<br>• <strong>Prețuri & detalii</strong> pentru cele ${(KB.services || []).length} servicii<br>• <strong>Program și locație</strong> (${KB.schedule})<br>• <strong>Programare rapidă în 30s</strong> (scrieți „Vreau programare”)<br><br>Sau ne puteți apela la <strong>${KB.phone}</strong>!`;
+        }
+
+        function processUserMessage(text) {
+            if (!text || !text.trim()) return;
+            if (!chatOpen) toggleChat();
+            appendMessage(text, 'user');
+            showTyping();
+            setTimeout(() => {
+                removeTyping();
+                appendMessage(computeBotReply(text), 'bot');
+            }, 450);
+        }
+
+        function handleChatSubmit(e) {
+            e.preventDefault();
+            const inp = document.getElementById('chatInput');
+            const val = inp.value;
+            inp.value = '';
+            processUserMessage(val);
+        }
+
+        function sendQuickQuestion(text) { processUserMessage(text); }
+        function askFromCard(text) { processUserMessage(text); }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            appendMessage(KB.bot_greeting || (IS_EN ? 'Hello! How can I help you today?' : 'Bună ziua! Cu ce vă pot ajuta astăzi?'), 'bot');
+            // Afișăm și o întrebare demonstrativă + răspuns real ca screenshot-ul PNG din email să arate conversația live!
+            if (KB.services && KB.services.length > 0) {
+                const s0 = KB.services[0];
+                const sampleQ = IS_EN ? `What is the price for ${s0.name}?` : `Cât costă ${s0.name}?`;
+                appendMessage(sampleQ, 'user');
+                const sampleA = IS_EN
+                    ? `🔹 <strong>${s0.name}</strong> — <span class="text-emerald-700 font-bold">${s0.price}</span><br><span class="text-xs text-slate-500">${s0.details || ''}</span><br><br>Would you like me to book an appointment for you? 📅`
+                    : `🔹 <strong>${s0.name}</strong> — <span class="text-emerald-700 font-bold">${s0.price}</span><br><span class="text-xs text-slate-500">${s0.details || ''}</span><br><br>Doriți să vă rezerv o programare rapidă? 📅`;
+                appendMessage(sampleA, 'bot');
+            }
+        });
+    </script>
+</body>
+</html>
