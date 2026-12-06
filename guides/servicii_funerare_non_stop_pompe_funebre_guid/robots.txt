@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web-ai-demos.github.io/demos/guides/servicii_funerare_non_stop_pompe_funebre_guid/sitemap.xml
