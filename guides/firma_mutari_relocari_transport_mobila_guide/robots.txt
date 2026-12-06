@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web-ai-demos.github.io/demos/guides/firma_mutari_relocari_transport_mobila_guide/sitemap.xml
