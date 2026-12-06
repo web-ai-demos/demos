@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>24/7 AI Receptionist Demo — McGuires Electrical Contractors</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background: #f8fafc; color: #0f172a; }
+        .chat-scroll::-webkit-scrollbar { width: 6px; }
+        .chat-scroll::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+        @keyframes pulseRing {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.65); }
+            70% { transform: scale(1); box-shadow: 0 0 0 14px rgba(37, 99, 235, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 99, 235, 0); }
+        }
+        .pulse-btn { animation: pulseRing 2.2s infinite; }
+        .typing-dot { animation: typingBounce 1.2s infinite ease-in-out; }
+        .typing-dot:nth-child(2) { animation-delay: 0.15s; }
+        .typing-dot:nth-child(3) { animation-delay: 0.30s; }
+        @keyframes typingBounce {
+            0%, 80%, 100% { transform: translateY(0); opacity: 0.4; }
+            40% { transform: translateY(-4px); opacity: 1; }
+        }
+    </style>
+</head>
+<body class="min-h-screen pb-28">
+
+    <div class="bg-slate-900 text-white text-xs md:text-sm py-2.5 px-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-center">
+        <div>
+            🤖 <span class="text-amber-300 font-bold">LIVE INTERACTIVE DEMO:</span>
+            
+            24/7 AI Receptionist trained automatically on <strong>McGuires Electrical Contractors</strong>'s real services & pricing.
+            
+        </div>
+        <a href="https://buy.stripe.com/eVqcMY3ribYA98Md0Y1RC01" target="_blank"
+           class="inline-flex items-center gap-2 bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white font-extrabold px-4 py-1.5 rounded-xl shadow transition transform hover:scale-105 text-xs">
+            💳 Instant Checkout & Setup →
+        </a>
+    </div>
+
+    <header class="bg-white border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 md:px-8 py-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+            <div>
+                <span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-blue-50 text-blue-700 border border-blue-200 mb-2">
+                    Electrical Services
+                </span>
+                <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900">McGuires Electrical Contractors</h1>
+                <p class="text-slate-600 mt-2 max-w-2xl">McGuires Electrical Contractors is a family-owned and operated electrical company delivering licensed, insured, and timely residential and commercial services across Perth's southern suburbs. Every job is backed by a lifetime workmanship warranty.</p>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-sm space-y-1.5 min-w-[270px]">
+                <div class="font-bold text-slate-800 mb-1">📌 Extracted Business Info:</div>
+                <div class="text-slate-600">📞 <span class="font-semibold text-slate-900">0405 073 386</span></div>
+                <div class="text-slate-600">🕒 <span>Open 24/7 for emergency call-outs. Quotes and bookings available Monday to Friday, 7am to 5pm.</span></div>
+                <div class="text-slate-600">📍 <span>Hammond Park, WA</span></div>
+                <div class="pt-1">
+                    <a href="https://mcguireselectricalcontractors.com.au/" target="_blank" class="text-blue-600 hover:underline text-xs font-semibold">
+                        🔗 Open official website →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 md:px-8 py-8 space-y-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
+                <div class="text-blue-600 font-extrabold text-lg">⚡ 2-Second Replies (24/7)</div>
+                <p class="text-slate-600 text-sm mt-1">
+                    Never lose prospective clients browsing after 6:00 PM or on weekends when the front desk is closed.
+                </p>
+            </div>
+            <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
+                <div class="text-emerald-600 font-extrabold text-lg">💰 Exact Services & Pricing</div>
+                <p class="text-slate-600 text-sm mt-1">
+                    Pre-trained on 10 real services/fees and 12 FAQs from your website.
+                </p>
+            </div>
+            <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
+                <div class="text-indigo-600 font-extrabold text-lg">📅 Automated Lead & Booking Capture</div>
+                <p class="text-slate-600 text-sm mt-1">
+                    Collects desired service, preferred day/time, name, and phone number in 30 seconds.
+                </p>
+            </div>
+        </div>
+
+        <section class="pr-0 lg:pr-[410px]">
+            <div class="mb-5">
+                <h2 class="text-2xl font-extrabold text-slate-900">📋 Services & Fees Learned by Your AI Assistant</h2>
+                <p class="text-sm text-slate-500">Click any service card below to test the AI Receptionist!</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                
+                <div onclick="askFromCard('How much does Emergency Electrician cost?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">Emergency</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">Emergency Electrician</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">24/7 emergency response for power outages, tripping safety switches, and burning smells across Perth's southern suburbs.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            Custom Quote / Consultation
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Ask AI →</span>
+                    </div>
+                </div>
+                
+                <div onclick="askFromCard('How much does Switchboard Upgrades cost?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">Residential</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">Switchboard Upgrades</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Upgrade older ceramic rewireable fuses to modern safety switches and circuit breakers for optimal home safety.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            Custom Quote / Consultation
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Ask AI →</span>
+                    </div>
+                </div>
+                
+                <div onclick="askFromCard('How much does RCD Installation & Testing cost?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">Safety & Compliance</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">RCD Installation & Testing</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Install and test safety switches (RCDs) to meet Western Australian sale and rental property requirements.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            Custom Quote / Consultation
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Ask AI →</span>
+                    </div>
+                </div>
+                
+                <div onclick="askFromCard('How much does Smoke Alarms cost?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">Safety & Compliance</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">Smoke Alarms</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Hardwired photoelectric smoke alarm installation and replacement to comply with WA laws and DFES recommendations.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            Custom Quote / Consultation
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Ask AI →</span>
+                    </div>
+                </div>
+                
+                <div onclick="askFromCard('How much does LED Downlight Installation cost?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">Installations</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">LED Downlight Installation</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Energy-efficient dimmable tri-colour LED downlight installation and halogen replacement with fixed-price quotes.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            Custom Quote / Consultation
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Ask AI →</span>
+                    </div>
+                </div>
+                
+                <div onclick="askFromCard('How much does Power Point Installation cost?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">Installations</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">Power Point Installation</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">New indoor, outdoor, USB, and double GPO power point installations with neat cable runs and fixed pricing.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            Custom Quote / Consultation
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Ask AI →</span>
+                    </div>
+                </div>
+                
+                <div onclick="askFromCard('How much does Ceiling Fan Installation cost?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">Installations</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">Ceiling Fan Installation</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Installation and replacement of DC ceiling fans with remote or wall controls, including alfresco-rated options.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            Custom Quote / Consultation
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Ask AI →</span>
+                    </div>
+                </div>
+                
+                <div onclick="askFromCard('How much does EV Charger Installation cost?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">Installations</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">EV Charger Installation</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Installation of 7kW and 22kW electric vehicle wallboxes, complete with load management and switchboard upgrades.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            Custom Quote / Consultation
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Ask AI →</span>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+    </main>
+
+    <!-- FLOATING CHAT WIDGET (BOTTOM-RIGHT) -->
+    <div id="chatWidgetContainer" class="fixed bottom-5 right-5 z-50 flex flex-col items-end">
+        <div id="chatWindow" class="w-[92vw] sm:w-[395px] h-[550px] max-h-[82vh] bg-white rounded-3xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden mb-3 transition-all duration-300">
+            <div class="bg-gradient-to-r from-blue-600 to-indigo-700 text-white px-5 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <div class="relative">
+                        <div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-lg font-bold">🤖</div>
+                        <span class="w-3 h-3 rounded-full bg-emerald-400 border-2 border-indigo-700 absolute bottom-0 right-0"></span>
+                    </div>
+                    <div>
+                        <div class="font-bold text-sm leading-tight">AI Receptionist — McGuires Electrical Cont</div>
+                        <div class="text-[11px] text-blue-100">Online 24/7 • Instant Replies</div>
+                    </div>
+                </div>
+                <button onclick="toggleChat()" class="text-white/80 hover:text-white text-xl font-bold px-2">✕</button>
+            </div>
+
+            <div id="chatMessages" class="flex-1 p-4 overflow-y-auto chat-scroll space-y-3 bg-slate-50"></div>
+
+            <div id="quickReplies" class="px-3 py-2 bg-white border-t border-slate-100 flex gap-1.5 overflow-x-auto">
+                
+                <button onclick="sendQuickQuestion(this.innerText)"
+                        class="shrink-0 text-xs bg-blue-50 hover:bg-blue-100 text-blue-700 font-semibold px-3 py-1.5 rounded-full border border-blue-200 transition">
+                    What areas do you service?
+                </button>
+                
+                <button onclick="sendQuickQuestion(this.innerText)"
+                        class="shrink-0 text-xs bg-blue-50 hover:bg-blue-100 text-blue-700 font-semibold px-3 py-1.5 rounded-full border border-blue-200 transition">
+                    How much does a service cost?
+                </button>
+                
+                <button onclick="sendQuickQuestion(this.innerText)"
+                        class="shrink-0 text-xs bg-blue-50 hover:bg-blue-100 text-blue-700 font-semibold px-3 py-1.5 rounded-full border border-blue-200 transition">
+                    Do you handle emergency call-outs?
+                </button>
+                
+                <button onclick="sendQuickQuestion(this.innerText)"
+                        class="shrink-0 text-xs bg-blue-50 hover:bg-blue-100 text-blue-700 font-semibold px-3 py-1.5 rounded-full border border-blue-200 transition">
+                    How do I book a quote?
+                </button>
+                
+            </div>
+
+            <form onsubmit="handleChatSubmit(event)" class="p-3 bg-white border-t border-slate-200 flex items-center gap-2">
+                <input id="chatInput" type="text" autocomplete="off"
+                       placeholder="Ask about pricing, hours, or book an appointment..."
+                       class="flex-1 text-sm px-4 py-2.5 rounded-xl bg-slate-100 focus:bg-white border border-transparent focus:border-blue-500 focus:outline-none">
+                <button type="submit"
+                        class="bg-blue-600 hover:bg-blue-700 text-white font-bold px-4 py-2.5 rounded-xl text-sm transition shadow">
+                    Send
+                </button>
+            </form>
+        </div>
+
+        <button id="chatBubbleBtn" onclick="toggleChat()"
+                class="pulse-btn p-4 rounded-full bg-blue-600 hover:bg-blue-700 text-white shadow-xl flex items-center gap-2 font-bold text-sm">
+            <span class="text-xl">💬</span>
+            <span id="bubbleLabel" class="hidden">Chat with AI Reception</span>
+        </button>
+    </div>
+
+    <script>
+        const KB = {"lang": "en", "company_name": "McGuires Electrical Contractors", "industry": "Electrical Services", "tagline": "Trusted Local Electricians in Perth's Southern Suburbs", "description": "McGuires Electrical Contractors is a family-owned and operated electrical company delivering licensed, insured, and timely residential and commercial services across Perth's southern suburbs. Every job is backed by a lifetime workmanship warranty.", "phone": "0405 073 386", "email": "info@mcguireselectricalcontractors.com.au", "address": "Hammond Park, WA", "schedule": "Open 24/7 for emergency call-outs. Quotes and bookings available Monday to Friday, 7am to 5pm.", "theme_hex": "#2563eb", "bot_greeting": "Welcome to McGuires Electrical Contractors! I'm your 24/7 virtual assistant. How can I help you with your electrical needs, quotes, or emergency services today?", "quick_questions": ["What areas do you service?", "How much does a service cost?", "Do you handle emergency call-outs?", "How do I book a quote?"], "services": [{"category": "Emergency", "name": "Emergency Electrician", "price": "Custom Quote / Consultation", "details": "24/7 emergency response for power outages, tripping safety switches, and burning smells across Perth's southern suburbs.", "keywords": ["emergency", "after hours", "power outage", "tripping switch", "burning smell"]}, {"category": "Residential", "name": "Switchboard Upgrades", "price": "Custom Quote / Consultation", "details": "Upgrade older ceramic rewireable fuses to modern safety switches and circuit breakers for optimal home safety.", "keywords": ["switchboard", "fuse box", "circuit breaker", "upgrade", "rewireable"]}, {"category": "Safety & Compliance", "name": "RCD Installation & Testing", "price": "Custom Quote / Consultation", "details": "Install and test safety switches (RCDs) to meet Western Australian sale and rental property requirements.", "keywords": ["rcd", "safety switch", "testing", "rental compliance", "sale requirement"]}, {"category": "Safety & Compliance", "name": "Smoke Alarms", "price": "Custom Quote / Consultation", "details": "Hardwired photoelectric smoke alarm installation and replacement to comply with WA laws and DFES recommendations.", "keywords": ["smoke alarm", "smoke detector", "hardwired", "photoelectric", "compliance"]}, {"category": "Installations", "name": "LED Downlight Installation", "price": "Custom Quote / Consultation", "details": "Energy-efficient dimmable tri-colour LED downlight installation and halogen replacement with fixed-price quotes.", "keywords": ["downlights", "led", "lighting", "globes", "dimmer"]}, {"category": "Installations", "name": "Power Point Installation", "price": "Custom Quote / Consultation", "details": "New indoor, outdoor, USB, and double GPO power point installations with neat cable runs and fixed pricing.", "keywords": ["power point", "gpo", "outlet", "usb socket", "extra plug"]}, {"category": "Installations", "name": "Ceiling Fan Installation", "price": "Custom Quote / Consultation", "details": "Installation and replacement of DC ceiling fans with remote or wall controls, including alfresco-rated options.", "keywords": ["ceiling fan", "dc fan", "remote control", "alfresco fan", "cooling"]}, {"category": "Installations", "name": "EV Charger Installation", "price": "Custom Quote / Consultation", "details": "Installation of 7kW and 22kW electric vehicle wallboxes, complete with load management and switchboard upgrades.", "keywords": ["ev charger", "electric vehicle", "wallbox", "car charger", "7kw", "22kw"]}, {"category": "Installations", "name": "Split-System Air Conditioning", "price": "Custom Quote / Consultation", "details": "Electrical connection and installation for split-system air conditioners with dedicated circuits and tidy pipework.", "keywords": ["air conditioning", "split system", "ac installation", "cooling", "heating"]}, {"category": "Commercial", "name": "Commercial Electrical", "price": "Custom Quote / Consultation", "details": "Fit-outs, three-phase power, LED upgrades, test and tag, and scheduled maintenance for shops, offices, and warehouses.", "keywords": ["commercial", "shop fit out", "three phase", "test and tag", "warehouse"]}], "faqs": [{"question": "What areas do you service?", "answer": "We service Perth's southern suburbs including Jandakot, Success, Hammond Park, Cockburn Central, Atwell, Aubin Grove, Beeliar, Bibra Lake, Canning Vale, Piara Waters, and surrounding areas.", "keywords": ["areas", "suburbs", "location", "service area", "perth south"]}, {"question": "Are you available for emergencies outside business hours?", "answer": "Yes, we are open 24/7 for emergency call-outs such as power outages, tripping safety switches, and burning smells from switchboards.", "keywords": ["emergency", "24/7", "after hours", "urgent", "call out"]}, {"question": "What is included with your electrical jobs?", "answer": "Every job comes with a complimentary $199 electrical safety inspection checking your switchboard, safety switches, smoke alarms, and key circuits, plus our lifetime workmanship warranty.", "keywords": ["safety inspection", "warranty", "free", "workmanship", "included"]}, {"question": "Are your electricians licensed and insured?", "answer": "Yes, we are fully licensed WA electricians holding Electrical Contractor Licence EC16002, complete with public liability insurance.", "keywords": ["licensed", "insured", "licence", "ec16002", "qualified"]}, {"question": "Can you provide commercial after-hours services?", "answer": "Yes, we handle commercial electrical work with minimum disruption to trade, including scheduled after-hours and weekend shutdowns.", "keywords": ["commercial", "after hours", "retail", "shutdown", "business"]}, {"question": "What are the rules for RCDs and smoke alarms in rental homes?", "answer": "Western Australia requires at least two RCD safety switches protecting every power and lighting circuit, plus working mains-powered smoke alarms under ten years old before a home is sold or rented.", "keywords": ["rcd", "smoke alarm", "rental", "selling", "compliance"]}, {"question": "How do I request a quote?", "answer": "You can call us directly on 0405 073 386 or fill out our online quote request with a few details and a photo of your switchboard for a fast, fixed price.", "keywords": ["quote", "price", "estimate", "request", "cost"]}, {"question": "Do you offer a workmanship warranty?", "answer": "Yes! Every single job we complete is backed by our lifetime workmanship warranty. If our workmanship ever lets you down, we come back and make it right.", "keywords": ["warranty", "guarantee", "lifetime", "workmanship", "quality"]}, {"question": "Can you install EV chargers?", "answer": "Yes, we install 7kW and 22kW electric vehicle wallboxes across Perth's southern suburbs, including any necessary load management and switchboard upgrades.", "keywords": ["ev charger", "electric vehicle", "wallbox", "car charger"]}, {"question": "When are regular quotes and bookings handled?", "answer": "Our office for standard quotes and bookings is open Monday to Friday from 7:00am to 5:00pm.", "keywords": ["hours", "booking", "office hours", "monday to friday", "schedule"]}, {"question": "Do you handle ceiling fan replacements?", "answer": "Yes, we install and replace ceiling fans including DC fans, remote or wall controls, and alfresco-rated models.", "keywords": ["ceiling fan", "replace fan", "install fan", "dc fan"]}, {"question": "Are you a franchise or local business?", "answer": "We are a local family-owned and operated business run by Matthew and Emily, not a franchise or call center.", "keywords": ["family owned", "local business", "franchise", "matthew and emily"]}], "whatsapp_pitch": "Hello! I noticed you explore McGuires Electrical Contractors. We've built a custom 24/7 AI Receptionist trained specifically on your local electrical services and pricing. Would you like a quick 30-second demo of how it can capture leads for your business?"};
+        const IS_EN = (KB.lang === 'en');
+        let chatOpen = true;
+        let bookingState = null;
+
+        function norm(str) {
+            return (str || '')
+                .toLowerCase()
+                .normalize('NFD')
+                .replace(/[\u0300-\u036f]/g, '')
+                .replace(/[^a-z0-9\s]/g, ' ')
+                .replace(/\s+/g, ' ')
+                .trim();
+        }
+
+        function toggleChat() {
+            const win = document.getElementById('chatWindow');
+            const lbl = document.getElementById('bubbleLabel');
+            chatOpen = !chatOpen;
+            win.style.display = chatOpen ? 'flex' : 'none';
+            lbl.classList.toggle('hidden', chatOpen);
+        }
+
+        function appendMessage(htmlText, sender = 'bot') {
+            const box = document.getElementById('chatMessages');
+            const wrap = document.createElement('div');
+            wrap.className = sender === 'user' ? 'flex justify-end' : 'flex justify-start';
+            const bubble = document.createElement('div');
+            bubble.className = sender === 'user'
+                ? 'max-w-[82%] bg-blue-600 text-white text-sm px-4 py-2.5 rounded-2xl rounded-br-sm shadow-sm'
+                : 'max-w-[88%] bg-white text-slate-800 text-sm px-4 py-3 rounded-2xl rounded-bl-sm border border-slate-200 shadow-sm leading-relaxed';
+            bubble.innerHTML = htmlText;
+            wrap.appendChild(bubble);
+            box.appendChild(wrap);
+            box.scrollTop = box.scrollHeight;
+        }
+
+        function showTyping() {
+            const box = document.getElementById('chatMessages');
+            const el = document.createElement('div');
+            el.id = 'typingIndicator';
+            el.className = 'flex justify-start';
+            el.innerHTML = `<div class="bg-white border border-slate-200 px-4 py-3 rounded-2xl rounded-bl-sm flex gap-1.5 items-center">
+                <span class="w-2 h-2 rounded-full bg-slate-400 typing-dot"></span>
+                <span class="w-2 h-2 rounded-full bg-slate-400 typing-dot"></span>
+                <span class="w-2 h-2 rounded-full bg-slate-400 typing-dot"></span>
+            </div>`;
+            box.appendChild(el);
+            box.scrollTop = box.scrollHeight;
+        }
+
+        function removeTyping() {
+            const el = document.getElementById('typingIndicator');
+            if (el) el.remove();
+        }
+
+        function computeBotReply(userRaw) {
+            const q = norm(userRaw);
+
+            if (bookingState) {
+                if (['anuleaza', 'renunta', 'stop', 'cancel'].includes(q)) {
+                    bookingState = null;
+                    return IS_EN
+                        ? 'Appointment request cancelled. How else can I help you today?'
+                        : 'Am anulat solicitarea de programare. Cu ce altceva vă pot ajuta?';
+                }
+                if (bookingState.step === 'service') {
+                    bookingState.service = userRaw.trim();
+                    bookingState.step = 'datetime';
+                    return IS_EN
+                        ? `Great! For <strong>${bookingState.service}</strong>, what day and time works best for you? (e.g., <em>Tomorrow afternoon</em> or <em>Thursday at 2 PM</em>)`
+                        : `Excelent! Pentru <strong>${bookingState.service}</strong>, în ce zi și interval orar v-ar fi comod? (ex: <em>Mâine după 15:00</em>)`;
+                }
+                if (bookingState.step === 'datetime') {
+                    bookingState.datetime = userRaw.trim();
+                    bookingState.step = 'contact';
+                    return IS_EN
+                        ? `Got it (${bookingState.datetime}). Please share your <strong>full name and phone number</strong> so our team can confirm your slot:`
+                        : `Perfect (${bookingState.datetime}). Lăsați-mi vă rog <strong>numele dvs. și numărul de telefon</strong> pentru confirmare:`;
+                }
+                if (bookingState.step === 'contact') {
+                    const s1 = bookingState.service, s2 = bookingState.datetime, s3 = userRaw.trim();
+                    bookingState = null;
+                    return IS_EN
+                        ? `✅ <strong>Appointment Request Received!</strong><br><br>• <strong>Service:</strong> ${s1}<br>• <strong>Preferred Time:</strong> ${s2}<br>• <strong>Contact:</strong> ${s3}<br><br>Our front desk at <strong>${KB.company_name}</strong> has been notified and will confirm shortly! 📞`
+                        : `✅ <strong>Solicitare înregistrată cu succes!</strong><br><br>• <strong>Serviciu:</strong> ${s1}<br>• <strong>Interval:</strong> ${s2}<br>• <strong>Contact:</strong> ${s3}<br><br>Echipa <strong>${KB.company_name}</strong> vă va confirma telefonic în cel mai scurt timp! 📞`;
+                }
+            }
+
+            if (/(programar|programez|rezerv|loc liber|consultatie|book|appointment|schedule a|slot)/.test(q) && !/(cat costa|pret|tarif|price|cost|much)/.test(q)) {
+                bookingState = { step: 'service', service: '', datetime: '' };
+                return IS_EN
+                    ? `I'd be happy to help you book an appointment at <strong>${KB.company_name}</strong>! 📅<br><br>Which service or treatment would you like to book?`
+                    : `Cu mare drag vă ajut cu o programare la <strong>${KB.company_name}</strong>! 📅<br><br>Pentru ce serviciu doriți programarea?`;
+            }
+
+            let matchedServices = [];
+            const stopWords = ['cat', 'costa', 'pret', 'tarif', 'aveti', 'pentru', 'how', 'much', 'does', 'cost', 'price', 'for', 'the', 'what', 'are'];
+            for (const srv of (KB.services || [])) {
+                let score = 0;
+                const sNameNorm = norm(srv.name);
+                const sCatNorm = norm(srv.category);
+                for (const word of q.split(' ')) {
+                    if (word.length < 3 || stopWords.includes(word)) continue;
+                    if (sNameNorm.includes(word)) score += 4;
+                    if (sCatNorm.includes(word)) score += 2;
+                    for (const kw of (srv.keywords || [])) {
+                        if (norm(kw).includes(word) || word.includes(norm(kw))) score += 3;
+                    }
+                }
+                if (score >= 3) matchedServices.push({ score, srv });
+            }
+            matchedServices.sort((a, b) => b.score - a.score);
+
+            if (matchedServices.length > 0 && !/(toate serviciile|lista preturi|services pricing|all services)/.test(q)) {
+                const top = matchedServices.slice(0, 3).map(x => x.srv);
+                let html = IS_EN ? `Here are the details for your inquiry:<br><br>` : `Iată detaliile găsite pentru solicitarea dvs.:<br><br>`;
+                for (const s of top) {
+                    html += `🔹 <strong>${s.name}</strong> — <span class="text-emerald-700 font-bold">${s.price}</span><br><span class="text-xs text-slate-500">${s.details || ''}</span><br><br>`;
+                }
+                html += IS_EN
+                    ? `Would you like to reserve a slot? Just type <strong>"Book appointment"</strong>.`
+                    : `Doriți o programare? Scrieți <strong>„Vreau programare”</strong>.`;
+                return html;
+            }
+
+            if (/(tarif|pret|cost|lista|servicii|tratamente|oferta|price|pricing|fees|services|rates)/.test(q)) {
+                const sample = (KB.services || []).slice(0, 5);
+                let html = IS_EN
+                    ? `At <strong>${KB.company_name}</strong>, here are some of our core services:<br><br>`
+                    : `La <strong>${KB.company_name}</strong> oferim următoarele servicii principale:<br><br>`;
+                for (const s of sample) {
+                    html += `• <strong>${s.name}</strong>: <span class="text-emerald-700 font-semibold">${s.price}</span><br>`;
+                }
+                html += IS_EN
+                    ? `<br>Ask me about any specific treatment or type <strong>"Book appointment"</strong>!`
+                    : `<br>Întrebați-mă de oricare serviciu anume sau scrieți <strong>„Vreau o programare”</strong>!`;
+                return html;
+            }
+
+            if (/(program|orar|deschis|inchis|weekend|hours|open|closed|address|unde|adresa|locatie|phone|telefon|contact)/.test(q)) {
+                return IS_EN
+                    ? `🕒 <strong>Hours:</strong> ${KB.schedule}<br>📍 <strong>Address:</strong> ${KB.address}<br>📞 <strong>Phone:</strong> ${KB.phone}<br>✉️ <strong>Email:</strong> ${KB.email}`
+                    : `🕒 <strong>Program:</strong> ${KB.schedule}<br>📍 <strong>Adresă:</strong> ${KB.address}<br>📞 <strong>Telefon:</strong> ${KB.phone}<br>✉️ <strong>Email:</strong> ${KB.email}`;
+            }
+
+            let bestFaq = null, bestFaqScore = 0;
+            for (const f of (KB.faqs || [])) {
+                let sc = 0;
+                const fqNorm = norm(f.question);
+                for (const w of q.split(' ')) {
+                    if (w.length < 3) continue;
+                    if (fqNorm.includes(w)) sc += 2;
+                    for (const kw of (f.keywords || [])) {
+                        if (norm(kw).includes(w) || w.includes(norm(kw))) sc += 3;
+                    }
+                }
+                if (sc > bestFaqScore) { bestFaqScore = sc; bestFaq = f; }
+            }
+            if (bestFaq && bestFaqScore >= 3) return bestFaq.answer;
+
+            return IS_EN
+                ? `I can instantly help you with:<br>• <strong>Pricing & details</strong> across our ${(KB.services || []).length} services<br>• <strong>Opening hours & address</strong> (${KB.schedule})<br>• <strong>Fast 30-second appointment booking</strong> (type "Book appointment")<br><br>Or call us directly at <strong>${KB.phone}</strong>!`
+                : `Vă pot ajuta imediat cu:<br>• <strong>Prețuri & detalii</strong> pentru cele ${(KB.services || []).length} servicii<br>• <strong>Program și locație</strong> (${KB.schedule})<br>• <strong>Programare rapidă în 30s</strong> (scrieți „Vreau programare”)<br><br>Sau ne puteți apela la <strong>${KB.phone}</strong>!`;
+        }
+
+        function processUserMessage(text) {
+            if (!text || !text.trim()) return;
+            if (!chatOpen) toggleChat();
+            appendMessage(text, 'user');
+            showTyping();
+            setTimeout(() => {
+                removeTyping();
+                appendMessage(computeBotReply(text), 'bot');
+            }, 450);
+        }
+
+        function handleChatSubmit(e) {
+            e.preventDefault();
+            const inp = document.getElementById('chatInput');
+            const val = inp.value;
+            inp.value = '';
+            processUserMessage(val);
+        }
+
+        function sendQuickQuestion(text) { processUserMessage(text); }
+        function askFromCard(text) { processUserMessage(text); }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            appendMessage(KB.bot_greeting || (IS_EN ? 'Hello! How can I help you today?' : 'Bună ziua! Cu ce vă pot ajuta astăzi?'), 'bot');
+            // Afișăm și o întrebare demonstrativă + răspuns real ca screenshot-ul PNG din email să arate conversația live!
+            if (KB.services && KB.services.length > 0) {
+                const s0 = KB.services[0];
+                const sampleQ = IS_EN ? `What is the price for ${s0.name}?` : `Cât costă ${s0.name}?`;
+                appendMessage(sampleQ, 'user');
+                const sampleA = IS_EN
+                    ? `🔹 <strong>${s0.name}</strong> — <span class="text-emerald-700 font-bold">${s0.price}</span><br><span class="text-xs text-slate-500">${s0.details || ''}</span><br><br>Would you like me to book an appointment for you? 📅`
+                    : `🔹 <strong>${s0.name}</strong> — <span class="text-emerald-700 font-bold">${s0.price}</span><br><span class="text-xs text-slate-500">${s0.details || ''}</span><br><br>Doriți să vă rezerv o programare rapidă? 📅`;
+                appendMessage(sampleA, 'bot');
+            }
+        });
+    </script>
+</body>
+</html>
