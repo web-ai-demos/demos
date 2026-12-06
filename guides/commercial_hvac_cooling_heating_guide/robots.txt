@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web-ai-demos.github.io/demos/guides/commercial_hvac_cooling_heating_guide/sitemap.xml
