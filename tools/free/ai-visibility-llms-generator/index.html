@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free AI Search Visibility (llms.txt, robots.txt &amp; Schema JSON-LD) Generator</title>
+  <meta name="description" content="Generate a valid llms.txt file, robots.txt AI crawler allow rules (GPTBot, PerplexityBot, ClaudeBot), and Organization/FAQPage JSON-LD schema in 1 click.">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen font-sans">
+  <main class="max-w-5xl mx-auto px-5 py-10 space-y-8">
+    <div class="flex items-center justify-between text-xs text-slate-400">
+      <a href="../" class="hover:text-amber-400">← Back to Free Business Tools</a>
+      <span class="text-amber-400 font-semibold">2026 GEO / AI Search Readiness</span>
+    </div>
+
+    <header class="space-y-2">
+      <h1 class="text-3xl md:text-4xl font-extrabold">Free <code>llms.txt</code> &amp; AI Search Schema Generator</h1>
+      <p class="text-slate-300 text-sm">Make your website readable and citable by ChatGPT Search, Perplexity, Claude, and Gemini in 30 seconds.</p>
+    </header>
+
+    <section class="bg-slate-900 border border-slate-800 rounded-2xl p-6 grid md:grid-cols-2 gap-4 text-sm">
+      <label class="space-y-1">
+        <span class="text-xs text-slate-400 font-bold">Business / Brand Name</span>
+        <input id="bName" type="text" value="Apex Dental Studio" oninput="gen()" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-white">
+      </label>
+      <label class="space-y-1">
+        <span class="text-xs text-slate-400 font-bold">Website URL</span>
+        <input id="bUrl" type="text" value="https://apexdental.example.com" oninput="gen()" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-white">
+      </label>
+      <label class="space-y-1 md:col-span-2">
+        <span class="text-xs text-slate-400 font-bold">1-Sentence Description (what you do &amp; where)</span>
+        <input id="bDesc" type="text" value="Modern cosmetic and emergency dental clinic offering implants, whitening, and 24/7 online booking." oninput="gen()" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-white">
+      </label>
+      <label class="space-y-1 md:col-span-2">
+        <span class="text-xs text-slate-400 font-bold">Key Pages (one per line: Label | Path)</span>
+        <textarea id="bPages" rows="3" oninput="gen()" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 font-mono text-xs text-white">Services &amp; Pricing | /pricing
+Book Appointment | /booking
+FAQ | /faq</textarea>
+      </label>
+    </section>
+
+    <section class="grid md:grid-cols-2 gap-5">
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 space-y-3">
+        <div class="flex items-center justify-between">
+          <h2 class="font-bold text-amber-300">1. Upload as <code>/llms.txt</code></h2>
+          <button onclick="copyEl('outLlms')" class="text-xs bg-amber-400 text-slate-950 font-bold px-3 py-1 rounded-lg">Copy</button>
+        </div>
+        <pre id="outLlms" class="bg-slate-950 border border-slate-800 rounded-xl p-4 text-xs text-emerald-300 overflow-x-auto whitespace-pre-wrap"></pre>
+      </div>
+
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 space-y-3">
+        <div class="flex items-center justify-between">
+          <h2 class="font-bold text-sky-300">2. Allow AI Bots in <code>/robots.txt</code> + Schema</h2>
+          <button onclick="copyEl('outSchema')" class="text-xs bg-sky-400 text-slate-950 font-bold px-3 py-1 rounded-lg">Copy</button>
+        </div>
+        <pre id="outSchema" class="bg-slate-950 border border-slate-800 rounded-xl p-4 text-xs text-sky-200 overflow-x-auto whitespace-pre-wrap"></pre>
+      </div>
+    </section>
+
+    <aside class="bg-slate-900 border border-emerald-500/30 rounded-2xl p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div>
+        <div class="text-xs font-bold text-emerald-400">AGENCY BULK AUDITING &amp; AI OPS TOOLKIT</div>
+        <p class="text-sm text-slate-300 mt-1">Need automated client quotes, invoice-to-Excel bots, and n8n workflows? Grab our complete toolkit.</p>
+      </div>
+      <a href="https://acghitza.gumroad.com/l/spumze" target="_blank" class="shrink-0 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs px-4 py-2.5 rounded-xl">Get AI Ops Toolkit ($39) →</a>
+    </aside>
+  </main>
+
+  <script>
+    function gen() {
+      const name = document.getElementById('bName').value.trim() || 'My Company';
+      const base = (document.getElementById('bUrl').value.trim() || 'https://example.com').replace(/\/$/, '');
+      const desc = document.getElementById('bDesc').value.trim() || '';
+      const lines = document.getElementById('bPages').value.split('\n').map(l => l.trim()).filter(Boolean).map(l => {
+        const [lbl, path] = l.split('|').map(s => s.trim());
+        const full = (path && path.startsWith('http')) ? path : base + (path || '/');
+        return `- [${lbl || full}](${full})`;
+      });
+      document.getElementById('outLlms').textContent = `# ${name}\n\n> ${desc}\n\n## Core Pages\n- [Homepage](${base}/)\n${lines.join('\n')}`;
+
+      const schema = {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": name,
+        "url": base + "/",
+        "description": desc
+      };
+      document.getElementById('outSchema').textContent =
+`# Add to /robots.txt:
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+
+<!-- Paste inside <head> -->
+<script type="application/ld+json">
+${JSON.stringify(schema, null, 2)}
+</` + `script>`;
+    }
+    function copyEl(id) {
+      navigator.clipboard.writeText(document.getElementById(id).textContent);
+    }
+    gen();
+  </script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator Comparativ Taxe PFA vs. SRL Micro vs. Profit România 2026</title>
+  <meta name="description" content="Compară instant venitul net lunar între PFA Sistem Real, SRL Microîntreprindere și SRL Impozit pe Profit în România 2026. Parametri editabili.">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen font-sans">
+  <main class="max-w-5xl mx-auto px-5 py-10 space-y-8">
+    <div class="flex items-center justify-between text-xs text-slate-400">
+      <a href="../" class="hover:text-sky-400">← Înapoi la toate uneltele gratuite</a>
+      <span>Estimare orientativă — verifică final cu un contabil autorizat</span>
+    </div>
+
+    <header class="space-y-2">
+      <h1 class="text-3xl md:text-4xl font-extrabold">Calculator PFA vs. SRL (Micro &amp; Profit) 2026</h1>
+      <p class="text-slate-300 text-sm">Introdu încasările și cheltuielile lunare pentru a vedea instant câți bani net îți rămân în mână pe fiecare formă juridică.</p>
+    </header>
+
+    <section class="bg-slate-900 border border-slate-800 rounded-2xl p-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
+      <label class="space-y-1">
+        <span class="text-xs text-slate-400 font-bold">Venit Lunar Brut (RON)</span>
+        <input id="rev" type="number" value="15000" min="0" step="500" oninput="calc()" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 font-bold text-white">
+      </label>
+      <label class="space-y-1">
+        <span class="text-xs text-slate-400 font-bold">Cheltuieli Deductibile / lună (RON)</span>
+        <input id="exp" type="number" value="1500" min="0" step="100" oninput="calc()" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 font-bold text-white">
+      </label>
+      <label class="space-y-1">
+        <span class="text-xs text-slate-400 font-bold">Salariu Minim Brut (RON)</span>
+        <input id="minWage" type="number" value="4050" min="3000" step="50" oninput="calc()" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 font-bold text-white">
+      </label>
+      <label class="space-y-1">
+        <span class="text-xs text-slate-400 font-bold">Impozit Dividende (%)</span>
+        <input id="divRate" type="number" value="10" min="5" max="25" step="1" oninput="calc()" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 font-bold text-white">
+      </label>
+    </section>
+
+    <section id="cards" class="grid md:grid-cols-3 gap-5"></section>
+
+    <aside class="bg-slate-900 border border-emerald-500/30 rounded-2xl p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div>
+        <div class="text-xs font-bold text-emerald-400">EVIDENȚĂ AUTOMATĂ A FACTURILOR PENTRU PFA / SRL</div>
+        <p class="text-sm text-slate-300 mt-1">Scanează bonurile și facturile pe Telegram și primești registrul Excel cu TVA calculat automat (+ 3 fluxuri n8n incluse).</p>
+      </div>
+      <a href="https://acghitza.gumroad.com/l/spumze" target="_blank" class="shrink-0 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs px-4 py-2.5 rounded-xl">Vezi Toolkit-ul ($39) →</a>
+    </aside>
+  </main>
+
+  <script>
+    const fmt = n => Math.round(n).toLocaleString('ro-RO') + ' RON';
+    function calc() {
+      const revM = Math.max(0, Number(document.getElementById('rev').value) || 0);
+      const expM = Math.max(0, Number(document.getElementById('exp').value) || 0);
+      const mw = Math.max(3000, Number(document.getElementById('minWage').value) || 4050);
+      const divPct = Math.max(0, Number(document.getElementById('divRate').value) || 10) / 100;
+
+      const revY = revM * 12;
+      const expY = expM * 12;
+
+      // 1. PFA Sistem Real
+      const pfaGross = Math.max(0, revY - expY);
+      const pfaCasBase = pfaGross >= 24 * mw ? 24 * mw : (pfaGross >= 12 * mw ? 12 * mw : 0);
+      const pfaCas = pfaCasBase * 0.25;
+      const pfaCassBase = Math.min(60 * mw, Math.max(6 * mw, pfaGross));
+      const pfaCass = pfaGross > 0 ? pfaCassBase * 0.10 : 0;
+      const pfaTax = Math.max(0, pfaGross - pfaCas - pfaCass) * 0.10;
+      const pfaNetY = Math.max(0, pfaGross - pfaCas - pfaCass - pfaTax);
+
+      // Helper CASS dividende
+      const divCass = netDiv => netDiv >= 24 * mw ? 24 * mw * 0.10 : (netDiv >= 12 * mw ? 12 * mw * 0.10 : (netDiv >= 6 * mw ? 6 * mw * 0.10 : 0));
+
+      // 2. SRL Micro (1% / 3%, 1 angajat minim obligatoriu)
+      const salCostY = mw * 1.0225 * 12;
+      const salNetY = mw * 0.625 * 12;
+      const microRate = revY > 300000 ? 0.03 : 0.01;
+      const microTax = revY * microRate;
+      const microProfit = Math.max(0, revY - expY - salCostY - microTax - 4200); // ~350 RON/luna contabil
+      const microDivNet = microProfit * (1 - divPct);
+      const microNetY = salNetY + Math.max(0, microDivNet - divCass(microDivNet));
+
+      // 3. SRL Impozit pe Profit 16% (fără angajat obligatoriu)
+      const profBefore = Math.max(0, revY - expY - 4200);
+      const profTax = profBefore * 0.16;
+      const profAfter = profBefore - profTax;
+      const profDivNet = profAfter * (1 - divPct);
+      const profNetY = Math.max(0, profDivNet - divCass(profDivNet));
+
+      const opts = [
+        { name: 'PFA Sistem Real', netY: pfaNetY, accent: 'border-emerald-500', note: `CAS: ${fmt(pfaCas)}/an • CASS: ${fmt(pfaCass)}/an • Impozit 10%: ${fmt(pfaTax)}/an` },
+        { name: `SRL Micro (${Math.round(microRate*100)}%)`, netY: microNetY, accent: 'border-sky-500', note: `Include 1 salariu minim + contabil ~350 RON/lună • Impozit micro: ${fmt(microTax)}/an` },
+        { name: 'SRL Profit (16%)', netY: profNetY, accent: 'border-amber-500', note: `Fără angajat obligatoriu • Impozit profit 16%: ${fmt(profTax)}/an • Contabil ~350 RON/lună` },
+      ];
+      const best = Math.max(...opts.map(o => o.netY));
+      document.getElementById('cards').innerHTML = opts.map(o => {
+        const eff = revY > 0 ? ((1 - o.netY / revY) * 100).toFixed(1) : '0.0';
+        const win = o.netY === best && revY > 0;
+        return `
+          <div class="bg-slate-900 border-2 ${win ? o.accent : 'border-slate-800'} rounded-2xl p-6 space-y-3">
+            <div class="flex items-center justify-between">
+              <h2 class="font-bold text-lg">${o.name}</h2>
+              ${win ? '<span class="text-[11px] font-extrabold bg-emerald-500 text-slate-950 px-2.5 py-0.5 rounded-full">CEL MAI AVANTAJOS</span>' : ''}
+            </div>
+            <div>
+              <div class="text-xs text-slate-400">Net lunar estimat în mână:</div>
+              <div class="text-3xl font-extrabold text-white">${fmt(o.netY / 12)}</div>
+              <div class="text-xs text-slate-400 mt-1">Anual: <strong>${fmt(o.netY)}</strong> • Taxe + costuri totale: <strong>${eff}%</strong></div>
+            </div>
+            <p class="text-xs text-slate-400 border-t border-slate-800 pt-3">${o.note}</p>
+          </div>`;
+      }).join('');
+    }
+    calc();
+  </script>
+</body>
+</html>

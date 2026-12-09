@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convertor Gratuit e-Factura XML (ANAF) → PDF & CSV în Browser</title>
+  <meta name="description" content="Transformă gratuit fișierele XML e-Factura (UBL 2.1) din ANAF SPV în PDF curat de printat și tabel CSV. 100% privat, rulează local în browser.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #fff !important; color: #000 !important; }
+      #invoiceSheet { box-shadow: none !important; border: none !important; margin: 0 !important; padding: 0 !important; }
+    }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen font-sans">
+  <main class="max-w-4xl mx-auto px-5 py-10 space-y-6">
+    <div class="no-print flex items-center justify-between text-xs text-slate-400">
+      <a href="../" class="hover:text-emerald-400">← Înapoi la toate uneltele gratuite</a>
+      <span class="text-emerald-400 font-semibold">🔒 100% Local în browser (fișierul nu pleacă pe server)</span>
+    </div>
+
+    <header class="no-print space-y-2">
+      <h1 class="text-3xl md:text-4xl font-extrabold">Convertor e-Factura XML (ANAF) → PDF &amp; CSV</h1>
+      <p class="text-slate-300 text-sm">Încarcă fișierul <code>.xml</code> descărcat din SPV (ignoră <code>semnatura_*.xml</code>) și obții instant factura gata de tipărit sau salvat PDF + export CSV.</p>
+    </header>
+
+    <section class="no-print bg-slate-900 border-2 border-dashed border-slate-700 hover:border-emerald-400 rounded-2xl p-6 text-center space-y-4">
+      <input id="xmlInput" type="file" accept=".xml,text/xml,application/xml" class="block mx-auto text-sm text-slate-300 file:mr-4 file:py-2.5 file:px-4 file:rounded-xl file:border-0 file:bg-emerald-500 file:text-slate-950 file:font-bold hover:file:bg-emerald-400 cursor-pointer">
+      <div class="flex flex-wrap justify-center gap-3">
+        <button onclick="loadDemoXml()" class="text-xs bg-slate-800 hover:bg-slate-700 text-slate-200 px-4 py-2 rounded-lg border border-slate-700">Încearcă cu o factură demo</button>
+        <button id="btnPrint" onclick="window.print()" disabled class="text-xs bg-emerald-500 disabled:opacity-40 hover:bg-emerald-400 text-slate-950 font-bold px-4 py-2 rounded-lg">🖨️ Salvează PDF / Printează</button>
+        <button id="btnCsv" onclick="downloadCsv()" disabled class="text-xs bg-sky-500 disabled:opacity-40 hover:bg-sky-400 text-slate-950 font-bold px-4 py-2 rounded-lg">📊 Descarcă CSV (Excel)</button>
+      </div>
+      <div id="errBox" class="hidden text-xs text-rose-400 font-semibold"></div>
+    </section>
+
+    <section id="invoiceSheet" class="hidden bg-white text-slate-900 rounded-2xl p-8 shadow-2xl space-y-6"></section>
+
+    <aside class="no-print bg-slate-900 border border-emerald-500/30 rounded-2xl p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div>
+        <div class="text-xs font-bold text-emerald-400">VREI AUTOMATIZARE PE TELEFON + POZE FACTURI?</div>
+        <p class="text-sm text-slate-300 mt-1">Pachetul <strong>AI Business Ops Toolkit</strong> include botul Telegram (Poză/PDF/e-Factura XML → Excel cumulat + Devize PDF) + 3 fluxuri n8n.</p>
+      </div>
+      <a href="https://acghitza.gumroad.com/l/spumze" target="_blank" class="shrink-0 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs px-4 py-2.5 rounded-xl">Vezi Toolkit-ul ($39) →</a>
+    </aside>
+  </main>
+
+  <script>
+    let currentInv = null;
+    const byLocal = (node, name) => {
+      if (!node) return null;
+      for (const ch of node.children) {
+        if ((ch.localName || ch.tagName.split(':').pop()) === name) return ch;
+      }
+      return null;
+    };
+    const allLocal = (node, name) => {
+      if (!node) return [];
+      return Array.from(node.children).filter(ch => (ch.localName || ch.tagName.split(':').pop()) === name);
+    };
+    const getPath = (node, path) => {
+      let cur = node;
+      for (const seg of path.split('/')) { cur = byLocal(cur, seg); if (!cur) return ''; }
+      return (cur.textContent || '').trim();
+    };
+    const esc = s => String(s || '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+
+    function parseAndRender(xmlText) {
+      const errBox = document.getElementById('errBox');
+      errBox.classList.add('hidden');
+      const doc = new DOMParser().parseFromString(xmlText, 'application/xml');
+      if (doc.querySelector('parsererror')) {
+        errBox.textContent = 'Fișier XML invalid. Asigură-te că ai ales factura XML (nu semnatura_*.xml).';
+        errBox.classList.remove('hidden');
+        return;
+      }
+      const root = doc.documentElement;
+      const invId = getPath(root, 'ID') || 'N/A';
+      const issueDate = getPath(root, 'IssueDate');
+      const dueDate = getPath(root, 'DueDate');
+      const cur = getPath(root, 'DocumentCurrencyCode') || 'RON';
+      const sup = byLocal(byLocal(root, 'AccountingSupplierParty'), 'Party');
+      const cus = byLocal(byLocal(root, 'AccountingCustomerParty'), 'Party');
+      const supName = getPath(sup, 'PartyLegalEntity/RegistrationName') || getPath(sup, 'PartyName/Name');
+      const supTax = getPath(sup, 'PartyTaxScheme/CompanyID') || getPath(sup, 'PartyLegalEntity/CompanyID');
+      const supAddr = [getPath(sup, 'PostalAddress/StreetName'), getPath(sup, 'PostalAddress/CityName')].filter(Boolean).join(', ');
+      const cusName = getPath(cus, 'PartyLegalEntity/RegistrationName') || getPath(cus, 'PartyName/Name');
+      const cusTax = getPath(cus, 'PartyTaxScheme/CompanyID') || getPath(cus, 'PartyLegalEntity/CompanyID');
+      const iban = getPath(root, 'PaymentMeans/PayeeFinancialAccount/ID');
+      const subtotal = parseFloat(getPath(root, 'LegalMonetaryTotal/TaxExclusiveAmount') || '0') || 0;
+      const tax = parseFloat(getPath(root, 'TaxTotal/TaxAmount') || '0') || 0;
+      const total = parseFloat(getPath(root, 'LegalMonetaryTotal/PayableAmount') || getPath(root, 'LegalMonetaryTotal/TaxInclusiveAmount') || '0') || (subtotal + tax);
+
+      const lineEls = allLocal(root, 'InvoiceLine').concat(allLocal(root, 'CreditNoteLine'));
+      const lines = lineEls.map(ln => ({
+        name: getPath(ln, 'Item/Name') || getPath(ln, 'Item/Description') || 'Articol',
+        qty: parseFloat(getPath(ln, 'InvoicedQuantity') || getPath(ln, 'CreditedQuantity') || '1') || 1,
+        unit: parseFloat(getPath(ln, 'Price/PriceAmount') || '0') || 0,
+        ext: parseFloat(getPath(ln, 'LineExtensionAmount') || '0') || 0,
+      }));
+      currentInv = { invId, issueDate, dueDate, cur, supName, supTax, supAddr, cusName, cusTax, iban, subtotal, tax, total, lines };
+
+      const rowsHtml = lines.map((l, i) => `
+        <tr class="${i % 2 ? 'bg-slate-50' : ''}">
+          <td class="p-2.5 border-b">${i + 1}</td>
+          <td class="p-2.5 border-b font-medium">${esc(l.name)}</td>
+          <td class="p-2.5 border-b text-right">${l.qty}</td>
+          <td class="p-2.5 border-b text-right">${l.unit.toFixed(2)} ${esc(cur)}</td>
+          <td class="p-2.5 border-b text-right font-semibold">${(l.ext || l.qty * l.unit).toFixed(2)} ${esc(cur)}</td>
+        </tr>`).join('');
+
+      const sheet = document.getElementById('invoiceSheet');
+      sheet.innerHTML = `
+        <div class="flex flex-wrap justify-between items-start border-b pb-4 gap-4">
+          <div>
+            <div class="text-xs font-bold uppercase text-emerald-700">RO e-Factura (UBL 2.1)</div>
+            <h2 class="text-2xl font-extrabold">FACTURA #${esc(invId)}</h2>
+          </div>
+          <div class="text-right text-sm text-slate-600">
+            <div><strong>Data emiterii:</strong> ${esc(issueDate)}</div>
+            ${dueDate ? `<div><strong>Scadență:</strong> ${esc(dueDate)}</div>` : ''}
+            <div><strong>Monedă:</strong> ${esc(cur)}</div>
+          </div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-4 text-sm">
+          <div class="bg-slate-50 p-4 rounded-xl border">
+            <div class="text-xs font-bold text-slate-500 mb-1">FURNIZOR</div>
+            <div class="font-bold text-base">${esc(supName)}</div>
+            <div>CUI/CIF: ${esc(supTax)}</div>
+            <div class="text-slate-600">${esc(supAddr)}</div>
+            ${iban ? `<div class="text-xs font-mono mt-1">IBAN: ${esc(iban)}</div>` : ''}
+          </div>
+          <div class="bg-slate-50 p-4 rounded-xl border">
+            <div class="text-xs font-bold text-slate-500 mb-1">CLIENT / BENEFICIAR</div>
+            <div class="font-bold text-base">${esc(cusName)}</div>
+            <div>CUI/CIF: ${esc(cusTax)}</div>
+          </div>
+        </div>
+        <table class="w-full text-sm border-collapse">
+          <thead><tr class="bg-slate-900 text-white text-left"><th class="p-2.5">#</th><th class="p-2.5">Produs / Serviciu</th><th class="p-2.5 text-right">Cant.</th><th class="p-2.5 text-right">Preț Unitar</th><th class="p-2.5 text-right">Valoare Netă</th></tr></thead>
+          <tbody>${rowsHtml}</tbody>
+        </table>
+        <div class="flex justify-end">
+          <div class="w-64 space-y-1 text-sm">
+            <div class="flex justify-between"><span>Total fără TVA:</span><span>${subtotal.toFixed(2)} ${esc(cur)}</span></div>
+            <div class="flex justify-between"><span>Total TVA:</span><span>${tax.toFixed(2)} ${esc(cur)}</span></div>
+            <div class="flex justify-between text-base font-extrabold bg-slate-900 text-white px-3 py-2 rounded-lg mt-2"><span>TOTAL PLATĂ:</span><span>${total.toFixed(2)} ${esc(cur)}</span></div>
+          </div>
+        </div>`;
+      sheet.classList.remove('hidden');
+      document.getElementById('btnPrint').disabled = false;
+      document.getElementById('btnCsv').disabled = false;
+    }
+
+    document.getElementById('xmlInput').addEventListener('change', e => {
+      const f = e.target.files[0];
+      if (!f) return;
+      const r = new FileReader();
+      r.onload = () => parseAndRender(r.result);
+      r.readAsText(f);
+    });
+
+    function downloadCsv() {
+      if (!currentInv) return;
+      const hdr = 'Factura,Data,Furnizor,CUI_Furnizor,Articol,Cantitate,Pret_Unitar,Valoare_Neta,Moneda\n';
+      const rows = currentInv.lines.map(l =>
+        [currentInv.invId, currentInv.issueDate, currentInv.supName, currentInv.supTax, l.name, l.qty, l.unit.toFixed(2), (l.ext || l.qty * l.unit).toFixed(2), currentInv.cur]
+          .map(v => `"${String(v || '').replace(/"/g, '""')}"`).join(',')
+      ).join('\n');
+      const blob = new Blob(["\uFEFF" + hdr + rows], { type: 'text/csv;charset=utf-8;' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `eFactura_${currentInv.invId}.csv`;
+      a.click();
+    }
+
+    function loadDemoXml() {
+      parseAndRender(`<?xml version="1.0" encoding="UTF-8"?>
+<Invoice xmlns="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
+  <cbc:ID>DEMO-2026-0091</cbc:ID><cbc:IssueDate>2026-12-09</cbc:IssueDate><cbc:DueDate>2026-12-23</cbc:DueDate><cbc:DocumentCurrencyCode>RON</cbc:DocumentCurrencyCode>
+  <cac:AccountingSupplierParty><cac:Party><cac:PartyLegalEntity><cbc:RegistrationName>SC EXEMPLU DIGITAL SRL</cbc:RegistrationName></cac:PartyLegalEntity><cac:PartyTaxScheme><cbc:CompanyID>RO12345678</cbc:CompanyID></cac:PartyTaxScheme><cac:PostalAddress><cbc:StreetName>Bd. Unirii 10</cbc:StreetName><cbc:CityName>București</cbc:CityName></cac:PostalAddress></cac:Party></cac:AccountingSupplierParty>
+  <cac:AccountingCustomerParty><cac:Party><cac:PartyLegalEntity><cbc:RegistrationName>CLIENT BENEFICIAR SRL</cbc:RegistrationName></cac:PartyLegalEntity><cac:PartyTaxScheme><cbc:CompanyID>RO87654321</cbc:CompanyID></cac:PartyTaxScheme></cac:Party></cac:AccountingCustomerParty>
+  <cac:PaymentMeans><cac:PayeeFinancialAccount><cbc:ID>RO49AAAA1B31007593840000</cbc:ID></cac:PayeeFinancialAccount></cac:PaymentMeans>
+  <cac:TaxTotal><cbc:TaxAmount currencyID="RON">380.00</cbc:TaxAmount></cac:TaxTotal>
+  <cac:LegalMonetaryTotal><cbc:TaxExclusiveAmount currencyID="RON">2000.00</cbc:TaxExclusiveAmount><cbc:PayableAmount currencyID="RON">2380.00</cbc:PayableAmount></cac:LegalMonetaryTotal>
+  <cac:InvoiceLine><cbc:ID>1</cbc:ID><cbc:InvoicedQuantity>1</cbc:InvoicedQuantity><cbc:LineExtensionAmount>1500.00</cbc:LineExtensionAmount><cac:Item><cbc:Name>Servicii Automatizare AI &amp; Web</cbc:Name></cac:Item><cac:Price><cbc:PriceAmount>1500.00</cbc:PriceAmount></cac:Price></cac:InvoiceLine>
+  <cac:InvoiceLine><cbc:ID>2</cbc:ID><cbc:InvoicedQuantity>1</cbc:InvoicedQuantity><cbc:LineExtensionAmount>500.00</cbc:LineExtensionAmount><cac:Item><cbc:Name>Mentenanță lunară server</cbc:Name></cac:Item><cac:Price><cbc:PriceAmount>500.00</cbc:PriceAmount></cac:Price></cac:InvoiceLine>
+</Invoice>`);
+    }
+  </script>
+</body>
+</html>
