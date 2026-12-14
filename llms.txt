@@ -14,4 +14,4 @@
 
 ## Feeds & Discovery
 - [Root Sitemap](https://web-ai-demos.github.io/demos/sitemap.xml)
-- [Pinterest RSS Catalog](https://web-ai-demos.github.io/demos/pinterest_rss.xml)
+- [Pinterest RSS Catalog](https://web-ai-demos.github.io/demos/pinterest_feed.xml)
