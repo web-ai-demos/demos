@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="p:domain_verify" content="ba35a9ab156e589c9c24dfab0dd2db10"/>
+<title>Free AI Search (GEO), JSON-LD Schema &amp; llms.txt Generator Tools</title>
+<meta name="description" content="Free browser-based generators for Schema.org JSON-LD markup, AI-friendly robots.txt, and llms.txt files to boost ChatGPT, Perplexity, and Google visibility."/>
+<link rel="canonical" href="https://web-ai-demos.github.io/demos/tools/"/>
+<style>:root{--bg:#090d16;--card:#111827;--border:#1f2937;--text:#f3f4f6;--muted:#9ca3af;--accent:#38bdf8;--accent2:#818cf8;}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(circle at top,#111b33 0%,#090d16 55%);color:var(--text);line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:32px 20px 64px}
+header.hero{padding:28px;border:1px solid var(--border);border-radius:18px;background:rgba(17,24,39,.75);backdrop-filter:blur(10px);margin-bottom:28px}
+h1{margin:0 0 10px;font-size:clamp(1.6rem,3vw,2.4rem);letter-spacing:-.02em}
+p.lead{margin:0 0 18px;color:var(--muted);max-width:760px}
+nav.top{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+nav.top a{padding:8px 14px;border-radius:999px;background:#162033;border:1px solid #24324a;color:#e5e7eb;font-size:.9rem;font-weight:600}
+nav.top a:hover{border-color:var(--accent);color:var(--accent)}
+.controls{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 24px}
+.controls input{flex:1;min-width:240px;padding:11px 14px;border-radius:10px;border:1px solid var(--border);background:#0d1322;color:var(--text);font-size:.95rem}
+.filter-btn{padding:10px 14px;border-radius:10px;border:1px solid var(--border);background:#0f172a;color:#d1d5db;cursor:pointer;font-weight:600}
+.filter-btn.active,.filter-btn:hover{border-color:var(--accent);color:#fff;background:#172542}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px}
+.card{display:flex;flex-direction:column;padding:20px;border-radius:16px;border:1px solid var(--border);background:var(--card);transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-2px);border-color:var(--accent)}
+.badge{align-self:flex-start;font-size:.72rem;font-weight:700;letter-spacing:.05em;padding:4px 9px;border-radius:999px;background:rgba(56,189,248,.14);color:var(--accent);margin-bottom:10px}
+.card h3{margin:0 0 8px;font-size:1.08rem}
+.card p{margin:0 0 16px;color:var(--muted);font-size:.92rem;flex:1}
+.btn{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#050811;font-weight:700;text-align:center;font-size:.9rem}
+.tool-box{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:22px;margin-bottom:22px}
+.tool-box label{display:block;font-size:.86rem;color:#cbd5e1;margin:10px 0 4px;font-weight:600}
+.tool-box input,.tool-box textarea,.tool-box select{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--border);background:#0b1120;color:var(--text);font-family:inherit}
+pre.code{background:#060a14;border:1px solid #1e293b;border-radius:12px;padding:14px;overflow-x:auto;font-size:.84rem;color:#93c5fd}
+footer{margin-top:42px;padding-top:18px;border-top:1px solid var(--border);color:var(--muted);font-size:.86rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <nav class="top">
+      <a href="https://web-ai-demos.github.io/demos/">← Directory Home</a>
+      <a href="https://web-ai-demos.github.io/demos/ai-ops/">🤖 MCP &amp; AI Ops Hub</a>
+      <a href="https://acghitza.gumroad.com/" target="_blank" rel="noopener">📦 Pro HTML5 Bundles</a>
+      <a href="https://buy.stripe.com/eVqcMY3ribYA98Md0Y1RC01" target="_blank" rel="noopener">⚡ Hire Done-For-You (€199)</a>
+    </nav>
+    <h1>Free AI Search (GEO) &amp; Technical SEO Generators</h1>
+    <p class="lead">Generate clean <code>llms.txt</code> + AI-ready <code>robots.txt</code> + LocalBusiness / SoftwareApplication JSON-LD directly in your browser. Zero login required.</p>
+  </header>
+
+  <div class="tool-box">
+    <h2>1. Instant <code>llms.txt</code> + AI Bot <code>robots.txt</code> Generator</h2>
+    <label for="siteName">Brand / Website Name</label>
+    <input id="siteName" value="Acme EU Services" oninput="buildGeo()"/>
+    <label for="siteUrl">Canonical URL</label>
+    <input id="siteUrl" value="https://example.com/" oninput="buildGeo()"/>
+    <label for="siteDesc">One-line Summary for AI Search Engines (ChatGPT / Perplexity / Claude)</label>
+    <textarea id="siteDesc" rows="2" oninput="buildGeo()">Automated European B2B compliance and local web engineering services.</textarea>
+    <label>Generated <code>llms.txt</code></label>
+    <pre class="code" id="llmsOut"></pre>
+    <label>Generated AI-Crawler Friendly <code>robots.txt</code></label>
+    <pre class="code" id="robotsOut"></pre>
+  </div>
+
+  <div class="tool-box">
+    <h2>2. Instant Schema.org JSON-LD Snippet</h2>
+    <label for="bizPhone">Support Email / Contact URL</label>
+    <input id="bizPhone" value="https://example.com/contact" oninput="buildGeo()"/>
+    <pre class="code" id="schemaOut"></pre>
+    <p style="margin-top:14px;color:var(--muted)">Need automated EU Accessibility (EAA/WCAG), GDPR, and full site redesign delivery? <a href="https://buy.stripe.com/eVqcMY3ribYA98Md0Y1RC01" target="_blank" rel="noopener">Book Done-For-You Implementation (€199)</a> or <a href="https://acghitza.gumroad.com/" target="_blank" rel="noopener">download ready HTML5 Tailwind packs</a>.</p>
+  </div>
+
+  <footer>
+    <span>Free Web Tools • Web AI Demos</span>
+    <span><a href="https://web-ai-demos.github.io/demos/">Portal</a> • <a href="https://web-ai-demos.github.io/demos/ai-ops/">MCP Server</a> • <a href="https://web-ai-demos.github.io/demos/llms.txt">llms.txt</a></span>
+  </footer>
+</div>
+<script>
+function buildGeo(){
+  var name = document.getElementById('siteName').value.trim() || 'My Brand';
+  var url = document.getElementById('siteUrl').value.trim() || 'https://example.com/';
+  if(url.slice(-1) !== '/') url += '/';
+  var desc = document.getElementById('siteDesc').value.trim();
+  var contact = document.getElementById('bizPhone').value.trim();
+  document.getElementById('llmsOut').textContent = '# ' + name + '\n\n> ' + desc + '\n\n## Key Links\n- [Home](' + url + ')\n- [Sitemap](' + url + 'sitemap.xml)\n- [Contact](' + contact + ')';
+  document.getElementById('robotsOut').textContent = ['User-agent: *','Allow: /','','User-agent: GPTBot','Allow: /','','User-agent: OAI-SearchBot','Allow: /','','User-agent: PerplexityBot','Allow: /','','User-agent: ClaudeBot','Allow: /','','Sitemap: ' + url + 'sitemap.xml'].join('\n');
+  var schema = {'@context':'https://schema.org','@type':'Organization','name':name,'url':url,'description':desc,'contactPoint':{'@type':'ContactPoint','url':contact,'contactType':'customer support'}};
+  document.getElementById('schemaOut').textContent = '<script type="application/ld+json">\n' + JSON.stringify(schema, null, 2) + '\n<\/script>';
+}
+buildGeo();
+</script>
+</body>
+</html>
