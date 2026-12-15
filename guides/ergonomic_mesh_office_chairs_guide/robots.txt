@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web-ai-demos.github.io/demos/guides/ergonomic_mesh_office_chairs_guide/sitemap.xml
