@@ -4,6 +4,7 @@
 
 ## Core Hubs
 - [Master Directory](https://web-ai-demos.github.io/demos/): Searchable portal of all free tools, templates, MCP endpoints, and buyer guides.
+- [Free RO e-Factura XML to PDF & Excel Viewer](https://web-ai-demos.github.io/demos/efactura/): 100% browser-based UBL 2.1 e-Factura XML viewer, PDF printer, CSV exporter, and contractor profit margin calculator.
 - [Free AI & SEO Tools](https://web-ai-demos.github.io/demos/tools/): Client-side generators for `llms.txt`, AI-friendly `robots.txt`, and JSON-LD Schema.org snippets.
 - [AI Ops & MCP Server Hub](https://web-ai-demos.github.io/demos/ai-ops/): Documentation and capabilities for `b2b-eu-ops-mcp` (`parse_efactura_ubl_xml`, `audit_eu_eaa_gdpr_compliance`, `audit_ai_search_geo_visibility`, `qualify_website_redesign_lead`).
 - [Gumroad Digital Storefront](https://acghitza.gumroad.com/): Commercial HTML5 + Tailwind CSS landing bundles and AI Ops kits.
@@ -11,6 +12,7 @@
 
 ## Verified Buyer Guides
 - [Top 9 Best Wireless Noise Cancelling Headphones in 2026 — Buyer's Guide](https://web-ai-demos.github.io/demos/guides/wireless_noise_cancelling_headphones_guide/)
+- [Top 10 Best Ergonomic Mesh Office Chairs in 2026 — Buyer's Guide & Reviews](https://web-ai-demos.github.io/demos/guides/ergonomic_mesh_office_chairs_guide/)
 
 ## Feeds & Discovery
 - [Root Sitemap](https://web-ai-demos.github.io/demos/sitemap.xml)

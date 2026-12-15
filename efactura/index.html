@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="p:domain_verify" content="ba35a9ab156e589c9c24dfab0dd2db10"/>
+<title>Vizualizare RO e-Factura XML în PDF &amp; Excel Online Gratis + Calculator Deviz</title>
+<meta name="description" content="Convertor gratuit RO e-Factura XML (ANAF SPV UBL 2.1) în factură PDF A4 printabilă și tabel CSV/Excel + Calculator rapid de deviz și marjă de profit. 100% privat direct în browser."/>
+<link rel="canonical" href="https://web-ai-demos.github.io/demos/efactura/"/>
+<style>
+:root{--bg:#090d16;--card:#111827;--border:#1f2937;--text:#f3f4f6;--muted:#9ca3af;--accent:#38bdf8;--accent2:#818cf8;}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(circle at top,#111b33 0%,#090d16 55%);color:var(--text);line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:32px 20px 64px}
+header.hero{padding:28px;border:1px solid var(--border);border-radius:18px;background:rgba(17,24,39,.75);backdrop-filter:blur(10px);margin-bottom:28px}
+h1{margin:0 0 10px;font-size:clamp(1.6rem,3vw,2.4rem);letter-spacing:-.02em}
+p.lead{margin:0 0 18px;color:var(--muted);max-width:760px}
+nav.top{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+nav.top a{padding:8px 14px;border-radius:999px;background:#162033;border:1px solid #24324a;color:#e5e7eb;font-size:.9rem;font-weight:600}
+nav.top a:hover{border-color:var(--accent);color:var(--accent)}
+.controls{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 24px}
+.controls input{flex:1;min-width:240px;padding:11px 14px;border-radius:10px;border:1px solid var(--border);background:#0d1322;color:var(--text);font-size:.95rem}
+.filter-btn{padding:10px 14px;border-radius:10px;border:1px solid var(--border);background:#0f172a;color:#d1d5db;cursor:pointer;font-weight:600}
+.filter-btn.active,.filter-btn:hover{border-color:var(--accent);color:#fff;background:#172542}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px}
+.card{display:flex;flex-direction:column;padding:20px;border-radius:16px;border:1px solid var(--border);background:var(--card);transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-2px);border-color:var(--accent)}
+.badge{align-self:flex-start;font-size:.72rem;font-weight:700;letter-spacing:.05em;padding:4px 9px;border-radius:999px;background:rgba(56,189,248,.14);color:var(--accent);margin-bottom:10px}
+.card h3{margin:0 0 8px;font-size:1.08rem}
+.card p{margin:0 0 16px;color:var(--muted);font-size:.92rem;flex:1}
+.btn{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#050811;font-weight:700;text-align:center;font-size:.9rem}
+.tool-box{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:22px;margin-bottom:22px}
+.tool-box label{display:block;font-size:.86rem;color:#cbd5e1;margin:10px 0 4px;font-weight:600}
+.tool-box input,.tool-box textarea,.tool-box select{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--border);background:#0b1120;color:var(--text);font-family:inherit}
+pre.code{background:#060a14;border:1px solid #1e293b;border-radius:12px;padding:14px;overflow-x:auto;font-size:.84rem;color:#93c5fd}
+footer{margin-top:42px;padding-top:18px;border-top:1px solid var(--border);color:var(--muted);font-size:.86rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.drop{border:2px dashed #38bdf8;border-radius:16px;padding:24px;text-align:center;background:rgba(17,24,39,.7);margin-bottom:18px}
+.act-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:12px}
+.inv-paper{background:#fff;color:#0f172a;border-radius:14px;padding:28px;margin-top:18px;display:none}
+.inv-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:16px 0;font-size:.92rem}
+table.inv{width:100%;border-collapse:collapse;margin:16px 0;font-size:.9rem}
+table.inv th,table.inv td{border-bottom:1px solid #cbd5e1;padding:9px 8px;text-align:left}
+table.inv th{background:#f1f5f9;font-weight:700}
+.tot-box{text-align:right;font-size:1.05rem;margin-top:12px}
+@media print{
+  body{background:#fff;color:#000}
+  header.hero,.no-print,footer{display:none!important}
+  .wrap{padding:0;max-width:100%}
+  .inv-paper{display:block!important;box-shadow:none;padding:0}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero no-print">
+    <nav class="top">
+      <a href="https://web-ai-demos.github.io/demos/">← Directory Home</a>
+      <a href="https://web-ai-demos.github.io/demos/tools/">🛠 Free SEO &amp; GEO Tools</a>
+      <a href="https://acghitza.gumroad.com/l/spumze" target="_blank" rel="noopener">🤖 Bot Automat Facturi → Excel ($39)</a>
+      <a href="https://buy.stripe.com/eVqcMY3ribYA98Md0Y1RC01" target="_blank" rel="noopener">⚡ Automatizare Firmă la Cheie (€199)</a>
+    </nav>
+    <h1>Vizualizator Gratuit RO e-Factura XML → PDF &amp; Excel</h1>
+    <p class="lead">Încarcă orice fișier <code>.xml</code> descărcat din ANAF SPV (UBL 2.1). Prelucrarea se face <b>100% local în browserul tău</b> (factura nu se încarcă pe niciun server extern) — printezi PDF A4 sau exporți în Excel instant.</p>
+  </header>
+
+  <div class="drop no-print">
+    <input type="file" id="xmlFile" accept=".xml,text/xml,application/xml" onchange="handleXmlFile(this.files[0])" style="margin-bottom:10px"/>
+    <div class="act-row">
+      <button class="filter-btn active" onclick="loadSampleXml()">🧪 Încarcă Factură XML Demo</button>
+      <button class="filter-btn" onclick="window.print()">🖨️ Salvează / Printează PDF A4</button>
+      <button class="filter-btn" onclick="downloadCsv()">📊 Descarcă Tabel Excel (.CSV)</button>
+    </div>
+  </div>
+
+  <section id="invPaper" class="inv-paper">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;border-bottom:2px solid #0f172a;padding-bottom:12px">
+      <div>
+        <div style="font-size:.78rem;font-weight:700;color:#475569">RO E-FACTURA / UBL 2.1</div>
+        <h2 id="invNo" style="margin:4px 0;font-size:1.5rem">FACTURA #—</h2>
+      </div>
+      <div style="text-align:right;font-size:.9rem">
+        <div>Data emiterii: <b id="invDate">—</b></div>
+        <div>Scadența: <b id="invDue">—</b></div>
+        <div>Moneda: <b id="invCur">RON</b></div>
+      </div>
+    </div>
+    <div class="inv-grid">
+      <div><b>FURNIZOR:</b><div id="supBox"></div></div>
+      <div><b>CLIENT:</b><div id="cusBox"></div></div>
+    </div>
+    <table class="inv">
+      <thead><tr><th>#</th><th>Descriere Articol / Serviciu</th><th>Cant.</th><th>Preț Unitar</th><th>Valoare Fără TVA</th></tr></thead>
+      <tbody id="linesBody"></tbody>
+    </table>
+    <div class="tot-box">
+      <div>Total fără TVA: <b id="totNet">0.00</b></div>
+      <div>Total TVA: <b id="totVat">0.00</b></div>
+      <div style="font-size:1.25rem;margin-top:4px">TOTAL DE PLATĂ: <b id="totGross">0.00</b></div>
+    </div>
+  </section>
+
+  <div class="tool-box no-print" style="margin-top:26px">
+    <h2>📐 Calculator Rapid Marjă de Profit &amp; Deviz Oferte</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px">
+      <div><label>Cost Materiale / Direct (RON/EUR)</label><input id="cMat" type="number" value="1200" oninput="calcMargin()"/></div>
+      <div><label>Ore Manoperă × Tarif/Oră</label><input id="cLab" type="number" value="800" oninput="calcMargin()"/></div>
+      <div><label>Adaos / Markup Dorit (%)</label><input id="cMark" type="number" value="35" oninput="calcMargin()"/></div>
+      <div><label>Cota TVA (%)</label><input id="cVat" type="number" value="19" oninput="calcMargin()"/></div>
+    </div>
+    <pre class="code" id="marginOut" style="margin-top:14px"></pre>
+  </div>
+
+  <div class="tool-box no-print" style="border-color:#38bdf8">
+    <h3>🚀 Vrei procesare automată pe Telegram pentru zeci de facturi (Poze, PDF, e-Factura XML/ZIP → Tabel Excel cu formule)?</h3>
+    <p style="color:var(--muted)">Descarcă pachetul complet <b>AI Business Ops Bot + 3 Workflow-uri n8n</b> (cod sursă Python + sincronizare Google Sheets &amp; devize PDF dintr-un mesaj) sau comandă instalarea personalizată pentru firma ta:</p>
+    <div class="act-row" style="justify-content:flex-start">
+      <a class="btn" href="https://acghitza.gumroad.com/l/spumze" target="_blank" rel="noopener">📦 Descarcă AI Business Ops Toolkit ($39) →</a>
+      <a class="btn" href="https://buy.stripe.com/eVqcMY3ribYA98Md0Y1RC01" target="_blank" rel="noopener">⚡ Comandă Implementare la Cheie (€199) →</a>
+    </div>
+  </div>
+
+  <footer class="no-print">
+    <span>RO e-Factura Viewer &amp; Profit Tools • 100% Client-Side Privacy</span>
+    <span><a href="https://web-ai-demos.github.io/demos/">Directory</a> • <a href="https://web-ai-demos.github.io/demos/tools/">GEO Tools</a> • <a href="https://web-ai-demos.github.io/demos/ai-ops/">MCP Server</a></span>
+  </footer>
+</div>
+<script>
+var lastParsed = null;
+function tx(parent, localName){
+  if(!parent) return '';
+  var els = parent.getElementsByTagName('*');
+  for(var i=0;i<els.length;i++){
+    var ln = els[i].localName || els[i].nodeName.split(':').pop();
+    if(ln === localName && els[i].textContent) return els[i].textContent.trim();
+  }
+  return '';
+}
+function firstBlock(root, localName){
+  var els = root.getElementsByTagName('*');
+  for(var i=0;i<els.length;i++){
+    var ln = els[i].localName || els[i].nodeName.split(':').pop();
+    if(ln === localName) return els[i];
+  }
+  return null;
+}
+function parseUblXml(xmlStr){
+  var doc = new DOMParser().parseFromString(xmlStr, 'application/xml');
+  var invId = tx(doc, 'ID') || 'FARA-NR';
+  var issue = tx(doc, 'IssueDate') || '—';
+  var due = tx(doc, 'DueDate') || issue;
+  var cur = tx(doc, 'DocumentCurrencyCode') || 'RON';
+  var sup = firstBlock(doc, 'AccountingSupplierParty');
+  var cus = firstBlock(doc, 'AccountingCustomerParty');
+  var supName = tx(sup, 'RegistrationName') || tx(sup, 'Name') || '—';
+  var supCui = tx(sup, 'CompanyID') || '—';
+  var iban = tx(firstBlock(doc, 'PayeeFinancialAccount'), 'ID') || '—';
+  var cusName = tx(cus, 'RegistrationName') || tx(cus, 'Name') || '—';
+  var cusCui = tx(cus, 'CompanyID') || '—';
+
+  var lines = [];
+  var all = doc.getElementsByTagName('*');
+  for(var i=0;i<all.length;i++){
+    var ln = all[i].localName || all[i].nodeName.split(':').pop();
+    if(ln === 'InvoiceLine' || ln === 'CreditNoteLine'){
+      var item = firstBlock(all[i], 'Item');
+      var priceBlk = firstBlock(all[i], 'Price');
+      var qty = tx(all[i], 'InvoicedQuantity') || tx(all[i], 'CreditedQuantity') || '1';
+      var lineTot = tx(all[i], 'LineExtensionAmount') || '0.00';
+      var unitP = tx(priceBlk, 'PriceAmount') || lineTot;
+      var nm = tx(item, 'Name') || tx(item, 'Description') || 'Articol';
+      lines.push({name:nm, qty:qty, unit:unitP, total:lineTot});
+    }
+  }
+  var totBlk = firstBlock(doc, 'LegalMonetaryTotal');
+  var taxBlk = firstBlock(doc, 'TaxTotal');
+  var net = tx(totBlk, 'TaxExclusiveAmount') || tx(totBlk, 'LineExtensionAmount') || '0.00';
+  var gross = tx(totBlk, 'PayableAmount') || tx(totBlk, 'TaxInclusiveAmount') || net;
+  var vat = tx(taxBlk, 'TaxAmount') || (parseFloat(gross) - parseFloat(net)).toFixed(2);
+
+  lastParsed = {invId:invId, issue:issue, due:due, cur:cur, supName:supName, supCui:supCui, iban:iban, cusName:cusName, cusCui:cusCui, net:net, vat:vat, gross:gross, lines:lines};
+  document.getElementById('invNo').textContent = 'FACTURA #' + invId;
+  document.getElementById('invDate').textContent = issue;
+  document.getElementById('invDue').textContent = due;
+  document.getElementById('invCur').textContent = cur;
+  document.getElementById('supBox').innerHTML = htmlEsc(supName) + '<br/>CUI: <b>' + htmlEsc(supCui) + '</b><br/>IBAN: ' + htmlEsc(iban);
+  document.getElementById('cusBox').innerHTML = htmlEsc(cusName) + '<br/>CUI: <b>' + htmlEsc(cusCui) + '</b>';
+  var tb = '';
+  for(var j=0;j<lines.length;j++){
+    var L = lines[j];
+    tb += '<tr><td>' + (j+1) + '</td><td>' + htmlEsc(L.name) + '</td><td>' + htmlEsc(L.qty) + '</td><td>' + htmlEsc(L.unit) + ' ' + htmlEsc(cur) + '</td><td><b>' + htmlEsc(L.total) + ' ' + htmlEsc(cur) + '</b></td></tr>';
+  }
+  document.getElementById('linesBody').innerHTML = tb || '<tr><td colspan="5">Fără linii individuale în XML</td></tr>';
+  document.getElementById('totNet').textContent = net + ' ' + cur;
+  document.getElementById('totVat').textContent = vat + ' ' + cur;
+  document.getElementById('totGross').textContent = gross + ' ' + cur;
+  document.getElementById('invPaper').style.display = 'block';
+}
+function htmlEsc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+function handleXmlFile(f){
+  if(!f) return;
+  var r = new FileReader();
+  r.onload = function(e){ parseUblXml(e.target.result); };
+  r.readAsText(f);
+}
+function loadSampleXml(){
+  var demo = '<?xml version="1.0" encoding="UTF-8"?><Invoice xmlns="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"><cbc:ID>RO-2026-0842</cbc:ID><cbc:IssueDate>2026-12-15</cbc:IssueDate><cbc:DueDate>2026-12-30</cbc:DueDate><cbc:DocumentCurrencyCode>RON</cbc:DocumentCurrencyCode><cac:AccountingSupplierParty><cac:Party><cac:PartyLegalEntity><cbc:RegistrationName>NORD TECH SOLUTIONS SRL</cbc:RegistrationName><cbc:CompanyID>RO44556677</cbc:CompanyID></cac:PartyLegalEntity></cac:Party></cac:AccountingSupplierParty><cac:AccountingCustomerParty><cac:Party><cac:PartyLegalEntity><cbc:RegistrationName>CLINICA DENTARA PRO SRL</cbc:RegistrationName><cbc:CompanyID>RO11223344</cbc:CompanyID></cac:PartyLegalEntity></cac:Party></cac:AccountingCustomerParty><cac:PaymentMeans><cac:PayeeFinancialAccount><cbc:ID>RO49AAAA1B31007593840000</cbc:ID></cac:PayeeFinancialAccount></cac:PaymentMeans><cac:TaxTotal><cbc:TaxAmount>475.00</cbc:TaxAmount></cac:TaxTotal><cac:LegalMonetaryTotal><cbc:TaxExclusiveAmount>2500.00</cbc:TaxExclusiveAmount><cbc:PayableAmount>2975.00</cbc:PayableAmount></cac:LegalMonetaryTotal><cac:InvoiceLine><cbc:ID>1</cbc:ID><cbc:InvoicedQuantity>1</cbc:InvoicedQuantity><cbc:LineExtensionAmount>2500.00</cbc:LineExtensionAmount><cac:Item><cbc:Name>Implementare Automatizare AI &amp; Audit Tehnic Web</cbc:Name></cac:Item><cac:Price><cbc:PriceAmount>2500.00</cbc:PriceAmount></cac:Price></cac:InvoiceLine></Invoice>';
+  parseUblXml(demo);
+}
+function downloadCsv(){
+  if(!lastParsed) loadSampleXml();
+  var p = lastParsed;
+  var rows = [['Factura','Data','Furnizor','CUI_Furnizor','Client','CUI_Client','Articol','Cantitate','Pret_Unitar','Total_Fara_TVA','TVA_Factura','Total_Cu_TVA','Moneda']];
+  var ls = p.lines.length ? p.lines : [{name:'Total Factura',qty:'1',unit:p.net,total:p.net}];
+  ls.forEach(function(L){
+    rows.push([p.invId,p.issue,p.supName,p.supCui,p.cusName,p.cusCui,L.name,L.qty,L.unit,L.total,p.vat,p.gross,p.cur]);
+  });
+  var csv = '\uFEFF' + rows.map(function(r){return r.map(function(c){return '"' + String(c||'').replace(/"/g,'""') + '"';}).join(',');}).join('\r\n');
+  var a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([csv], {type:'text/csv;charset=utf-8;'}));
+  a.download = 'eFactura_' + p.invId + '.csv';
+  a.click();
+}
+function calcMargin(){
+  var mat = parseFloat(document.getElementById('cMat').value)||0;
+  var lab = parseFloat(document.getElementById('cLab').value)||0;
+  var mk = parseFloat(document.getElementById('cMark').value)||0;
+  var vat = parseFloat(document.getElementById('cVat').value)||0;
+  var cost = mat + lab;
+  var netPrice = cost * (1 + mk/100);
+  var profit = netPrice - cost;
+  var realMargin = netPrice > 0 ? (profit / netPrice * 100) : 0;
+  var gross = netPrice * (1 + vat/100);
+  document.getElementById('marginOut').textContent = 'Cost Total Direct: ' + cost.toFixed(2) + '  |  Preț Ofertă (fără TVA): ' + netPrice.toFixed(2) + '  |  Preț Final cu TVA: ' + gross.toFixed(2) + '\nProfit Net: +' + profit.toFixed(2) + '  |  Marjă Reală pe Vânzare: ' + realMargin.toFixed(1) + '%';
+}
+calcMargin();
+</script>
+</body>
+</html>
