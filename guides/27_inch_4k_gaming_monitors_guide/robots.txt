@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web-ai-demos.github.io/demos/guides/27_inch_4k_gaming_monitors_guide/sitemap.xml
