@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="p:domain_verify" content="ba35a9ab156e589c9c24dfab0dd2db10"/>
+<title>Free Live SPF, DMARC &amp; MX Email Deliverability Checker (Stop Gmail Spam)</title>
+<meta name="description" content="Instant browser-based SPF, DMARC, and MX DNS checker powered by Google Public DNS-over-HTTPS. Detect 10-lookup SPF errors, p=none DMARC risks, and email spoofing gaps."/>
+<link rel="canonical" href="https://web-ai-demos.github.io/demos/dmarc/"/>
+<style>:root{--bg:#090d16;--card:#111827;--border:#1f2937;--text:#f3f4f6;--muted:#9ca3af;--accent:#38bdf8;--accent2:#818cf8;}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(circle at top,#111b33 0%,#090d16 55%);color:var(--text);line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:32px 20px 64px}
+header.hero{padding:28px;border:1px solid var(--border);border-radius:18px;background:rgba(17,24,39,.75);backdrop-filter:blur(10px);margin-bottom:28px}
+h1{margin:0 0 10px;font-size:clamp(1.6rem,3vw,2.4rem);letter-spacing:-.02em}
+p.lead{margin:0 0 18px;color:var(--muted);max-width:760px}
+nav.top{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+nav.top a{padding:8px 14px;border-radius:999px;background:#162033;border:1px solid #24324a;color:#e5e7eb;font-size:.9rem;font-weight:600}
+nav.top a:hover{border-color:var(--accent);color:var(--accent)}
+.controls{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 24px}
+.controls input{flex:1;min-width:240px;padding:11px 14px;border-radius:10px;border:1px solid var(--border);background:#0d1322;color:var(--text);font-size:.95rem}
+.filter-btn{padding:10px 14px;border-radius:10px;border:1px solid var(--border);background:#0f172a;color:#d1d5db;cursor:pointer;font-weight:600}
+.filter-btn.active,.filter-btn:hover{border-color:var(--accent);color:#fff;background:#172542}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px}
+.card{display:flex;flex-direction:column;padding:20px;border-radius:16px;border:1px solid var(--border);background:var(--card);transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-2px);border-color:var(--accent)}
+.badge{align-self:flex-start;font-size:.72rem;font-weight:700;letter-spacing:.05em;padding:4px 9px;border-radius:999px;background:rgba(56,189,248,.14);color:var(--accent);margin-bottom:10px}
+.card h3{margin:0 0 8px;font-size:1.08rem}
+.card p{margin:0 0 16px;color:var(--muted);font-size:.92rem;flex:1}
+.btn{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#050811;font-weight:700;text-align:center;font-size:.9rem}
+.tool-box{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:22px;margin-bottom:22px}
+.tool-box label{display:block;font-size:.86rem;color:#cbd5e1;margin:10px 0 4px;font-weight:600}
+.tool-box input,.tool-box textarea,.tool-box select{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--border);background:#0b1120;color:var(--text);font-family:inherit}
+pre.code{background:#060a14;border:1px solid #1e293b;border-radius:12px;padding:14px;overflow-x:auto;font-size:.84rem;color:#93c5fd}
+footer{margin-top:42px;padding-top:18px;border-top:1px solid var(--border);color:var(--muted);font-size:.86rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <nav class="top">
+      <a href="https://web-ai-demos.github.io/demos/">← Directory Home</a>
+      <a href="https://web-ai-demos.github.io/demos/calculators/">📐 B2B ROI &amp; Tax Calculators</a>
+      <a href="https://web-ai-demos.github.io/demos/efactura/">🧾 RO e-Factura XML Viewer</a>
+      <a href="https://buy.stripe.com/eVqcMY3ribYA98Md0Y1RC01" target="_blank" rel="noopener">⚡ Done-For-You DNS Fix (€199)</a>
+    </nav>
+    <h1>Free Live Email Anti-Spam (<code>SPF / DMARC / MX</code>) Checker</h1>
+    <p class="lead">Query real-time public DNS records via Google DNS-over-HTTPS directly in your browser. Verify whether your business domain meets mandatory Gmail, Microsoft Outlook, and Yahoo sender authentication rules.</p>
+  </header>
+
+  <div class="tool-box">
+    <h2>1. Enter Business Domain to Audit</h2>
+    <div style="display:flex;gap:10px;flex-wrap:wrap">
+      <input id="domInput" type="text" value="example.com" placeholder="yourcompany.com" style="flex:1;min-width:220px"/>
+      <button class="filter-btn active" onclick="checkDomainDns()">🔍 Check Live DNS Records</button>
+    </div>
+    <pre class="code" id="dnsOut" style="margin-top:14px">Click "Check Live DNS Records" to inspect MX, SPF (10-lookup limit), and _dmarc policy.</pre>
+  </div>
+
+  <div class="tool-box" style="border-color:#38bdf8">
+    <h3>🛡️ Seeing Missing <code>_dmarc</code>, Weak <code>p=none</code>, or Conflicting SPF Records?</h3>
+    <p style="color:var(--muted)">Unauthenticated domains lose client quotes and invoices to Gmail/Outlook Spam and remain vulnerable to email spoofing. Get our turnkey consolidated SPF (&lt;10 lookups), 2048-bit DKIM, active DMARC, MTA-STS, and NIS2 Security Headers package — 100% async delivery, zero phone calls:</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:12px">
+      <a class="btn" href="https://buy.stripe.com/eVqcMY3ribYA98Md0Y1RC01" target="_blank" rel="noopener">⚡ Order Turnkey DNS &amp; Security Fix (€199) →</a>
+      <a class="btn" href="https://acghitza.gumroad.com/l/spumze" target="_blank" rel="noopener">🤖 Get AI Business Ops Toolkit ($39) →</a>
+    </div>
+  </div>
+
+  <footer>
+    <span>Live DNS Checker • Powered by Google Public DoH</span>
+    <span><a href="https://web-ai-demos.github.io/demos/">Portal</a> • <a href="https://web-ai-demos.github.io/demos/tools/">GEO Tools</a> • <a href="https://web-ai-demos.github.io/demos/privacy/">Privacy</a></span>
+  </footer>
+</div>
+<script>
+async function dohQuery(name, type){
+  var u = 'https://dns.google/resolve?name=' + encodeURIComponent(name) + '&type=' + encodeURIComponent(type);
+  var r = await fetch(u, {headers:{'Accept':'application/dns-json'}});
+  if(!r.ok) return [];
+  var d = await r.json();
+  return (d.Answer || []).map(function(a){ return String(a.data || '').replace(/^"|"$/g,'').replace(/" "/g,''); });
+}
+async function checkDomainDns(){
+  var raw = (document.getElementById('domInput').value || '').trim().toLowerCase();
+  raw = raw.replace(/^https?:\/\//,'').split('/')[0].replace(/^www\./,'');
+  if(!raw || raw.indexOf('.') === -1){
+    document.getElementById('dnsOut').textContent = 'Please enter a valid domain name (e.g. yourcompany.com).';
+    return;
+  }
+  var out = document.getElementById('dnsOut');
+  out.textContent = 'Querying Google Public DNS for ' + raw + ' ...';
+  try {
+    var res = await Promise.all([dohQuery(raw, 'MX'), dohQuery(raw, 'TXT'), dohQuery('_dmarc.' + raw, 'TXT')]);
+    var mx = res[0], txt = res[1], dmarcArr = res[2];
+    var spf = txt.filter(function(t){ return /^v=spf1/i.test(t); });
+    var dmarc = dmarcArr.filter(function(t){ return /v=dmarc1/i.test(t); });
+    var lines = ['DOMAIN: ' + raw, '============================================================'];
+    lines.push('1) MX MAIL SERVERS : ' + (mx.length ? mx.join(' | ') : '❌ NONE DETECTED'));
+    if(spf.length === 0) lines.push('2) SPF RECORD      : ❌ CRITICAL — Missing v=spf1 record (high Gmail/Outlook Spam risk!)');
+    else if(spf.length > 1) lines.push('2) SPF RECORD      : ❌ CRITICAL — Multiple SPF records (' + spf.length + ') cause RFC 7208 PermError!');
+    else lines.push('2) SPF RECORD      : ✅ ' + spf[0]);
+    if(dmarc.length === 0){
+      lines.push('3) DMARC RECORD    : ❌ CRITICAL — Missing _dmarc.' + raw + ' record (domain open to spoofing!)');
+      lines.push('   Suggested Fix   : v=DMARC1; p=quarantine; pct=100; rua=mailto:postmaster@' + raw + '; adkim=r; aspf=r');
+    } else {
+      var pol = (dmarc[0].match(/p\s*=\s*([a-z]+)/i) || [,'none'])[1].toUpperCase();
+      lines.push('3) DMARC RECORD    : ' + (pol === 'NONE' ? '⚠️ WEAK (p=none monitoring only) — ' : '✅ ACTIVE (' + pol + ') — ') + dmarc[0]);
+    }
+    out.textContent = lines.join('\n');
+  } catch(e) {
+    out.textContent = 'DNS lookup error: ' + e.message;
+  }
+}
+</script>
+</body>
+</html>

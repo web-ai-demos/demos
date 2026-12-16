@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="p:domain_verify" content="ba35a9ab156e589c9c24dfab0dd2db10"/>
+<title>Calculatoare B2B Gratuite: Taxe SRL vs PFA România, Cost n8n vs Zapier &amp; Comisioane Stripe/Fiverr</title>
+<meta name="description" content="Calculatoare B2B interactive în browser: comparativ venit net SRL vs PFA în România, economie anuală n8n/Python vs Zapier/Make și calculator comisioane Stripe, Gumroad, Fiverr și PayPal."/>
+<link rel="canonical" href="https://web-ai-demos.github.io/demos/calculators/"/>
+<style>:root{--bg:#090d16;--card:#111827;--border:#1f2937;--text:#f3f4f6;--muted:#9ca3af;--accent:#38bdf8;--accent2:#818cf8;}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(circle at top,#111b33 0%,#090d16 55%);color:var(--text);line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:32px 20px 64px}
+header.hero{padding:28px;border:1px solid var(--border);border-radius:18px;background:rgba(17,24,39,.75);backdrop-filter:blur(10px);margin-bottom:28px}
+h1{margin:0 0 10px;font-size:clamp(1.6rem,3vw,2.4rem);letter-spacing:-.02em}
+p.lead{margin:0 0 18px;color:var(--muted);max-width:760px}
+nav.top{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+nav.top a{padding:8px 14px;border-radius:999px;background:#162033;border:1px solid #24324a;color:#e5e7eb;font-size:.9rem;font-weight:600}
+nav.top a:hover{border-color:var(--accent);color:var(--accent)}
+.controls{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 24px}
+.controls input{flex:1;min-width:240px;padding:11px 14px;border-radius:10px;border:1px solid var(--border);background:#0d1322;color:var(--text);font-size:.95rem}
+.filter-btn{padding:10px 14px;border-radius:10px;border:1px solid var(--border);background:#0f172a;color:#d1d5db;cursor:pointer;font-weight:600}
+.filter-btn.active,.filter-btn:hover{border-color:var(--accent);color:#fff;background:#172542}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px}
+.card{display:flex;flex-direction:column;padding:20px;border-radius:16px;border:1px solid var(--border);background:var(--card);transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-2px);border-color:var(--accent)}
+.badge{align-self:flex-start;font-size:.72rem;font-weight:700;letter-spacing:.05em;padding:4px 9px;border-radius:999px;background:rgba(56,189,248,.14);color:var(--accent);margin-bottom:10px}
+.card h3{margin:0 0 8px;font-size:1.08rem}
+.card p{margin:0 0 16px;color:var(--muted);font-size:.92rem;flex:1}
+.btn{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#050811;font-weight:700;text-align:center;font-size:.9rem}
+.tool-box{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:22px;margin-bottom:22px}
+.tool-box label{display:block;font-size:.86rem;color:#cbd5e1;margin:10px 0 4px;font-weight:600}
+.tool-box input,.tool-box textarea,.tool-box select{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--border);background:#0b1120;color:var(--text);font-family:inherit}
+pre.code{background:#060a14;border:1px solid #1e293b;border-radius:12px;padding:14px;overflow-x:auto;font-size:.84rem;color:#93c5fd}
+footer{margin-top:42px;padding-top:18px;border-top:1px solid var(--border);color:var(--muted);font-size:.86rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <nav class="top">
+      <a href="https://web-ai-demos.github.io/demos/">← Directory Home</a>
+      <a href="https://web-ai-demos.github.io/demos/efactura/">🧾 Convertor RO e-Factura XML</a>
+      <a href="https://web-ai-demos.github.io/demos/dmarc/">🛡️ Email DMARC Checker</a>
+      <a href="https://acghitza.gumroad.com/l/spumze" target="_blank" rel="noopener">🤖 AI Business Ops Kit ($39)</a>
+    </nav>
+    <h1>Calculatoare B2B Interactive: SRL vs PFA, Economie Automatizări AI &amp; Comisioane</h1>
+    <p class="lead">Calculează instant în browser venitul net estimativ SRL vs PFA, câți bani economisești înlocuind abonamentele Zapier cu Python + <code>n8n</code> și suma netă încasată pe Stripe, Gumroad sau Fiverr.</p>
+  </header>
+
+  <div class="tool-box">
+    <h2>1. Calculator Comparativ Estimativ România: <code>SRL vs PFA (Sistem Real)</code></h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px">
+      <div><label>Încasări Lunare Fără TVA (RON)</label><input id="roRev" type="number" value="25000" oninput="calcRoTax()"/></div>
+      <div><label>Cheltuieli Deductibile Lunare (RON)</label><input id="roExp" type="number" value="4000" oninput="calcRoTax()"/></div>
+      <div><label>Regim Impozitare SRL</label>
+        <select id="roSrlMode" onchange="calcRoTax()" style="width:100%;padding:10px;border-radius:10px;background:#050811;color:#fff;border:1px solid #1f2937">
+          <option value="micro3">Microîntreprindere (3% pe cifra de afaceri)</option>
+          <option value="profit16">Impozit pe Profit (16% pe profit)</option>
+        </select>
+      </div>
+    </div>
+    <pre class="code" id="roTaxOut" style="margin-top:14px"></pre>
+    <p style="margin-top:10px;font-size:.88rem;color:var(--muted)">Ai facturi ANAF SPV de centralizat în Excel? <a href="https://web-ai-demos.github.io/demos/efactura/">Deschide Vizualizatorul Gratuit e-Factura XML</a> sau descarcă <a href="https://acghitza.gumroad.com/l/spumze" target="_blank" rel="noopener">Botul Telegram Facturi → Excel ($39)</a>.</p>
+  </div>
+
+  <div class="tool-box">
+    <h2>2. Calculator Economie Automatizare: <code>n8n + Python Self-Hosted vs Zapier / Make</code></h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px">
+      <div><label>Operațiuni / Facturi / Lead-uri pe Lună</label><input id="autoTasks" type="number" value="15000" oninput="calcAutoRoi()"/></div>
+      <div><label>Ore Manuale Economisite / Lună</label><input id="autoHours" type="number" value="22" oninput="calcAutoRoi()"/></div>
+      <div><label>Valoarea Orei Tale ($ / EUR)</label><input id="autoRate" type="number" value="35" oninput="calcAutoRoi()"/></div>
+    </div>
+    <pre class="code" id="autoRoiOut" style="margin-top:14px"></pre>
+    <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap">
+      <a class="btn" href="https://acghitza.gumroad.com/l/spumze" target="_blank" rel="noopener">📦 Ia Kitul Python + 3 Workflow-uri n8n ($39 o singură dată) →</a>
+      <a class="btn" href="https://buy.stripe.com/eVqcMY3ribYA98Md0Y1RC01" target="_blank" rel="noopener">⚡ Instalare Completă la Cheie (€199) →</a>
+    </div>
+  </div>
+
+  <div class="tool-box">
+    <h2>3. Calculator Comisioane &amp; Încasare Netă: <code>Stripe vs Gumroad vs Fiverr vs PayPal</code></h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px">
+      <div><label>Preț Încasat de la Client ($ / EUR)</label><input id="feeGross" type="number" value="100" oninput="calcFees()"/></div>
+      <div><label>Număr Vânzări pe Lună</label><input id="feeQty" type="number" value="15" oninput="calcFees()"/></div>
+    </div>
+    <pre class="code" id="feeOut" style="margin-top:14px"></pre>
+  </div>
+
+  <footer>
+    <span>B2B Interactive Calculators • Informational Estimates</span>
+    <span><a href="https://web-ai-demos.github.io/demos/">Portal</a> • <a href="https://web-ai-demos.github.io/demos/dmarc/">DMARC Tool</a> • <a href="https://web-ai-demos.github.io/demos/privacy/">Privacy</a></span>
+  </footer>
+</div>
+<script>
+function calcRoTax(){
+  var revM = parseFloat(document.getElementById('roRev').value)||0;
+  var expM = parseFloat(document.getElementById('roExp').value)||0;
+  var mode = document.getElementById('roSrlMode').value;
+  var revY = revM * 12, expY = expM * 12;
+  var netBeforeTax = Math.max(0, revY - expY);
+  // Estimare simplificata PFA Sistem Real (plafoane CAS/CASS + 10% impozit venit)
+  var salariuMin = 4050;
+  var cass = Math.min(Math.max(netBeforeTax * 0.10, salariuMin * 6 * 0.10), salariuMin * 60 * 0.10);
+  if(netBeforeTax === 0) cass = 0;
+  var cas = netBeforeTax >= salariuMin * 24 ? salariuMin * 24 * 0.25 : (netBeforeTax >= salariuMin * 12 ? salariuMin * 12 * 0.25 : 0);
+  var pfaTaxable = Math.max(0, netBeforeTax - cas - cass);
+  var pfaIncomeTax = pfaTaxable * 0.10;
+  var pfaNetY = Math.max(0, netBeforeTax - cas - cass - pfaIncomeTax);
+
+  // Estimare SRL (impozit micro 3% sau profit 16% + impozit dividende 10% + CASS dividende plafonat)
+  var srlCorpTax = (mode === 'micro3') ? (revY * 0.03) : (netBeforeTax * 0.16);
+  var srlGrossDiv = Math.max(0, netBeforeTax - srlCorpTax);
+  var srlDivTax = srlGrossDiv * 0.10;
+  var srlDivNet = srlGrossDiv - srlDivTax;
+  var cassDiv = srlDivNet >= salariuMin * 24 ? salariuMin * 24 * 0.10 : (srlDivNet >= salariuMin * 12 ? salariuMin * 12 * 0.10 : (srlDivNet >= salariuMin * 6 ? salariuMin * 6 * 0.10 : 0));
+  var srlNetY = Math.max(0, srlDivNet - cassDiv);
+
+  document.getElementById('roTaxOut').textContent =
+    'VENIT BRUT ANUAL: ' + revY.toFixed(0) + ' RON  |  PROFIT OPERAȚIONAL: ' + netBeforeTax.toFixed(0) + ' RON\n' +
+    '• Net Anual Estimat SRL (' + (mode==='micro3'?'Micro 3%':'Profit 16%') + ' + Dividende): ' + srlNetY.toFixed(0) + ' RON (~' + (srlNetY/12).toFixed(0) + ' RON/lună)\n' +
+    '• Net Anual Estimat PFA (Sistem Real + CAS/CASS):     ' + pfaNetY.toFixed(0) + ' RON (~' + (pfaNetY/12).toFixed(0) + ' RON/lună)\n' +
+    '(*Estimare orientativă fără cost contabil/salariu minim obligatoriu micro — verifică cu contabilul tău.)';
+}
+function calcAutoRoi(){
+  var tasks = parseFloat(document.getElementById('autoTasks').value)||0;
+  var hrs = parseFloat(document.getElementById('autoHours').value)||0;
+  var rate = parseFloat(document.getElementById('autoRate').value)||0;
+  var zapierMonthly = tasks <= 750 ? 29 : (tasks <= 2000 ? 69 : (tasks <= 10000 ? 149 : (tasks <= 50000 ? 399 : 699)));
+  var selfHostedMonthly = 6;
+  var yearlySubSaved = (zapierMonthly - selfHostedMonthly) * 12;
+  var yearlyTimeValue = hrs * rate * 12;
+  document.getElementById('autoRoiOut').textContent =
+    'Cost Abonament Zapier la ~' + tasks + ' task-uri/lună : ~$' + zapierMonthly + '/lună ($' + (zapierMonthly*12) + '/an)\n' +
+    'Cost Python + n8n Self-Hosted (VPS / Local)       : ~$' + selfHostedMonthly + '/lună ($' + (selfHostedMonthly*12) + '/an)\n' +
+    '✅ ECONOMIE ANUALĂ ABONAMENTE: +$' + yearlySubSaved.toFixed(0) + '/an  |  TIMP RECUPERAT: +$' + yearlyTimeValue.toFixed(0) + '/an';
+}
+function calcFees(){
+  var g = parseFloat(document.getElementById('feeGross').value)||0;
+  var q = parseFloat(document.getElementById('feeQty').value)||0;
+  var stripeNet = Math.max(0, g - (g * 0.029 + 0.30)) * q;
+  var paypalNet = Math.max(0, g - (g * 0.0349 + 0.49)) * q;
+  var gumroadNet = Math.max(0, g - (g * 0.10 + 0.50) - (g * 0.029 + 0.30)) * q;
+  var fiverrNet = Math.max(0, g * 0.80) * q;
+  document.getElementById('feeOut').textContent =
+    'ÎNCASARE BRUTĂ LUNARĂ (' + q + ' × $' + g.toFixed(2) + ' = $' + (g*q).toFixed(2) + '):\n' +
+    '• Stripe Checkout Direct (~2.9% + $0.30) : $' + stripeNet.toFixed(2) + ' net în cont\n' +
+    '• PayPal Standard (~3.49% + $0.49)       : $' + paypalNet.toFixed(2) + ' net în cont\n' +
+    '• Gumroad Direct Link (~10% + procesare) : $' + gumroadNet.toFixed(2) + ' net în cont\n' +
+    '• Fiverr Marketplace (20% comision)      : $' + fiverrNet.toFixed(2) + ' net în cont';
+}
+calcRoTax(); calcAutoRoi(); calcFees();
+</script>
+</body>
+</html>
