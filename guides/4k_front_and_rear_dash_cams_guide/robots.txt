@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web-ai-demos.github.io/demos/guides/4k_front_and_rear_dash_cams_guide/sitemap.xml
