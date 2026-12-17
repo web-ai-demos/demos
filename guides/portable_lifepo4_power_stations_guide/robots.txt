@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web-ai-demos.github.io/demos/guides/portable_lifepo4_power_stations_guide/sitemap.xml
