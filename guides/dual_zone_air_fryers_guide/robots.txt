@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web-ai-demos.github.io/demos/guides/dual_zone_air_fryers_guide/sitemap.xml
