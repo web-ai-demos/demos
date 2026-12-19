@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web-ai-demos.github.io/demos/guides/cordless_hepa_stick_vacuums_guide/sitemap.xml
