@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web-ai-demos.github.io/demos/guides/gps_fitness_running_smartwatches_guide/sitemap.xml
