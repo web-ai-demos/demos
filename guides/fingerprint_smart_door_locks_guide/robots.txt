@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web-ai-demos.github.io/demos/guides/fingerprint_smart_door_locks_guide/sitemap.xml
