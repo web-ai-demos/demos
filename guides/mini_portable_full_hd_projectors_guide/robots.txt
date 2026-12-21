@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web-ai-demos.github.io/demos/guides/mini_portable_full_hd_projectors_guide/sitemap.xml
