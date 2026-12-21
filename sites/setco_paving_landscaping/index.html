@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SETCO Paving & Landscaping | Commercial & Residential Asphalt Contractor Philadelphia, PA</title>
+    <meta name="description" content="Looking for trusted paving contractors in Philadelphia, PA? SETCO Paving & Landscaping specializes in asphalt paving, concrete driveways, seal coating, and granite edgers. Call +1 (610) 818-8881 for a free estimate!">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        setcoBlue: '#116dff',
+                        setcoDark: '#212121',
+                        setcoRed: '#ff4040',
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome 6 CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="bg-slate-50 text-setcoDark font-sans antialiased selection:bg-setcoBlue selection:text-white">
+
+    <!-- Top Info Bar -->
+    <div class="bg-setcoDark text-white text-xs md:text-sm py-2 px-4">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-6">
+                <a href="tel:+16108188881" class="hover:text-setcoBlue transition flex items-center gap-2">
+                    <i class="fa-solid fa-phone text-setcoBlue"></i> +1 (610) 818-8881
+                </a>
+                <a href="mailto:setcopaving@gmail.com" class="hover:text-setcoBlue transition hidden md:flex items-center gap-2">
+                    <i class="fa-solid fa-envelope text-setcoBlue"></i> setcopaving@gmail.com
+                </a>
+            </div>
+            <div class="flex items-center gap-4">
+                <span class="flex items-center gap-1 text-amber-400 font-medium">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <span class="text-white ml-1">4.8 / 5.0 (59+ Reviews)</span>
+                </span>
+                <span class="hidden lg:inline text-slate-400">|</span>
+                <span class="hidden lg:inline text-slate-300">12 N Keystone Ave, Upper Darby, PA 19082</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Glassmorphism Navbar -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Brand Logo & Name -->
+            <a href="#" class="flex items-center gap-3 group">
+                <img src="data:image/jpeg;base64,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" alt="SETCO Paving & Landscaping" class="h-10 md:h-12 w-auto object-contain max-w-[200px]" onerror="this.onerror=null; this.src='https://placehold.co/150x50/116dff/white?text=SETCO+Paving';" />
+                <div class="flex flex-col">
+                    <span class="text-lg md:text-xl font-extrabold tracking-tight text-setcoDark group-hover:text-setcoBlue transition">SETCO</span>
+                    <span class="text-xs font-semibold uppercase tracking-wider text-setcoBlue -mt-1">Paving & Landscaping</span>
+                </div>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="hidden lg:flex items-center gap-8 font-medium text-sm text-slate-700">
+                <a href="#services" class="hover:text-setcoBlue transition">Services</a>
+                <a href="#why-us" class="hover:text-setcoBlue transition">Why Us</a>
+                <a href="#portfolio" class="hover:text-setcoBlue transition">Portfolio</a>
+                <a href="#reviews" class="hover:text-setcoBlue transition">Reviews</a>
+                <a href="#faq" class="hover:text-setcoBlue transition">FAQ</a>
+                <a href="#contact" class="hover:text-setcoBlue transition">Contact</a>
+            </nav>
+
+            <!-- CTA Actions -->
+            <div class="flex items-center gap-3">
+                <a href="tel:+16108188881" class="hidden sm:inline-flex items-center gap-2 bg-setcoBlue hover:bg-blue-700 text-white font-bold px-5 py-2.5 rounded-xl shadow-lg shadow-setcoBlue/25 transition transform hover:-translate-y-0.5">
+                    <i class="fa-solid fa-phone-volume"></i>
+                    <span>Free Estimate</span>
+                </a>
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden text-setcoDark text-2xl p-2 focus:outline-none" aria-label="Toggle Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Nav Drawer -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-200 px-6 py-4 space-y-3 shadow-xl">
+            <a href="#services" class="block font-medium text-slate-700 hover:text-setcoBlue py-1">Services</a>
+            <a href="#why-us" class="block font-medium text-slate-700 hover:text-setcoBlue py-1">Why Us</a>
+            <a href="#portfolio" class="block font-medium text-slate-700 hover:text-setcoBlue py-1">Portfolio</a>
+            <a href="#reviews" class="block font-medium text-slate-700 hover:text-setcoBlue py-1">Reviews</a>
+            <a href="#faq" class="block font-medium text-slate-700 hover:text-setcoBlue py-1">FAQ</a>
+            <a href="#contact" class="block font-medium text-slate-700 hover:text-setcoBlue py-1">Contact</a>
+            <div class="pt-2">
+                <a href="tel:+16108188881" class="block text-center bg-setcoBlue text-white font-bold py-3 rounded-xl shadow-md">
+                    Call Now: +1 (610) 818-8881
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-setcoDark via-slate-900 to-slate-950 text-white py-20 lg:py-28 overflow-hidden">
+        <!-- Background decorative glow -->
+        <div class="absolute -top-40 -right-40 w-96 h-96 bg-setcoBlue/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-40 -left-40 w-96 h-96 bg-setcoRed/15 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Hero Left Content -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <!-- Google Rating Trust Badge -->
+                    <div class="inline-flex items-center gap-2 bg-white/10 border border-white/15 px-4 py-2 rounded-full backdrop-blur-md">
+                        <div class="flex text-amber-400 text-sm">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="text-xs sm:text-sm font-semibold text-slate-200">Philadelphia's Top Rated Asphalt Contractor (4.8★ / 59+ Reviews)</span>
+                    </div>
+
+                    <!-- Main Headline -->
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                        You Dream It, <br class="hidden sm:inline">
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-setcoBlue to-sky-400">We Achieve It.</span>
+                    </h1>
+
+                    <!-- Subheadline -->
+                    <p class="text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto lg:mx-0 font-normal leading-relaxed">
+                        At <strong class="text-white">SETCO Paving & Landscaping</strong>, we set the standard. Premium commercial asphalt paving, driveways, seal coating repairs, and custom granite hardscaping in Philadelphia, PA & surrounding areas.
+                    </p>
+
+                    <!-- CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#contact" class="w-full sm:w-auto bg-setcoBlue hover:bg-blue-600 text-white font-bold px-8 py-4 rounded-xl shadow-xl shadow-setcoBlue/30 transition transform hover:-translate-y-0.5 text-center flex items-center justify-center gap-3">
+                            <i class="fa-solid fa-calendar-check text-lg"></i>
+                            <span>Get Free Estimate</span>
+                        </a>
+                        <a href="https://wa.me/16108188881" target="_blank" class="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-8 py-4 rounded-xl shadow-xl shadow-emerald-600/30 transition transform hover:-translate-y-0.5 text-center flex items-center justify-center gap-3">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span>Quick WhatsApp Chat</span>
+                        </a>
+                    </div>
+
+                    <!-- Key Trust Indicators -->
+                    <div class="pt-6 grid grid-cols-3 gap-4 border-t border-slate-800 text-center lg:text-left">
+                        <div>
+                            <div class="text-2xl font-bold text-white">100%</div>
+                            <div class="text-xs text-slate-400">Quality Workmanship</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-bold text-white">Hot Mix</div>
+                            <div class="text-xs text-slate-400">No Cracks Sealed Tight</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-bold text-white">Licensed</div>
+                            <div class="text-xs text-slate-400">& Fully Insured</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Right Card / Visual -->
+                <div class="lg:col-span-5">
+                    <div class="bg-gradient-to-br from-slate-800 to-slate-900 border border-slate-700/80 rounded-3xl p-6 sm:p-8 shadow-2xl relative">
+                        <div class="absolute -top-3 -right-3 bg-setcoRed text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow">
+                            Expert Team
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-2">Request Your Paving Project</h3>
+                        <p class="text-sm text-slate-300 mb-6">Commercial & Residential paving solutions designed for lifelong durability.</p>
+                        
+                        <div class="space-y-4 mb-6">
+                            <div class="flex items-start gap-3">
+                                <div class="bg-setcoBlue/20 text-setcoBlue p-2.5 rounded-xl mt-0.5">
+                                    <i class="fa-solid fa-road"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-white">Asphalt Paving & Driveways</h4>
+                                    <p class="text-xs text-slate-400">Smooth surfaces for parking lots and home driveways.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="bg-setcoBlue/20 text-setcoBlue p-2.5 rounded-xl mt-0.5">
+                                    <i class="fa-solid fa-shield-halved"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-white">Seal Coating & Crack Repair</h4>
+                                    <p class="text-xs text-slate-400">Protect your investment from weather elements.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="bg-setcoBlue/20 text-setcoBlue p-2.5 rounded-xl mt-0.5">
+                                    <i class="fa-solid fa-gem"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-white">Granite Edger & Bluestone</h4>
+                                    <p class="text-xs text-slate-400">Elegant borders and long-lasting hardscaping.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="tel:+16108188881" class="block w-full bg-white hover:bg-slate-100 text-setcoDark font-extrabold py-3.5 rounded-xl text-center transition shadow-md">
+                            <i class="fa-solid fa-phone text-setcoBlue mr-2"></i> +1 (610) 818-8881
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-setcoBlue font-bold uppercase tracking-wider text-sm bg-blue-50 px-3 py-1 rounded-full">Our Core Offerings</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-setcoDark mt-3">Professional Paving & Landscaping Services</h2>
+                <p class="text-slate-600 mt-4 text-lg">We set the standard in Pennsylvania with exceptional craftsmanship, top-grade materials, and meticulous attention to detail.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Service 1 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-8 hover:shadow-xl hover:border-setcoBlue/50 transition duration-300 flex flex-col justify-between group">
+                    <div>
+                        <div class="w-14 h-14 bg-setcoBlue/10 text-setcoBlue rounded-2xl flex items-center justify-center text-2xl mb-6 group-hover:bg-setcoBlue group-hover:text-white transition duration-300">
+                            <i class="fa-solid fa-road"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-setcoDark mb-3">Asphalt Paving</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">Expert commercial parking lots and residential asphalt driveways built with hot mix, guaranteed to be sealed tight and crack-resistant.</p>
+                    </div>
+                    <a href="#contact" class="text-setcoBlue font-bold text-sm flex items-center gap-2 group-hover:translate-x-1 transition">
+                        <span>Get Quote</span> <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-8 hover:shadow-xl hover:border-setcoBlue/50 transition duration-300 flex flex-col justify-between group">
+                    <div>
+                        <div class="w-14 h-14 bg-setcoBlue/10 text-setcoBlue rounded-2xl flex items-center justify-center text-2xl mb-6 group-hover:bg-setcoBlue group-hover:text-white transition duration-300">
+                            <i class="fa-solid fa-layer-group"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-setcoDark mb-3">Concrete Driveways</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">Durable, pristine concrete driveways, walkways, and patios designed to enhance your property's overall curb appeal and long-term value.</p>
+                    </div>
+                    <a href="#contact" class="text-setcoBlue font-bold text-sm flex items-center gap-2 group-hover:translate-x-1 transition">
+                        <span>Get Quote</span> <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-8 hover:shadow-xl hover:border-setcoBlue/50 transition duration-300 flex flex-col justify-between group">
+                    <div>
+                        <div class="w-14 h-14 bg-setcoBlue/10 text-setcoBlue rounded-2xl flex items-center justify-center text-2xl mb-6 group-hover:bg-setcoBlue group-hover:text-white transition duration-300">
+                            <i class="fa-solid fa-shield-heart"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-setcoDark mb-3">Seal Coating & Repairs</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">Prolong the life of your asphalt surfaces with our professional seal coating and crack repair solutions against weathering and heavy traffic.</p>
+                    </div>
+                    <a href="#contact" class="text-setcoBlue font-bold text-sm flex items-center gap-2 group-hover:translate-x-1 transition">
+                        <span>Get Quote</span> <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-8 hover:shadow-xl hover:border-setcoBlue/50 transition duration-300 flex flex-col justify-between group">
+                    <div>
+                        <div class="w-14 h-14 bg-setcoBlue/10 text-setcoBlue rounded-2xl flex items-center justify-center text-2xl mb-6 group-hover:bg-setcoBlue group-hover:text-white transition duration-300">
+                            <i class="fa-solid fa-cubes"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-setcoDark mb-3">Granite Edger with Bluestone</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">Exceptionally durable natural granite edgers paired with exquisite bluestone for unmatched landscape borders and walkways.</p>
+                    </div>
+                    <a href="#contact" class="text-setcoBlue font-bold text-sm flex items-center gap-2 group-hover:translate-x-1 transition">
+                        <span>Get Quote</span> <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-8 hover:shadow-xl hover:border-setcoBlue/50 transition duration-300 flex flex-col justify-between group">
+                    <div>
+                        <div class="w-14 h-14 bg-setcoBlue/10 text-setcoBlue rounded-2xl flex items-center justify-center text-2xl mb-6 group-hover:bg-setcoBlue group-hover:text-white transition duration-300">
+                            <i class="fa-solid fa-tree"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-setcoDark mb-3">Dream Outdoor Landscaping</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">Transform your outdoor space into a masterwork. We bring your vision to reality with custom landscape design and installation.</p>
+                    </div>
+                    <a href="#contact" class="text-setcoBlue font-bold text-sm flex items-center gap-2 group-hover:translate-x-1 transition">
+                        <span>Get Quote</span> <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-8 hover:shadow-xl hover:border-setcoBlue/50 transition duration-300 flex flex-col justify-between group">
+                    <div>
+                        <div class="w-14 h-14 bg-setcoBlue/10 text-setcoBlue rounded-2xl flex items-center justify-center text-2xl mb-6 group-hover:bg-setcoBlue group-hover:text-white transition duration-300">
+                            <i class="fa-solid fa-clipboard-check"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-setcoDark mb-3">Commercial Paving Solutions</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">Reliable paving contractor services tailored for businesses, parking structures, industrial sites, and apartment complexes in PA.</p>
+                    </div>
+                    <a href="#contact" class="text-setcoBlue font-bold text-sm flex items-center gap-2 group-hover:translate-x-1 transition">
+                        <span>Get Quote</span> <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-us" class="py-20 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                
+                <div class="space-y-6">
+                    <span class="text-setcoBlue font-bold uppercase tracking-wider text-sm bg-blue-500/10 px-3 py-1 rounded-full border border-setcoBlue/30">Why Setco Paving & Landscaping</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">We Set the Standard, Then You're Good to Go!</h2>
+                    <p class="text-slate-300 leading-relaxed">
+                        With years of hands-on experience in Pennsylvania, our team ensures elite workmanship on every single project. Whether you need a brand new asphalt driveway, parking lot, or natural granite edgers, our eye for detail and commitment to customer satisfaction truly set us apart.
+                    </p>
+
+                    <div class="grid sm:grid-cols-2 gap-6 pt-4">
+                        <div class="bg-slate-800/80 border border-slate-700/60 p-5 rounded-2xl">
+                            <div class="text-setcoBlue text-xl mb-2"><i class="fa-solid fa-award"></i></div>
+                            <h4 class="font-bold text-white mb-1">Unmatched Expertise</h4>
+                            <p class="text-xs text-slate-400">Skilled technicians using proven asphalt & hardscaping techniques.</p>
+                        </div>
+                        <div class="bg-slate-800/80 border border-slate-700/60 p-5 rounded-2xl">
+                            <div class="text-setcoBlue text-xl mb-2"><i class="fa-solid fa-microchip"></i></div>
+                            <h4 class="font-bold text-white mb-1">Modern Equipment</h4>
+                            <p class="text-xs text-slate-400">Top-grade materials and heavy-duty paving machinery for smooth results.</p>
+                        </div>
+                        <div class="bg-slate-800/80 border border-slate-700/60 p-5 rounded-2xl">
+                            <div class="text-setcoBlue text-xl mb-2"><i class="fa-solid fa-handshake"></i></div>
+                            <h4 class="font-bold text-white mb-1">Transparent Pricing</h4>
+                            <p class="text-xs text-slate-400">No hidden fees. Accurate, detailed estimates tailored to your budget.</p>
+                        </div>
+                        <div class="bg-slate-800/80 border border-slate-700/60 p-5 rounded-2xl">
+                            <div class="text-setcoBlue text-xl mb-2"><i class="fa-solid fa-clock-rotate-left"></i></div>
+                            <h4 class="font-bold text-white mb-1">Fast Scheduling</h4>
+                            <p class="text-xs text-slate-400">On-time project completion with open, consistent communication.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Satisfaction Guarantee Box -->
+                <div class="bg-gradient-to-br from-setcoBlue to-blue-700 p-8 sm:p-10 rounded-3xl shadow-2xl relative overflow-hidden">
+                    <div class="absolute -right-10 -bottom-10 text-white/10 text-9xl pointer-events-none">
+                        <i class="fa-solid fa-thumbs-up"></i>
+                    </div>
+                    <span class="bg-white/20 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Customer Satisfaction</span>
+                    <h3 class="text-2xl sm:text-3xl font-extrabold text-white mt-4 mb-4">How Do We Ensure Your Satisfaction?</h3>
+                    <p class="text-blue-100 text-sm sm:text-base leading-relaxed mb-6">
+                        We ensure your satisfaction by delivering high-quality craftsmanship, using top-grade materials, and maintaining open communication with you throughout the project. Our goal is to exceed your expectations and earn your referrals.
+                    </p>
+                    <div class="flex items-center gap-4 bg-white/10 backdrop-blur-md p-4 rounded-2xl border border-white/20">
+                        <div class="text-amber-300 text-2xl"><i class="fa-solid fa-star"></i></div>
+                        <div>
+                            <div class="font-bold text-white">Rated 4.8 out of 5 Stars</div>
+                            <div class="text-xs text-blue-100">Based on 59+ verified local reviews in Pennsylvania</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-setcoBlue font-bold uppercase tracking-wider text-sm bg-blue-50 px-3 py-1 rounded-full">Our Recent Work</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-setcoDark mt-3">Excellence in Every Paving Project</h2>
+                <p class="text-slate-600 mt-4 text-lg">Explore some of our recent asphalt paving, concrete driveways, and granite edger installations across Pennsylvania.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                
+                <!-- Portfolio Item 1 -->
+                <div class="bg-slate-100 rounded-2xl overflow-hidden shadow-lg border border-slate-200 group">
+                    <div class="h-64 bg-slate-800 relative flex items-center justify-center overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent"></div>
+                        <div class="text-center p-6 relative z-10">
+                            <span class="bg-setcoBlue text-white text-xs font-bold px-3 py-1 rounded-full uppercase">Asphalt Paving</span>
+                            <h4 class="text-white font-bold text-xl mt-3">Commercial Parking Lot</h4>
+                        </div>
+                        <div class="absolute inset-0 bg-setcoBlue/20 opacity-0 group-hover:opacity-100 transition duration-300"></div>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-slate-600 text-sm">Hot mix asphalt installation with clean striping and seamless edges for high-traffic commercial spaces.</p>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 2 -->
+                <div class="bg-slate-100 rounded-2xl overflow-hidden shadow-lg border border-slate-200 group">
+                    <div class="h-64 bg-slate-800 relative flex items-center justify-center overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent"></div>
+                        <div class="text-center p-6 relative z-10">
+                            <span class="bg-setcoBlue text-white text-xs font-bold px-3 py-1 rounded-full uppercase">Residential Driveway</span>
+                            <h4 class="text-white font-bold text-xl mt-3">Concrete Driveway & Walkway</h4>
+                        </div>
+                        <div class="absolute inset-0 bg-setcoBlue/20 opacity-0 group-hover:opacity-100 transition duration-300"></div>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-slate-600 text-sm">Custom concrete driveway finished with meticulous grading and crack-free longevity for residential homes.</p>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 3 -->
+                <div class="bg-slate-100 rounded-2xl overflow-hidden shadow-lg border border-slate-200 group">
+                    <div class="h-64 bg-slate-800 relative flex items-center justify-center overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent"></div>
+                        <div class="text-center p-6 relative z-10">
+                            <span class="bg-setcoBlue text-white text-xs font-bold px-3 py-1 rounded-full uppercase">Hardscaping</span>
+                            <h4 class="text-white font-bold text-xl mt-3">Granite Edger with Bluestone</h4>
+                        </div>
+                        <div class="absolute inset-0 bg-setcoBlue/20 opacity-0 group-hover:opacity-100 transition duration-300"></div>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-slate-600 text-sm">Natural granite edgers combined with premium bluestone for breathtaking landscape borders and paths.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Trust & Reviews Section -->
+    <section id="reviews" class="py-20 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-setcoBlue font-bold uppercase tracking-wider text-sm bg-blue-50 px-3 py-1 rounded-full">Customer Feedback</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-setcoDark mt-3">Trusted by Homeowners & Businesses</h2>
+                <p class="text-slate-600 mt-4 text-lg">See why clients across Pennsylvania rate SETCO Paving & Landscaping 4.8 stars out of 5.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-md border border-slate-200 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-amber-400 text-sm mb-4">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-700 italic text-sm leading-relaxed mb-6">
+                            "Setco Paving & Landscaping did an incredible job on our commercial parking lot. They completed the project right on schedule, within budget, and the asphalt surface is smooth and durable. Highly recommend!"
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 border-t border-slate-100 pt-4">
+                        <div class="w-10 h-10 bg-setcoBlue text-white font-bold rounded-full flex items-center justify-center">
+                            JD
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-setcoDark text-sm">John D.</h4>
+                            <span class="text-xs text-slate-500">Commercial Property Owner, PA</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-md border border-slate-200 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-amber-400 text-sm mb-4">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-700 italic text-sm leading-relaxed mb-6">
+                            "Professional, punctual, and great attention to detail. Our new residential asphalt driveway looks amazing. Their crew communicated clearly every step of the way. True experts!"
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 border-t border-slate-100 pt-4">
+                        <div class="w-10 h-10 bg-setcoBlue text-white font-bold rounded-full flex items-center justify-center">
+                            MR
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-setcoDark text-sm">Michael R.</h4>
+                            <span class="text-xs text-slate-500">Homeowner, Philadelphia</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-md border border-slate-200 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-amber-400 text-sm mb-4">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-700 italic text-sm leading-relaxed mb-6">
+                            "We had granite edgers and bluestone installed for our landscaping, and the results exceeded our expectations. The natural durability and look are outstanding. Thank you Setco!"
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 border-t border-slate-100 pt-4">
+                        <div class="w-10 h-10 bg-setcoBlue text-white font-bold rounded-full flex items-center justify-center">
+                            SL
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-setcoDark text-sm">Sarah L.</h4>
+                            <span class="text-xs text-slate-500">Upper Darby, PA</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-setcoBlue font-bold uppercase tracking-wider text-sm bg-blue-50 px-3 py-1 rounded-full">Got Questions?</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-setcoDark mt-3">Frequently Asked Questions</h2>
+                <p class="text-slate-600 mt-4">Find answers to common questions about our paving, seal coating, and landscaping services in Pennsylvania.</p>
+            </div>
+
+            <div class="space-y-4">
+                
+                <!-- FAQ 1 -->
+                <details class="group bg-slate-50 border border-slate-200 rounded-2xl p-6 open:bg-blue-50/50 transition">
+                    <summary class="flex justify-between items-center font-bold text-setcoDark cursor-pointer list-none text-lg">
+                        <span>Q: What makes Setco Paving & Landscaping a trusted choice for asphalt paving projects like driveways and parking lots?</span>
+                        <span class="transition group-open:rotate-180 text-setcoBlue">
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </span>
+                    </summary>
+                    <p class="text-slate-600 mt-4 text-sm leading-relaxed">
+                        A: Setco paving & landscaping stands out as a trusted asphalt contractor due to its commitment to quality workmanship, reliability, and customer satisfaction. With numerous 5-star reviews highlighting their professionalism, punctuality, and attention to detail, clients appreciate how Setco delivers durable, smooth asphalt surfaces that enhance curb appeal and functionality. They use high-grade materials and skilled techniques tailored to each project, whether it's a residential driveway or a commercial parking lot.
+                    </p>
+                </details>
+
+                <!-- FAQ 2 -->
+                <details class="group bg-slate-50 border border-slate-200 rounded-2xl p-6 open:bg-blue-50/50 transition">
+                    <summary class="flex justify-between items-center font-bold text-setcoDark cursor-pointer list-none text-lg">
+                        <span>Q: Where can I get a free estimate for paving services in Pennsylvania from Setco paving & landscaping?</span>
+                        <span class="transition group-open:rotate-180 text-setcoBlue">
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </span>
+                    </summary>
+                    <p class="text-slate-600 mt-4 text-sm leading-relaxed">
+                        A: You can receive a free, no-obligation estimate for asphalt paving services in Pennsylvania directly from Setco paving & landscaping by contacting our office via phone at <a href="tel:+16108188881" class="text-setcoBlue font-semibold">+1 (610) 818-8881</a> or through our website’s contact form. We specialize in asphalt paving for driveways, parking lots, and other surfaces, and our team provides detailed assessments tailored to your specific project needs and site conditions.
+                    </p>
+                </details>
+
+                <!-- FAQ 3 -->
+                <details class="group bg-slate-50 border border-slate-200 rounded-2xl p-6 open:bg-blue-50/50 transition">
+                    <summary class="flex justify-between items-center font-bold text-setcoDark cursor-pointer list-none text-lg">
+                        <span>Q: How durable are granite edgers for landscaping in the US?</span>
+                        <span class="transition group-open:rotate-180 text-setcoBlue">
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </span>
+                    </summary>
+                    <p class="text-slate-600 mt-4 text-sm leading-relaxed">
+                        A: Granite edgers are exceptionally durable for landscaping applications in the US due to their natural hardness and resistance to weathering, making them an excellent long-term investment that withstands freeze-thaw cycles and heavy foot traffic while maintaining pristine aesthetics.
+                    </p>
+                </details>
+
+                <!-- FAQ 4 -->
+                <details class="group bg-slate-50 border border-slate-200 rounded-2xl p-6 open:bg-blue-50/50 transition">
+                    <summary class="flex justify-between items-center font-bold text-setcoDark cursor-pointer list-none text-lg">
+                        <span>Q: Do you offer Web Redesign services or digital upgrades for local businesses?</span>
+                        <span class="transition group-open:rotate-180 text-setcoBlue">
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </span>
+                    </summary>
+                    <p class="text-slate-600 mt-4 text-sm leading-relaxed">
+                        Yes! If you are a business owner looking for a high-converting, agency-grade landing page or web redesign like this one, you can secure our complete Web Redesign package for just 290 EUR. You can complete your secure checkout instantly via Stripe here: <a href="https://buy.stripe.com/3cI7sEbXOe6I5WAf961RC00" target="_blank" class="text-setcoBlue font-bold underline">Stripe Secure Checkout (290 EUR)</a>.
+                    </p>
+                </details>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section id="contact" class="py-20 bg-slate-900 text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-start">
+                
+                <!-- Contact Info Left -->
+                <div class="lg:col-span-5 space-y-8">
+                    <div>
+                        <span class="text-setcoBlue font-bold uppercase tracking-wider text-sm bg-blue-500/10 px-3 py-1 rounded-full border border-setcoBlue/30">Get In Touch</span>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mt-3">Let's Discuss Your Project Today</h2>
+                        <p class="text-slate-300 mt-4">Contact Setco Paving & Landscaping for dependable paving contractor services, free estimates, or expert advice in Philadelphia, PA.</p>
+                    </div>
+
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-setcoBlue/20 text-setcoBlue rounded-xl flex items-center justify-center text-xl shrink-0 mt-1">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">Office Address</h4>
+                                <p class="text-slate-300 text-sm mt-1">12 N Keystone Ave, Upper Darby Township, PA 19082, United States</p>
+                                <a href="https://maps.google.com/?q=12+N+Keystone+Ave,+Upper+Darby+Township,+PA+19082" target="_blank" class="inline-block mt-2 text-setcoBlue hover:underline text-xs font-bold uppercase tracking-wider">
+                                    <i class="fa-solid fa-map-location-dot mr-1"></i> Open in Google Maps
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-setcoBlue/20 text-setcoBlue rounded-xl flex items-center justify-center text-xl shrink-0 mt-1">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">Phone Number</h4>
+                                <a href="tel:+16108188881" class="text-slate-300 text-sm mt-1 hover:text-setcoBlue transition block">+1 (610) 818-8881</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-setcoBlue/20 text-setcoBlue rounded-xl flex items-center justify-center text-xl shrink-0 mt-1">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">Official Email</h4>
+                                <a href="mailto:setcopaving@gmail.com" class="text-slate-300 text-sm mt-1 hover:text-setcoBlue transition block">setcopaving@gmail.com</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Web Redesign Package Note -->
+                    <div class="bg-slate-800/80 border border-slate-700/80 p-5 rounded-2xl">
+                        <h4 class="font-bold text-white text-sm mb-1">Need a Professional Web Redesign?</h4>
+                        <p class="text-xs text-slate-300 mb-3">Get a high-converting website for your business for only 290 EUR.</p>
+                        <a href="https://buy.stripe.com/3cI7sEbXOe6I5WAf961RC00" target="_blank" class="inline-flex items-center gap-2 text-xs font-bold bg-setcoBlue hover:bg-blue-600 text-white px-4 py-2 rounded-xl transition">
+                            <i class="fa-solid fa-lock"></i> Pay 290 EUR via Stripe
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Appointment Form Right -->
+                <div class="lg:col-span-7 bg-slate-800 border border-slate-700 rounded-3xl p-8 sm:p-10 shadow-2xl">
+                    <h3 class="text-2xl font-bold text-white mb-2">Request Free Estimate</h3>
+                    <p class="text-sm text-slate-300 mb-6">Fill out the form below and our team will get back to you promptly.</p>
+
+                    <form id="contact-form" class="space-y-5" onsubmit="handleFormSubmit(event)">
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Your Full Name *</label>
+                                <input type="text" required class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:border-setcoBlue transition" placeholder="John Smith">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Phone Number *</label>
+                                <input type="tel" required class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:border-setcoBlue transition" placeholder="+1 (610) ...">
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Email Address</label>
+                                <input type="email" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:border-setcoBlue transition" placeholder="john@example.com">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Service Required *</label>
+                                <select required class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:border-setcoBlue transition">
+                                    <option value="">Select a Service</option>
+                                    <option value="Asphalt Paving">Asphalt Paving (Driveways & Parking Lots)</option>
+                                    <option value="Concrete Driveway">Concrete Driveway & Walkway</option>
+                                    <option value="Seal Coating">Seal Coating & Crack Repair</option>
+                                    <option value="Granite Edgers">Granite Edgers with Bluestone</option>
+                                    <option value="Landscaping">Dream Outdoor Landscaping</option>
+                                    <option value="Other">Other Paving Inquiry</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Project Details & Location</label>
+                            <textarea rows="4" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:border-setcoBlue transition" placeholder="Describe your project requirements or property address in PA..."></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full bg-setcoBlue hover:bg-blue-600 text-white font-bold py-4 rounded-xl shadow-xl shadow-setcoBlue/30 transition transform hover:-translate-y-0.5 text-center">
+                            Submit Estimate Request
+                        </button>
+
+                        <div id="form-success-msg" class="hidden bg-emerald-500/20 border border-emerald-500/50 text-emerald-300 p-4 rounded-xl text-center text-sm font-medium">
+                            Thank you! Your request has been received. We will contact you shortly.
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+                <div class="md:col-span-2 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <img src="data:image/jpeg;base64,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" alt="SETCO Paving & Landscaping" class="h-10 w-auto object-contain max-w-[160px]" onerror="this.onerror=null; this.src='https://placehold.co/120x40/116dff/white?text=SETCO';" />
+                        <span class="text-white font-extrabold text-lg">SETCO Paving & Landscaping</span>
+                    </div>
+                    <p class="text-sm text-slate-400 max-w-sm">
+                        Your premier asphalt contractor and landscaping expert in Philadelphia, PA. We set the standard, then you're good to go!
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-4 text-sm uppercase tracking-wider">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#services" class="hover:text-setcoBlue transition">Services Offered</a></li>
+                        <li><a href="#why-us" class="hover:text-setcoBlue transition">Why Choose Us</a></li>
+                        <li><a href="#portfolio" class="hover:text-setcoBlue transition">Our Portfolio</a></li>
+                        <li><a href="#reviews" class="hover:text-setcoBlue transition">Client Reviews</a></li>
+                        <li><a href="#faq" class="hover:text-setcoBlue transition">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-4 text-sm uppercase tracking-wider">Contact Us</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="tel:+16108188881" class="hover:text-setcoBlue transition">+1 (610) 818-8881</a></li>
+                        <li><a href="mailto:setcopaving@gmail.com" class="hover:text-setcoBlue transition">setcopaving@gmail.com</a></li>
+                        <li class="text-slate-400">12 N Keystone Ave, Upper Darby Township, PA 19082</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-900 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+                <p>&copy; 2026 SETCO Paving & Landscaping. All rights reserved.</p>
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-slate-400 transition">Privacy Policy</a>
+                    <a href="#" class="hover:text-slate-400 transition">Terms of Service</a>
+                    <a href="https://buy.stripe.com/3cI7sEbXOe6I5WAf961RC00" target="_blank" class="hover:text-setcoBlue transition">Web Redesign (290 EUR)</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Mobile CTA Button -->
+    <div class="fixed bottom-6 right-6 z-40 flex flex-col gap-3">
+        <a href="https://wa.me/16108188881" target="_blank" class="w-14 h-14 bg-emerald-600 hover:bg-emerald-500 text-white rounded-full flex items-center justify-center shadow-2xl transition transform hover:scale-110" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp text-2xl"></i>
+        </a>
+        <a href="tel:+16108188881" class="w-14 h-14 bg-setcoBlue hover:bg-blue-600 text-white rounded-full flex items-center justify-center shadow-2xl transition transform hover:scale-110" aria-label="Call Now">
+            <i class="fa-solid fa-phone text-xl"></i>
+        </a>
+    </div>
+
+    <!-- JavaScript Interactions -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on link click
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Form Submission Handler
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            const successMsg = document.getElementById('form-success-msg');
+            successMsg.classList.remove('hidden');
+            document.getElementById('contact-form').reset();
+            setTimeout(() => {
+                successMsg.classList.add('hidden');
+            }, 6000);
+        }
+    </script>
+</body>
+</html>
