@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo Recepționer AI 24/7 — Firma Construcții Cluj</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background: #f8fafc; color: #0f172a; }
+        .chat-scroll::-webkit-scrollbar { width: 6px; }
+        .chat-scroll::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+        @keyframes pulseRing {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.65); }
+            70% { transform: scale(1); box-shadow: 0 0 0 14px rgba(37, 99, 235, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 99, 235, 0); }
+        }
+        .pulse-btn { animation: pulseRing 2.2s infinite; }
+        .typing-dot { animation: typingBounce 1.2s infinite ease-in-out; }
+        .typing-dot:nth-child(2) { animation-delay: 0.15s; }
+        .typing-dot:nth-child(3) { animation-delay: 0.30s; }
+        @keyframes typingBounce {
+            0%, 80%, 100% { transform: translateY(0); opacity: 0.4; }
+            40% { transform: translateY(-4px); opacity: 1; }
+        }
+    </style>
+</head>
+<body class="min-h-screen pb-28">
+
+    <div class="bg-slate-900 text-white text-xs md:text-sm py-2.5 px-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-center">
+        <div>
+            🤖 <span class="text-amber-300 font-bold">DEMO INTERACTIV LIVE:</span>
+            
+            Recepționer AI 24/7 antrenat automat cu datele reale ale <strong>Firma Construcții Cluj</strong>.
+            
+        </div>
+        <a href="https://buy.stripe.com/eVqcMY3ribYA98Md0Y1RC01" target="_blank"
+           class="inline-flex items-center gap-2 bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white font-extrabold px-4 py-1.5 rounded-xl shadow transition transform hover:scale-105 text-xs">
+            💳 Cumpără & Activează Automat →
+        </a>
+    </div>
+
+    <header class="bg-white border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 md:px-8 py-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+            <div>
+                <span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-blue-50 text-blue-700 border border-blue-200 mb-2">
+                    Construcții rezidențiale, civile și industriale
+                </span>
+                <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900">Firma Construcții Cluj</h1>
+                <p class="text-slate-600 mt-2 max-w-2xl">Firma Construcții Cluj realizează din 2004 construcții de case la cheie, case la roșu, blocuri, clădiri civile și renovări în Cluj-Napoca și județul Cluj. Cu echipe proprii, peste 150 de proiecte finalizate și ofertare transparentă fără costuri ascunse, oferim garanție pentru fiecare lucrare executată.</p>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-sm space-y-1.5 min-w-[270px]">
+                <div class="font-bold text-slate-800 mb-1">📌 Date Extrase din Site:</div>
+                <div class="text-slate-600">📞 <span class="font-semibold text-slate-900">+40 784 39 19 19</span></div>
+                <div class="text-slate-600">🕒 <span>Luni - Vineri (conform programărilor)</span></div>
+                <div class="text-slate-600">📍 <span>Str. Horea nr. 3, Cluj-Napoca</span></div>
+                <div class="pt-1">
+                    <a href="https://firmaconstructiicluj.ro/" target="_blank" class="text-blue-600 hover:underline text-xs font-semibold">
+                        🔗 Deschide site-ul oficial →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 md:px-8 py-8 space-y-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
+                <div class="text-blue-600 font-extrabold text-lg">⚡ Răspuns în 2 Secunde (24/7)</div>
+                <p class="text-slate-600 text-sm mt-1">
+                    Nu mai pierdeți clienții care scriu după ora 18:00 sau în weekend când recepția este închisă.
+                </p>
+            </div>
+            <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
+                <div class="text-emerald-600 font-extrabold text-lg">💰 Prețuri & Servicii Exacte</div>
+                <p class="text-slate-600 text-sm mt-1">
+                    Pre-încărcat cu 14 servicii/tarife și 12 scenarii frecvente de pe site-ul dvs.
+                </p>
+            </div>
+            <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
+                <div class="text-indigo-600 font-extrabold text-lg">📅 Colectare Programări</div>
+                <p class="text-slate-600 text-sm mt-1">
+                    Preia automat serviciul dorit, ziua, numele și telefonul clientului și vi le trimite instant.
+                </p>
+            </div>
+        </div>
+
+        <section class="pr-0 lg:pr-[410px] space-y-6">
+            <div class="bg-slate-900 text-white rounded-3xl p-6 shadow-xl border border-slate-800">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <span class="text-xs font-extrabold uppercase tracking-wider bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 px-3 py-1 rounded-full">
+                        ⚡ NOU: Meniu Intern Automatizări AI pentru Echipă (Inclus)
+                    </span>
+                    <span class="text-xs text-slate-400">Apasă pe oricare buton pt. simulare live</span>
+                </div>
+                <h2 class="text-xl font-extrabold">Automatizări Interne la 1 Click pe Telegram / Web</h2>
+                <p class="text-xs text-slate-300 mt-1 mb-4">
+                    Pe lângă recepția clienților 24/7, echipa dvs. primește un meniu privat pe telefon care automatizează ofertele PDF, facturile în Excel și alertele:
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mb-4">
+                    <button type="button" onclick="runOpsDemo('quote')" class="text-left bg-slate-800 hover:bg-emerald-600/20 border border-slate-700 hover:border-emerald-400 rounded-xl p-3 transition">
+                        <div class="text-sm font-bold text-emerald-300">📄 Deviz PDF Instant</div>
+                        <div class="text-[11px] text-slate-400 mt-0.5">Ofertă A4 gata de trimis</div>
+                    </button>
+                    <button type="button" onclick="runOpsDemo('invoice')" class="text-left bg-slate-800 hover:bg-blue-600/20 border border-slate-700 hover:border-blue-400 rounded-xl p-3 transition">
+                        <div class="text-sm font-bold text-blue-300">📸 Factură Poză → Excel</div>
+                        <div class="text-[11px] text-slate-400 mt-0.5">Extrage CUI, linii, TVA automat</div>
+                    </button>
+                    <button type="button" onclick="runOpsDemo('telegram')" class="text-left bg-slate-800 hover:bg-amber-600/20 border border-slate-700 hover:border-amber-400 rounded-xl p-3 transition">
+                        <div class="text-sm font-bold text-amber-300">📲 Alertă Programare</div>
+                        <div class="text-[11px] text-slate-400 mt-0.5">Notificare instant pe telefon</div>
+                    </button>
+                </div>
+                <div id="opsDemoOutput" class="bg-slate-950/90 border border-slate-800 rounded-2xl p-4 text-xs font-mono text-emerald-300 leading-relaxed">
+                    ▶ Pregătit: Apasă pe una din cele 3 automatizări de mai sus pentru a vedea cum Firma Construcții Cluj economisește +8 ore/săptămână.
+                </div>
+            </div>
+
+            <div class="mb-5">
+                <h2 class="text-2xl font-extrabold text-slate-900">📋 Servicii & Tarife Învățate de Asistentul AI</h2>
+                <p class="text-sm text-slate-500">Apasă pe oricare serviciu de mai jos pentru a întreba instant chatbot-ul!</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                
+                <div onclick="askFromCard('Cât costă și ce presupune: Construcții Case la Cheie?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">Construcții Rezidențiale</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">Construcții Case la Cheie</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Construcție completă de la zero — fundație, structură, acoperiș, instalații electrice/sanitare/termice, tâmplărie, finisaje și obiecte sanitare — gata de mutat.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            De la 800 €/mp (uzual 1.000 - 1.100 €/mp construit, orientativ)
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Întreabă AI →</span>
+                    </div>
+                </div>
+                
+                <div onclick="askFromCard('Cât costă și ce presupune: Casă la Roșu?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">Construcții Rezidențiale</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">Casă la Roșu</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Structura completă a casei: infrastructură și fundații, placă pe sol, zidărie, stâlpișori, centuri, planșee din beton armat și acoperiș sau terasă hidroizolatǎ, pregătită pentru finisaje.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            300 - 550 €/mp construit (orientativ)
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Întreabă AI →</span>
+                    </div>
+                </div>
+                
+                <div onclick="askFromCard('Cât costă și ce presupune: Casă la Stadiul Semifinisat?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">Construcții Rezidențiale</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">Casă la Stadiul Semifinisat</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Include structura la roșu, termosistem fațadă cu tencuială decorativă, tâmplărie exterioară premium, tencuieli și 2 straturi glet, șapă, plus instalații electrice, termice și sanitare (fără obiecte sanitare).</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            630 - 680 €/mp (orientativ)
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Întreabă AI →</span>
+                    </div>
+                </div>
+                
+                <div onclick="askFromCard('Cât costă și ce presupune: Infrastructură și Fundații Casă?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">Construcții Rezidențiale</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">Infrastructură și Fundații Casă</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Tălpi de fundație din beton cu respectarea adâncimii de îngheț, elevații și centuri din beton armat, hidroizolație și placă pe sol armată cu termoizolație și membrană termosudabilă.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            70 - 120 €/mp (orientativ)
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Întreabă AI →</span>
+                    </div>
+                </div>
+                
+                <div onclick="askFromCard('Cât costă și ce presupune: Construcții Civile?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">Construcții Civile și Industriale</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">Construcții Civile</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Execuție clădiri de birouri, spații comerciale, hale și obiective de infrastructură la orice scară, inclusiv fundații pe cuzineți și cofraje industriale.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            La cerere / Evaluare
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Întreabă AI →</span>
+                    </div>
+                </div>
+                
+                <div onclick="askFromCard('Cât costă și ce presupune: Construcții Blocuri și Ansambluri Rezidențiale?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">Construcții Rezidențiale Mari</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">Construcții Blocuri și Ansambluri Rezidențiale</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Execuție blocuri de locuințe și ansambluri rezidențiale de la structură monolit din beton armat până la predare la cheie (experiență inclusiv pe proiecte de 19 nivele).</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            La cerere / Evaluare
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Întreabă AI →</span>
+                    </div>
+                </div>
+                
+                <div onclick="askFromCard('Cât costă și ce presupune: Renovări Complete Apartamente și Case?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">Renovări și Amenajări</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">Renovări Complete Apartamente și Case</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Servicii complete de renovare pentru apartamente și case: demolări, recompartimentări, refacere instalații și finisaje interioare noi.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            La cerere / Evaluare
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Întreabă AI →</span>
+                    </div>
+                </div>
+                
+                <div onclick="askFromCard('Cât costă și ce presupune: Tencuieli Mecanizate?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">Tencuieli și Finisaje</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">Tencuieli Mecanizate</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Tencuieli interioare și exterioare aplicate mecanizat cu pompa, pentru execuție rapidă, strat uniform și suprafețe fără fisuri.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            La cerere / Evaluare
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Întreabă AI →</span>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+    </main>
+
+    <!-- FLOATING CHAT WIDGET (BOTTOM-RIGHT) -->
+    <div id="chatWidgetContainer" class="fixed bottom-5 right-5 z-50 flex flex-col items-end">
+        <div id="chatWindow" class="w-[92vw] sm:w-[395px] h-[550px] max-h-[82vh] bg-white rounded-3xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden mb-3 transition-all duration-300">
+            <div class="bg-gradient-to-r from-blue-600 to-indigo-700 text-white px-5 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <div class="relative">
+                        <div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-lg font-bold">🤖</div>
+                        <span class="w-3 h-3 rounded-full bg-emerald-400 border-2 border-indigo-700 absolute bottom-0 right-0"></span>
+                    </div>
+                    <div>
+                        <div class="font-bold text-sm leading-tight">Recepție AI — Firma Construcții Cluj</div>
+                        <div class="text-[11px] text-blue-100">Online 24/7 • Răspunde instant</div>
+                    </div>
+                </div>
+                <button onclick="toggleChat()" class="text-white/80 hover:text-white text-xl font-bold px-2">✕</button>
+            </div>
+
+            <div id="chatMessages" class="flex-1 p-4 overflow-y-auto chat-scroll space-y-3 bg-slate-50"></div>
+
+            <div id="quickReplies" class="px-3 py-2 bg-white border-t border-slate-100 flex gap-1.5 overflow-x-auto">
+                
+                <button onclick="sendQuickQuestion(this.innerText)"
+                        class="shrink-0 text-xs bg-blue-50 hover:bg-blue-100 text-blue-700 font-semibold px-3 py-1.5 rounded-full border border-blue-200 transition">
+                    📋 Ce servicii și tarife orientative aveți?
+                </button>
+                
+                <button onclick="sendQuickQuestion(this.innerText)"
+                        class="shrink-0 text-xs bg-blue-50 hover:bg-blue-100 text-blue-700 font-semibold px-3 py-1.5 rounded-full border border-blue-200 transition">
+                    🏠 Cât costă o casă la roșu sau la cheie?
+                </button>
+                
+                <button onclick="sendQuickQuestion(this.innerText)"
+                        class="shrink-0 text-xs bg-blue-50 hover:bg-blue-100 text-blue-700 font-semibold px-3 py-1.5 rounded-full border border-blue-200 transition">
+                    📍 În ce zone din Cluj lucrați și unde aveți sediul?
+                </button>
+                
+                <button onclick="sendQuickQuestion(this.innerText)"
+                        class="shrink-0 text-xs bg-blue-50 hover:bg-blue-100 text-blue-700 font-semibold px-3 py-1.5 rounded-full border border-blue-200 transition">
+                    📐 Cum pot obține o ofertă gratuită în 24-48 de ore?
+                </button>
+                
+            </div>
+
+            <form onsubmit="handleChatSubmit(event)" class="p-3 bg-white border-t border-slate-200 flex items-center gap-2">
+                <input id="chatInput" type="text" autocomplete="off"
+                       placeholder="Întreabă un preț, programul sau fă o programare..."
+                       class="flex-1 text-sm px-4 py-2.5 rounded-xl bg-slate-100 focus:bg-white border border-transparent focus:border-blue-500 focus:outline-none">
+                <button type="submit"
+                        class="bg-blue-600 hover:bg-blue-700 text-white font-bold px-4 py-2.5 rounded-xl text-sm transition shadow">
+                    Trimite
+                </button>
+            </form>
+        </div>
+
+        <button id="chatBubbleBtn" onclick="toggleChat()"
+                class="pulse-btn p-4 rounded-full bg-blue-600 hover:bg-blue-700 text-white shadow-xl flex items-center gap-2 font-bold text-sm">
+            <span class="text-xl">💬</span>
+            <span id="bubbleLabel" class="hidden">Vorbește cu Recepția AI</span>
+        </button>
+    </div>
+
+    <script>
+        const KB = {"lang": "ro", "company_name": "Firma Construcții Cluj", "industry": "Construcții rezidențiale, civile și industriale", "tagline": "Construim din 2004 — De la fundație la cheie în Cluj-Napoca", "description": "Firma Construcții Cluj realizează din 2004 construcții de case la cheie, case la roșu, blocuri, clădiri civile și renovări în Cluj-Napoca și județul Cluj. Cu echipe proprii, peste 150 de proiecte finalizate și ofertare transparentă fără costuri ascunse, oferim garanție pentru fiecare lucrare executată.", "phone": "+40 784 39 19 19", "email": "contact@firmaconstructiicluj.ro", "address": "Str. Horea nr. 3, Cluj-Napoca", "schedule": "Luni - Vineri (conform programărilor)", "theme_hex": "#2563eb", "bot_greeting": "Bună ziua! 👋 Sunt asistentul virtual AI al Firma Construcții Cluj, activ 24/7. Vă pot ajuta instant cu estimări de prețuri, detalii despre serviciile noastre de construcții și renovări sau cu o solicitare de ofertă gratuită. Cu ce vă pot ajuta astăzi?", "quick_questions": ["📋 Ce servicii și tarife orientative aveți?", "🏠 Cât costă o casă la roșu sau la cheie?", "📍 În ce zone din Cluj lucrați și unde aveți sediul?", "📐 Cum pot obține o ofertă gratuită în 24-48 de ore?"], "services": [{"category": "Construcții Rezidențiale", "name": "Construcții Case la Cheie", "price": "De la 800 €/mp (uzual 1.000 - 1.100 €/mp construit, orientativ)", "details": "Construcție completă de la zero — fundație, structură, acoperiș, instalații electrice/sanitare/termice, tâmplărie, finisaje și obiecte sanitare — gata de mutat.", "keywords": ["casa la cheie", "constructie casa", "casa de la zero", "pret mp casa", "rezidential", "cluj", "gata de mutat"]}, {"category": "Construcții Rezidențiale", "name": "Casă la Roșu", "price": "300 - 550 €/mp construit (orientativ)", "details": "Structura completă a casei: infrastructură și fundații, placă pe sol, zidărie, stâlpișori, centuri, planșee din beton armat și acoperiș sau terasă hidroizolatǎ, pregătită pentru finisaje.", "keywords": ["casa la rosu", "structura casa", "zidarie", "acoperis", "fundatie", "planseu", "pret casa la rosu"]}, {"category": "Construcții Rezidențiale", "name": "Casă la Stadiul Semifinisat", "price": "630 - 680 €/mp (orientativ)", "details": "Include structura la roșu, termosistem fațadă cu tencuială decorativă, tâmplărie exterioară premium, tencuieli și 2 straturi glet, șapă, plus instalații electrice, termice și sanitare (fără obiecte sanitare).", "keywords": ["casa semifinisata", "semifinisat", "calculator cost casa", "termosistem", "tamplarie", "instalatii", "glet"]}, {"category": "Construcții Rezidențiale", "name": "Infrastructură și Fundații Casă", "price": "70 - 120 €/mp (orientativ)", "details": "Tălpi de fundație din beton cu respectarea adâncimii de îngheț, elevații și centuri din beton armat, hidroizolație și placă pe sol armată cu termoizolație și membrană termosudabilă.", "keywords": ["infrastructura", "fundatie casa", "placa pe sol", "elevatie", "hidroizolatie", "beton armat"]}, {"category": "Construcții Civile și Industriale", "name": "Construcții Civile", "price": "La cerere / Evaluare", "details": "Execuție clădiri de birouri, spații comerciale, hale și obiective de infrastructură la orice scară, inclusiv fundații pe cuzineți și cofraje industriale.", "keywords": ["constructii civile", "cladiri birouri", "spatii comerciale", "hale industriale", "infrastructura", "cofraje"]}, {"category": "Construcții Rezidențiale Mari", "name": "Construcții Blocuri și Ansambluri Rezidențiale", "price": "La cerere / Evaluare", "details": "Execuție blocuri de locuințe și ansambluri rezidențiale de la structură monolit din beton armat până la predare la cheie (experiență inclusiv pe proiecte de 19 nivele).", "keywords": ["constructii blocuri", "ansambluri rezidentiale", "bloc locuinte", "dezvoltator imobiliar", "beton armat monolit"]}, {"category": "Renovări și Amenajări", "name": "Renovări Complete Apartamente și Case", "price": "La cerere / Evaluare", "details": "Servicii complete de renovare pentru apartamente și case: demolări, recompartimentări, refacere instalații și finisaje interioare noi.", "keywords": ["renovari", "renovare apartament", "renovare casa", "demolari", "recompartimentari", "modernizare"]}, {"category": "Tencuieli și Finisaje", "name": "Tencuieli Mecanizate", "price": "La cerere / Evaluare", "details": "Tencuieli interioare și exterioare aplicate mecanizat cu pompa, pentru execuție rapidă, strat uniform și suprafețe fără fisuri.", "keywords": ["tencuieli mecanizate", "tencuiala cu pompa", "tencuieli interioare", "tencuieli exterioare", "tencuit rapid"]}, {"category": "Amenajări Interioare", "name": "Compartimentări", "price": "La cerere / Evaluare", "details": "Execuție rapidă și curată de pereți despărțitori din gips-carton, BCA sau cărămidă pentru locuințe și spații comerciale.", "keywords": ["compartimentari", "pereti despartitori", "gips carton", "rigips", "bca", "caramida"]}, {"category": "Tencuieli și Finisaje", "name": "Finisaje Interioare", "price": "La cerere / Evaluare", "details": "Lucrări de finisare de calitate superioară: gleturi, vopsitorii și zugrăveli, montaj parchet, gresie și faianță.", "keywords": ["finisaje interioare", "glet", "zugraveli", "vopsitorii", "parchet", "gresie", "faianta"]}, {"category": "Amenajări Exterioare", "name": "Garduri și Pavaje", "price": "La cerere / Evaluare", "details": "Construcție garduri din beton, metal sau lemn și montaj pavaje din beton sau piatră naturală pentru curți și alei.", "keywords": ["garduri", "pavaje", "gard beton", "gard metal", "piatra naturala", "amenajare curte"]}, {"category": "Structuri", "name": "Structuri Beton Armat", "price": "La cerere / Evaluare", "details": "Execuție fundații, stâlpi, grinzi și planșee din beton armat, turnare beton cu pompă pentru orice tip de clădire.", "keywords": ["structuri beton", "beton armat", "stalpi", "grinzi", "plansee", "turnare beton", "fundatii"]}, {"category": "Servicii Complementare (Rețea Specialiști)", "name": "Excavații, Amenajări Teren și Termosisteme Fațade", "price": "La cerere / Evaluare", "details": "Prin rețeaua noastră de specialiști asigurăm săpături fundații, pregătire teren, transport pământ, închirieri utilaje (excavatii-amenajari.ro) și termosisteme fațade cu polistiren sau vată bazaltică și tencuieli decorative (dryvit.ro).", "keywords": ["excavatii", "sapaturi fundatii", "amenajari teren", "utilaje", "fatade", "termosistem", "vata bazaltica", "polistiren", "dryvit"]}, {"category": "Servicii Complementare (Rețea Specialiști)", "name": "Proiectare, Autorizare Construire (PECC) și Project Management", "price": "La cerere / Evaluare", "details": "Suport complet pentru proiecte tehnice, DTAC, certificat de urbanism, obținere avize și autorizație de construire prin partenerul PECC (pecc.ro), plus servicii de project management.", "keywords": ["proiectare", "autorizatie construire", "dtac", "certificat urbanism", "avize", "proiect tehnic", "pecc", "project management"]}], "faqs": [{"question": "Cât costă construirea unei case în Cluj în 2026?", "answer": "Ca repere orientative în Cluj-Napoca: o casă la roșu costă între 300 și 550 €/mp construit (aprox. 1.870 – 2.940 lei/mp), stadiul semifinisat este între 630 și 680 €/mp, iar o casă la cheie nivel standard pornește de la 800 €/mp construit și ajunge uzual la 1.000 – 1.100 €/mp. Pentru o estimare exactă după dimensiunile casei, puteți folosi Calculatorul de cost casă de pe site sau ne puteți cere un deviz gratuit.", "keywords": ["cat costa", "pret casa", "pret mp", "casa la rosu", "casa la cheie", "semifinisat", "calculator", "2026"]}, {"question": "Ce include prețul unei case la roșu față de semifinisat sau la cheie?", "answer": "La roșu include infrastructura/fundația, placa pe sol, zidăria, stâlpii, centurile, planșeele și acoperișul sau terasa hidroizolată. Stadiul semifinisat adaugă fațada cu termosistem și decorativă, tâmplăria exterioară, tencuielile, gletul de încărcare, șapa și instalațiile electrice, sanitare și termice (fără obiecte sanitare). La cheie include în plus finisajele finale, parchetul, gresia, faianța, zugrăvelile și obiectele sanitare, gata de mutare.", "keywords": ["ce include", "diferenta", "la rosu", "semifinisat", "la cheie", "etape", "instalatii", "finisaje"]}, {"question": "În ce zone din județul Cluj executați lucrări de construcții?", "answer": "Realizăm lucrări în Cluj-Napoca și în întregul județ Cluj: Florești, Apahida, Baciu, Chinteni, Gilău, Feleacu, Jucu, Dezmir, Someșeni, Iris, Turda, Câmpia Turzii, Dej, Gherla și Huedin.", "keywords": ["zone", "unde lucrati", "cluj", "floresti", "apahida", "baciu", "feleacu", "gilau", "turda", "dej", "gherla"]}, {"question": "Ce experiență are Firma Construcții Cluj și ce proiecte ați realizat?", "answer": "Activăm în construcții din 2004 (peste 22 de ani de experiență, sub coordonarea Ing. I. Cojoleanca), având peste 150 de proiecte finalizate și un rating de 5,0 din 5 pe Google. Portofoliul nostru include case unifamiliale și duplexuri în Gheorgheni, Răscruci, Feleacu sau str. Semenicului, clădiri operaționale la nodul de autostradă Tureni și blocuri de locuințe de până la 19 nivele în Cluj-Napoca.", "keywords": ["experienta", "din 2004", "proiecte", "portofoliu", "recenzii", "cojoleanca", "seriozitate", "bloc 19 nivele"]}, {"question": "Lucrați cu echipe proprii sau cu subcontractori?", "answer": "Lucrăm cu echipe proprii de constructori, ceea ce ne permite să controlăm direct calitatea execuției și respectarea termenelor la fiecare etapă a șantierului.", "keywords": ["echipe proprii", "muncitori", "subcontractori", "calitate", "termene"]}, {"question": "Oferiți garanție pentru lucrări și cum asigurați transparența prețurilor?", "answer": "Da, oferim 100% garanție pentru toate lucrările executate. Oferta noastră este detaliată pe articole de deviz și transparentă — prețul convenit rămâne prețul final, cu 0 costuri ascunse pe parcurs.", "keywords": ["garantie", "costuri ascunse", "deviz", "transparenta", "pret final", "contract"]}, {"question": "În cât timp primesc o ofertă de preț pentru proiectul meu?", "answer": "După ce ne sunați la +40 784 39 19 19 sau ne trimiteți detaliile proiectului prin formular ori email, primiți o ofertă gratuită și detaliată în 24–48 de ore.", "keywords": ["oferta", "oferta gratuita", "cat dureaza", "24 48 ore", "deviz", "cere oferta"]}, {"question": "Mă puteți ajuta dacă nu am încă proiectul tehnic sau autorizația de construire?", "answer": "Da! Prin rețeaua noastră de specialiști (PECC — pecc.ro), vă putem ajuta cu tot ce ține de proiectare, certificat de urbanism, avize, documentație DTAC, proiecte tehnice și obținerea autorizației de construire.", "keywords": ["autorizatie", "proiect", "dtac", "urbanism", "avize", "pecc", "proiectare"]}, {"question": "Executați și săpături pentru fundații, amenajări de teren sau izolații de fațade?", "answer": "Da, acoperim toate etapele construcției. Prin firmele specializate din rețeaua noastră asigurăm excavații, pregătire teren, transport pământ și închiriere utilaje (excavatii-amenajari.ro), precum și termosisteme profesionale și tencuieli decorative pentru fațade (dryvit.ro).", "keywords": ["excavatii", "sapaturi", "amenajare teren", "termosistem", "fatada", "dryvit", "polistiren", "vata"]}, {"question": "Faceți și renovări de apartamente, compartimentări sau tencuieli mecanizate?", "answer": "Da, realizăm renovări complete pentru apartamente și case (demolări, recompartimentări din gips-carton, BCA sau cărămidă, instalații), tencuieli mecanizate cu pompa, gleturi, vopsitorii, parchet, gresie și faianță.", "keywords": ["renovare", "apartament", "tencuieli mecanizate", "compartimentari", "finisaje", "gresie", "parchet"]}, {"question": "Construiți și clădiri de birouri, hale industriale sau blocuri de locuințe?", "answer": "Da, executăm construcții civile și industriale la orice scară — clădiri de birouri, spații comerciale, hale și structuri de infrastructură — precum și blocuri de locuințe și ansambluri rezidențiale de la fundație până la predarea la cheie.", "keywords": ["blocuri", "hale", "birouri", "spatii comerciale", "constructii civile", "industriale", "ansamblu rezidential"]}, {"question": "Care sunt datele de contact și unde aveți sediul în Cluj-Napoca?", "answer": "Ne găsiți la sediul din Str. Horea nr. 3, Cluj-Napoca. Ne puteți contacta telefonic la +40 784 39 19 19 sau prin email la contact@firmaconstructiicluj.ro pentru programări, consultanță și oferte.", "keywords": ["contact", "adresa", "sediu", "telefon", "email", "horea", "program", "programare"]}], "whatsapp_pitch": "Bună ziua! V-am pregătit un Recepționer Virtual AI 24/7 antrenat deja cu serviciile reale, portofoliul și grilele de prețuri de pe firmaconstructiicluj.ro (case la roșu, semifinisat, la cheie, renovări și servicii complementare). Asistentul răspunde instant clienților din Cluj chiar și seara sau în weekend la întrebările despre costuri/mp și preia cererile de ofertă în locul echipei de pe șantier. Dacă doriți, vă pot trimite imediat un link de demo ca să îl testați în 2 minute."};
+        const IS_EN = (KB.lang === 'en');
+        let chatOpen = true;
+        let bookingState = null;
+
+        function norm(str) {
+            return (str || '')
+                .toLowerCase()
+                .normalize('NFD')
+                .replace(/[\u0300-\u036f]/g, '')
+                .replace(/[^a-z0-9\s]/g, ' ')
+                .replace(/\s+/g, ' ')
+                .trim();
+        }
+
+        function toggleChat() {
+            const win = document.getElementById('chatWindow');
+            const lbl = document.getElementById('bubbleLabel');
+            chatOpen = !chatOpen;
+            win.style.display = chatOpen ? 'flex' : 'none';
+            lbl.classList.toggle('hidden', chatOpen);
+        }
+
+        function appendMessage(htmlText, sender = 'bot') {
+            const box = document.getElementById('chatMessages');
+            const wrap = document.createElement('div');
+            wrap.className = sender === 'user' ? 'flex justify-end' : 'flex justify-start';
+            const bubble = document.createElement('div');
+            bubble.className = sender === 'user'
+                ? 'max-w-[82%] bg-blue-600 text-white text-sm px-4 py-2.5 rounded-2xl rounded-br-sm shadow-sm'
+                : 'max-w-[88%] bg-white text-slate-800 text-sm px-4 py-3 rounded-2xl rounded-bl-sm border border-slate-200 shadow-sm leading-relaxed';
+            bubble.innerHTML = htmlText;
+            wrap.appendChild(bubble);
+            box.appendChild(wrap);
+            box.scrollTop = box.scrollHeight;
+        }
+
+        function showTyping() {
+            const box = document.getElementById('chatMessages');
+            const el = document.createElement('div');
+            el.id = 'typingIndicator';
+            el.className = 'flex justify-start';
+            el.innerHTML = `<div class="bg-white border border-slate-200 px-4 py-3 rounded-2xl rounded-bl-sm flex gap-1.5 items-center">
+                <span class="w-2 h-2 rounded-full bg-slate-400 typing-dot"></span>
+                <span class="w-2 h-2 rounded-full bg-slate-400 typing-dot"></span>
+                <span class="w-2 h-2 rounded-full bg-slate-400 typing-dot"></span>
+            </div>`;
+            box.appendChild(el);
+            box.scrollTop = box.scrollHeight;
+        }
+
+        function removeTyping() {
+            const el = document.getElementById('typingIndicator');
+            if (el) el.remove();
+        }
+
+        function computeBotReply(userRaw) {
+            const q = norm(userRaw);
+
+            if (bookingState) {
+                if (['anuleaza', 'renunta', 'stop', 'cancel'].includes(q)) {
+                    bookingState = null;
+                    return IS_EN
+                        ? 'Appointment request cancelled. How else can I help you today?'
+                        : 'Am anulat solicitarea de programare. Cu ce altceva vă pot ajuta?';
+                }
+                if (bookingState.step === 'service') {
+                    bookingState.service = userRaw.trim();
+                    bookingState.step = 'datetime';
+                    return IS_EN
+                        ? `Great! For <strong>${bookingState.service}</strong>, what day and time works best for you? (e.g., <em>Tomorrow afternoon</em> or <em>Thursday at 2 PM</em>)`
+                        : `Excelent! Pentru <strong>${bookingState.service}</strong>, în ce zi și interval orar v-ar fi comod? (ex: <em>Mâine după 15:00</em>)`;
+                }
+                if (bookingState.step === 'datetime') {
+                    bookingState.datetime = userRaw.trim();
+                    bookingState.step = 'contact';
+                    return IS_EN
+                        ? `Got it (${bookingState.datetime}). Please share your <strong>full name and phone number</strong> so our team can confirm your slot:`
+                        : `Perfect (${bookingState.datetime}). Lăsați-mi vă rog <strong>numele dvs. și numărul de telefon</strong> pentru confirmare:`;
+                }
+                if (bookingState.step === 'contact') {
+                    const s1 = bookingState.service, s2 = bookingState.datetime, s3 = userRaw.trim();
+                    bookingState = null;
+                    return IS_EN
+                        ? `✅ <strong>Appointment Request Received!</strong><br><br>• <strong>Service:</strong> ${s1}<br>• <strong>Preferred Time:</strong> ${s2}<br>• <strong>Contact:</strong> ${s3}<br><br>Our front desk at <strong>${KB.company_name}</strong> has been notified and will confirm shortly! 📞`
+                        : `✅ <strong>Solicitare înregistrată cu succes!</strong><br><br>• <strong>Serviciu:</strong> ${s1}<br>• <strong>Interval:</strong> ${s2}<br>• <strong>Contact:</strong> ${s3}<br><br>Echipa <strong>${KB.company_name}</strong> vă va confirma telefonic în cel mai scurt timp! 📞`;
+                }
+            }
+
+            if (/(programar|programez|rezerv|loc liber|consultatie|book|appointment|schedule a|slot)/.test(q) && !/(cat costa|pret|tarif|price|cost|much)/.test(q)) {
+                bookingState = { step: 'service', service: '', datetime: '' };
+                return IS_EN
+                    ? `I'd be happy to help you book an appointment at <strong>${KB.company_name}</strong>! 📅<br><br>Which service or treatment would you like to book?`
+                    : `Cu mare drag vă ajut cu o programare la <strong>${KB.company_name}</strong>! 📅<br><br>Pentru ce serviciu doriți programarea?`;
+            }
+
+            let matchedServices = [];
+            const stopWords = ['cat', 'costa', 'pret', 'tarif', 'aveti', 'pentru', 'how', 'much', 'does', 'cost', 'price', 'for', 'the', 'what', 'are'];
+            for (const srv of (KB.services || [])) {
+                let score = 0;
+                const sNameNorm = norm(srv.name);
+                const sCatNorm = norm(srv.category);
+                for (const word of q.split(' ')) {
+                    if (word.length < 3 || stopWords.includes(word)) continue;
+                    if (sNameNorm.includes(word)) score += 4;
+                    if (sCatNorm.includes(word)) score += 2;
+                    for (const kw of (srv.keywords || [])) {
+                        if (norm(kw).includes(word) || word.includes(norm(kw))) score += 3;
+                    }
+                }
+                if (score >= 3) matchedServices.push({ score, srv });
+            }
+            matchedServices.sort((a, b) => b.score - a.score);
+
+            if (matchedServices.length > 0 && !/(toate serviciile|lista preturi|services pricing|all services)/.test(q)) {
+                const top = matchedServices.slice(0, 3).map(x => x.srv);
+                let html = IS_EN ? `Here are the details for your inquiry:<br><br>` : `Iată detaliile găsite pentru solicitarea dvs.:<br><br>`;
+                for (const s of top) {
+                    html += `🔹 <strong>${s.name}</strong> — <span class="text-emerald-700 font-bold">${s.price}</span><br><span class="text-xs text-slate-500">${s.details || ''}</span><br><br>`;
+                }
+                html += IS_EN
+                    ? `Would you like to reserve a slot? Just type <strong>"Book appointment"</strong>.`
+                    : `Doriți o programare? Scrieți <strong>„Vreau programare”</strong>.`;
+                return html;
+            }
+
+            if (/(tarif|pret|cost|lista|servicii|tratamente|oferta|price|pricing|fees|services|rates)/.test(q)) {
+                const sample = (KB.services || []).slice(0, 5);
+                let html = IS_EN
+                    ? `At <strong>${KB.company_name}</strong>, here are some of our core services:<br><br>`
+                    : `La <strong>${KB.company_name}</strong> oferim următoarele servicii principale:<br><br>`;
+                for (const s of sample) {
+                    html += `• <strong>${s.name}</strong>: <span class="text-emerald-700 font-semibold">${s.price}</span><br>`;
+                }
+                html += IS_EN
+                    ? `<br>Ask me about any specific treatment or type <strong>"Book appointment"</strong>!`
+                    : `<br>Întrebați-mă de oricare serviciu anume sau scrieți <strong>„Vreau o programare”</strong>!`;
+                return html;
+            }
+
+            if (/(program|orar|deschis|inchis|weekend|hours|open|closed|address|unde|adresa|locatie|phone|telefon|contact)/.test(q)) {
+                return IS_EN
+                    ? `🕒 <strong>Hours:</strong> ${KB.schedule}<br>📍 <strong>Address:</strong> ${KB.address}<br>📞 <strong>Phone:</strong> ${KB.phone}<br>✉️ <strong>Email:</strong> ${KB.email}`
+                    : `🕒 <strong>Program:</strong> ${KB.schedule}<br>📍 <strong>Adresă:</strong> ${KB.address}<br>📞 <strong>Telefon:</strong> ${KB.phone}<br>✉️ <strong>Email:</strong> ${KB.email}`;
+            }
+
+            let bestFaq = null, bestFaqScore = 0;
+            for (const f of (KB.faqs || [])) {
+                let sc = 0;
+                const fqNorm = norm(f.question);
+                for (const w of q.split(' ')) {
+                    if (w.length < 3) continue;
+                    if (fqNorm.includes(w)) sc += 2;
+                    for (const kw of (f.keywords || [])) {
+                        if (norm(kw).includes(w) || w.includes(norm(kw))) sc += 3;
+                    }
+                }
+                if (sc > bestFaqScore) { bestFaqScore = sc; bestFaq = f; }
+            }
+            if (bestFaq && bestFaqScore >= 3) return bestFaq.answer;
+
+            return IS_EN
+                ? `I can instantly help you with:<br>• <strong>Pricing & details</strong> across our ${(KB.services || []).length} services<br>• <strong>Opening hours & address</strong> (${KB.schedule})<br>• <strong>Fast 30-second appointment booking</strong> (type "Book appointment")<br><br>Or call us directly at <strong>${KB.phone}</strong>!`
+                : `Vă pot ajuta imediat cu:<br>• <strong>Prețuri & detalii</strong> pentru cele ${(KB.services || []).length} servicii<br>• <strong>Program și locație</strong> (${KB.schedule})<br>• <strong>Programare rapidă în 30s</strong> (scrieți „Vreau programare”)<br><br>Sau ne puteți apela la <strong>${KB.phone}</strong>!`;
+        }
+
+        function processUserMessage(text) {
+            if (!text || !text.trim()) return;
+            if (!chatOpen) toggleChat();
+            appendMessage(text, 'user');
+            showTyping();
+            setTimeout(() => {
+                removeTyping();
+                appendMessage(computeBotReply(text), 'bot');
+            }, 450);
+        }
+
+        function handleChatSubmit(e) {
+            e.preventDefault();
+            const inp = document.getElementById('chatInput');
+            const val = inp.value;
+            inp.value = '';
+            processUserMessage(val);
+        }
+
+        function sendQuickQuestion(text) { processUserMessage(text); }
+        function askFromCard(text) { processUserMessage(text); }
+
+        function runOpsDemo(mode) {
+            const box = document.getElementById('opsDemoOutput');
+            if (!box) return;
+            const s0 = (KB.services && KB.services[0]) ? KB.services[0] : { name: IS_EN ? 'Core Service Package' : 'Pachet Servicii Principale', price: IS_EN ? '250 EUR' : '450 RON' };
+            if (mode === 'quote') {
+                box.innerHTML = IS_EN
+                    ? `✅ <strong>[PDF QUOTE GENERATED IN 3.2s]</strong><br>• Header: <strong>${KB.company_name}</strong> (${KB.phone})<br>• Item: ${s0.name} — <strong>${s0.price}</strong><br>• Output: <code>Quote_${KB.company_name.replace(/\W+/g,'_').slice(0,18)}.pdf</code> ready to forward on WhatsApp/Email.`
+                    : `✅ <strong>[DEVIZ PDF GENERAT ÎN 3.2s]</strong><br>• Antet: <strong>${KB.company_name}</strong> (${KB.phone})<br>• Linie ofertată: ${s0.name} — <strong>${s0.price}</strong><br>• Fișier: <code>Deviz_${KB.company_name.replace(/\W+/g,'_').slice(0,18)}.pdf</code> gata de trimis pe WhatsApp/Email.`;
+            } else if (mode === 'invoice') {
+                box.innerHTML = IS_EN
+                    ? `✅ <strong>[SUPPLIER INVOICE PHOTO → ACCOUNTING EXCEL]</strong><br>• Extracted Vendor, Tax/VAT ID, Line Items & Net/VAT split<br>• Appended to <code>Monthly_Expenses_Ledger.xlsx</code> with verified <code>=SUM()</code> formulas.`
+                    : `✅ <strong>[POZĂ FACTURĂ FURNIZOR → TABEL CONTABIL EXCEL]</strong><br>• Extras automat: Furnizor, CUI/CIF, linii produse, Bază + TVA<br>• Salvat în <code>Registru_Facturi.xlsx</code> cu formule <code>=SUM()</code> verificate.`;
+            } else {
+                box.innerHTML = IS_EN
+                    ? `✅ <strong>[INSTANT OWNER TELEGRAM / WHATSAPP ALERT]</strong><br>• New after-hours booking for <strong>${s0.name}</strong> captured at 21:40<br>• Client name, phone & preferred slot pushed straight to owner's phone with [Confirm 1-Click].`
+                    : `✅ <strong>[ALERTĂ INSTANTĂ PE TELEFONUL ADMINISTRATORULUI]</strong><br>• Programare nouă după program pt. <strong>${s0.name}</strong> preluată la ora 21:40<br>• Numele, telefonul și ziua dorită trimise direct pe Telegram cu buton [Confirmă].`;
+            }
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            appendMessage(KB.bot_greeting || (IS_EN ? 'Hello! How can I help you today?' : 'Bună ziua! Cu ce vă pot ajuta astăzi?'), 'bot');
+            // Afișăm și o întrebare demonstrativă + răspuns real ca screenshot-ul PNG din email să arate conversația live!
+            if (KB.services && KB.services.length > 0) {
+                const s0 = KB.services[0];
+                const sampleQ = IS_EN ? `What is the price for ${s0.name}?` : `Cât costă ${s0.name}?`;
+                appendMessage(sampleQ, 'user');
+                const sampleA = IS_EN
+                    ? `🔹 <strong>${s0.name}</strong> — <span class="text-emerald-700 font-bold">${s0.price}</span><br><span class="text-xs text-slate-500">${s0.details || ''}</span><br><br>Would you like me to book an appointment for you? 📅`
+                    : `🔹 <strong>${s0.name}</strong> — <span class="text-emerald-700 font-bold">${s0.price}</span><br><span class="text-xs text-slate-500">${s0.details || ''}</span><br><br>Doriți să vă rezerv o programare rapidă? 📅`;
+                appendMessage(sampleA, 'bot');
+            }
+        });
+    </script>
+</body>
+</html>
