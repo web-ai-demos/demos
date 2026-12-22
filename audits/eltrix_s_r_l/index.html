@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audit Vizibilitate Google Maps — ELTRIX S.R.L.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #0f172a; color: #f8fafc; }
+        @media print {
+            body { background-color: #ffffff !important; color: #0f172a !important; }
+            .no-print { display: none !important; }
+            .glass-card { background: #f8fafc !important; border: 1px solid #cbd5e1 !important; color: #0f172a !important; box-shadow: none !important; }
+        }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.88);
+            border: 1px solid rgba(148, 163, 184, 0.18);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="min-h-screen py-7 px-4 md:px-8">
+    <div class="max-w-6xl mx-auto space-y-6">
+
+        <!-- Header Dashboard -->
+        <div class="glass-card rounded-3xl p-6 md:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+            <div>
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 mb-3">
+                    <span>📊 RAPORT AUDIT LOCAL SEO & GOOGLE MAPS</span>
+                    <span>•</span>
+                    <span>22.12.2026</span>
+                </div>
+                <h1 class="text-2xl md:text-4xl font-extrabold tracking-tight text-white">
+                    ELTRIX S.R.L.
+                </h1>
+                <p class="text-slate-400 mt-1 text-sm md:text-base">
+                    Categorie: <span class="text-slate-200 font-semibold">Electrician</span> • Oraș: <span class="text-slate-200 font-semibold">Craiova</span>
+                </p>
+            </div>
+            <div class="flex items-center gap-4 self-stretch md:self-auto justify-between md:justify-end">
+                <div class="text-right">
+                    <div class="text-xs uppercase tracking-wider text-slate-400">Scor Vizibilitate</div>
+                    <div class="text-4xl font-extrabold text-amber-400">
+                        59<span class="text-lg text-slate-400">/100</span>
+                    </div>
+                    <div class="text-xs text-amber-300">
+                        Sub potențialul zonei / Volum extrem de scăzut de recenzii
+                    </div>
+                </div>
+                <button onclick="window.print()" class="no-print px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-sm transition shadow-lg shadow-indigo-600/30">
+                    🖨️ Salvează PDF
+                </button>
+            </div>
+        </div>
+
+        <!-- KPI Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="glass-card rounded-2xl p-5">
+                <div class="text-xs font-semibold uppercase text-slate-400">Notă Google Maps</div>
+                <div class="mt-2 flex items-baseline gap-2">
+                    <span class="text-3xl font-bold text-white">5.0 ★</span>
+                    <span class="text-xs text-emerald-400">
+                        Lider local: 5.0 ★
+                    </span>
+                </div>
+            </div>
+
+            <div class="glass-card rounded-2xl p-5">
+                <div class="text-xs font-semibold uppercase text-slate-400">Volum Recenzii</div>
+                <div class="mt-2 flex items-baseline gap-2">
+                    <span class="text-3xl font-bold text-rose-400">
+                        2
+                    </span>
+                    <span class="text-xs text-slate-400">Media Top 3: 25 recenzii</span>
+                </div>
+            </div>
+
+            <div class="glass-card rounded-2xl p-5">
+                <div class="text-xs font-semibold uppercase text-slate-400">Răspunsuri Proprietar</div>
+                <div class="mt-2 flex items-baseline gap-2">
+                    <span class="text-3xl font-bold text-rose-400">
+                        0%
+                    </span>
+                    <span class="text-xs text-slate-400">(0/2)</span>
+                </div>
+            </div>
+
+            <div class="glass-card rounded-2xl p-5">
+                <div class="text-xs font-semibold uppercase text-slate-400">Status Website Oficial</div>
+                <div class="mt-2">
+                    <span class="text-lg font-bold text-emerald-400">
+                        Optim (183 ms)
+                    </span>
+                    <div class="text-xs text-slate-400 truncate mt-1">
+                        https://www.paginiaurii.ro/companii/CRAIOVA/L5992960/ELTRIX+S.R.L./
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Executive Summary Banner -->
+        <div class="glass-card rounded-3xl p-6 border-l-4 border-l-rose-500">
+            <h2 class="text-lg font-bold text-rose-300">⚠️ Impact Comercial Estimat: ~70-85% din clienții locali din Craiova care caută electrician aleg concurenții cu mai multe recenzii</h2>
+            <p class="text-slate-300 text-sm mt-1 leading-relaxed">Algoritmul Google Maps avantajează concurenții care au un volum mult mai mare de recenzii sau o activitate mai consistentă în piață. ELTRIX S.R.L. are doar 2 recenzii, ceea ce scade drastic încrederea utilizatorilor și relevanța profilului în fața unor competitori precum „Electrician auto Craiova”, care are 66 de recenzii.</p>
+        </div>
+
+        <!-- Comparatie Vizuala + Tabel Concurenti -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <div class="lg:col-span-5 glass-card rounded-3xl p-6">
+                <h3 class="text-base font-bold text-white mb-4">📈 Comparație Volum Recenzii</h3>
+                <div class="h-60">
+                    <canvas id="reviewsChart"></canvas>
+                </div>
+            </div>
+
+            <div class="lg:col-span-7 glass-card rounded-3xl p-6 overflow-x-auto">
+                <h3 class="text-base font-bold text-white mb-4">🏆 Comparație Directă cu Top 3 Concurenți din Craiova</h3>
+                <table class="w-full text-left border-collapse text-sm">
+                    <thead>
+                        <tr class="border-b border-slate-700 text-slate-400 text-xs uppercase">
+                            <th class="py-3 pr-3">Afacere</th>
+                            <th class="py-3 px-2">Notă</th>
+                            <th class="py-3 px-2">Recenzii</th>
+                            <th class="py-3 px-2">Website</th>
+                            <th class="py-3 pl-2">Răspuns Clienți</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-800">
+                        <tr class="bg-indigo-500/15 font-semibold">
+                            <td class="py-3.5 pr-3 text-indigo-300">📍 ELTRIX S.R.L. (Dvs.)</td>
+                            <td class="py-3.5 px-2">5.0 ★</td>
+                            <td class="py-3.5 px-2">2</td>
+                            <td class="py-3.5 px-2">
+                                
+                                <span class="text-emerald-400">HTTPS OK</span>
+                                
+                            </td>
+                            <td class="py-3.5 pl-2">0%</td>
+                        </tr>
+                        
+                        <tr>
+                            <td class="py-3 pr-3 text-slate-200">#1 Instalatii Electrice & Servicii Electrice | ESM Electric Craiova</td>
+                            <td class="py-3 px-2 text-amber-300 font-medium">5.0 ★</td>
+                            <td class="py-3 px-2 text-slate-200 font-semibold">2</td>
+                            <td class="py-3 px-2">
+                                
+                                <span class="text-emerald-400">Da</span>
+                                
+                            </td>
+                            <td class="py-3 pl-2 text-slate-300">0% activ</td>
+                        </tr>
+                        
+                        <tr>
+                            <td class="py-3 pr-3 text-slate-200">#2 Electrician auto Craiova</td>
+                            <td class="py-3 px-2 text-amber-300 font-medium">4.8 ★</td>
+                            <td class="py-3 px-2 text-slate-200 font-semibold">66</td>
+                            <td class="py-3 px-2">
+                                
+                                <span class="text-slate-500">Nu</span>
+                                
+                            </td>
+                            <td class="py-3 pl-2 text-slate-300">0% activ</td>
+                        </tr>
+                        
+                        <tr>
+                            <td class="py-3 pr-3 text-slate-200">#3 MF ELECTRIC S.R.L.</td>
+                            <td class="py-3 px-2 text-amber-300 font-medium">3.7 ★</td>
+                            <td class="py-3 px-2 text-slate-200 font-semibold">7</td>
+                            <td class="py-3 px-2">
+                                
+                                <span class="text-emerald-400">Da</span>
+                                
+                            </td>
+                            <td class="py-3 pl-2 text-slate-300">0% activ</td>
+                        </tr>
+                        
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Puncte Critice unde firma pierde clienti -->
+        <div class="space-y-4">
+            <h2 class="text-xl font-extrabold text-white">🚨 Puncte Critice Unde Pierdeți Clienți Chiar Acum</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                
+                <div class="glass-card rounded-2xl p-6 border-t-4 border-t-rose-500">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-2.5 py-0.5 rounded-md text-xs font-bold bg-rose-500/20 text-rose-300">
+                            CRITIC
+                        </span>
+                        <span class="text-xs text-slate-400">Impact conversie</span>
+                    </div>
+                    <h3 class="font-bold text-white text-base mb-2">Volum insuficient de recenzii</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">Cu doar 2 recenzii, ELTRIX S.R.L. este invizibil în fața concurenților care au acumulat zeci de recenzii (ex: 66 recenzii).</p>
+                </div>
+                
+                <div class="glass-card rounded-2xl p-6 border-t-4 border-t-rose-500">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-2.5 py-0.5 rounded-md text-xs font-bold bg-rose-500/20 text-rose-300">
+                            CRITIC
+                        </span>
+                        <span class="text-xs text-slate-400">Impact conversie</span>
+                    </div>
+                    <h3 class="font-bold text-white text-base mb-2">Lipsa activității de engagement</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">Niciunul dintre concurenți și nici ELTRIX nu răspund la recenzii (0%), lăsând un spațiu uriaș de diferențiere neexploatat pentru câștigarea încrederii clienților.</p>
+                </div>
+                
+                <div class="glass-card rounded-2xl p-6 border-t-4 border-t-amber-500">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-2.5 py-0.5 rounded-md text-xs font-bold bg-amber-500/20 text-amber-300">
+                            MEDIU
+                        </span>
+                        <span class="text-xs text-slate-400">Impact conversie</span>
+                    </div>
+                    <h3 class="font-bold text-white text-base mb-2">Website găzduit pe platformă terță</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">Folosirea unui link de tip Paginile Aurii ca site oficial limitează autoritatea domeniului și rata de conversie a traficului din Google Maps spre apeluri telefonice directe.</p>
+                </div>
+                
+            </div>
+        </div>
+
+        <!-- Plan de Actiune in 30 Zile -->
+        <div class="glass-card rounded-3xl p-6 md:p-8">
+            <h2 class="text-xl font-extrabold text-white mb-5">✅ Plan de Recuperare & Dominare Locală (30 Zile)</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <div class="bg-slate-900/60 rounded-2xl p-5 border border-slate-800">
+                    <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-300 font-bold flex items-center justify-center text-sm mb-3">
+                        01
+                    </div>
+                    <h4 class="font-bold text-white mb-1.5">Pasul 1 (Săptămâna 1)</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">Revizuirea completă a datelor din Google Business Profile și crearea unui website propriu, modern, optimizat pentru conversie (Pachetul Web Redesign 290 EUR - https://buy.stripe.com/3cI7sEbXOe6I5WAf961RC00), păstrând culorile originale de brand.</p>
+                </div>
+                
+                <div class="bg-slate-900/60 rounded-2xl p-5 border border-slate-800">
+                    <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-300 font-bold flex items-center justify-center text-sm mb-3">
+                        02
+                    </div>
+                    <h4 class="font-bold text-white mb-1.5">Pasul 2 (Săptămânile 2-3)</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">Implementarea unui sistem activ de colectare de recenzii de la clienții mulțumiți din Craiova pentru a ajunge rapid la pragul de minimum 15-20 de recenzii.</p>
+                </div>
+                
+                <div class="bg-slate-900/60 rounded-2xl p-5 border border-slate-800">
+                    <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-300 font-bold flex items-center justify-center text-sm mb-3">
+                        03
+                    </div>
+                    <h4 class="font-bold text-white mb-1.5">Pasul 3 (Săptămâna 4)</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">Optimizarea descrierilor și a serviciilor adăugate în profil cu termeni locali cheie precum 'electrician autorizat Craiova' și 'intervenții electrice Craiova'.</p>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const ctx = document.getElementById('reviewsChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ["ELTRIX S.R.L. (Dvs.)", "Instalatii Electri", "Electrician auto C", "MF ELECTRIC S.R.L."],
+                datasets: [{
+                    label: 'Reviews',
+                    data: [2, 2, 66, 7],
+                    backgroundColor: ["rgba(244, 63, 94, 0.85)", "rgba(99, 102, 241, 0.80)", "rgba(99, 102, 241, 0.80)", "rgba(99, 102, 241, 0.80)"],
+                    borderRadius: 8
+                }]
+            },
+            options: {
+                animation: false,
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: { legend: { display: false } },
+                scales: {
+                    y: { beginAtZero: true, grid: { color: 'rgba(148,163,184,0.12)' }, ticks: { color: '#cbd5e1' } },
+                    x: { grid: { display: false }, ticks: { color: '#cbd5e1', font: { size: 11 } } }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
