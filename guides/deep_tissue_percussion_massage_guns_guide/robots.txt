@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web-ai-demos.github.io/demos/guides/deep_tissue_percussion_massage_guns_guide/sitemap.xml
