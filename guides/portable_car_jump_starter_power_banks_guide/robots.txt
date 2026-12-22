@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web-ai-demos.github.io/demos/guides/portable_car_jump_starter_power_banks_guide/sitemap.xml
