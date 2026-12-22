@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web-ai-demos.github.io/demos/guides/wifi_7_whole_home_mesh_routers_guide/sitemap.xml
