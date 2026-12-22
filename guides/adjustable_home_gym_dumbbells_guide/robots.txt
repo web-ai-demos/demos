@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web-ai-demos.github.io/demos/guides/adjustable_home_gym_dumbbells_guide/sitemap.xml
