@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>24/7 AI Receptionist Demo — Putzteufel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background: #f8fafc; color: #0f172a; }
+        .chat-scroll::-webkit-scrollbar { width: 6px; }
+        .chat-scroll::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+        @keyframes pulseRing {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.65); }
+            70% { transform: scale(1); box-shadow: 0 0 0 14px rgba(37, 99, 235, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 99, 235, 0); }
+        }
+        .pulse-btn { animation: pulseRing 2.2s infinite; }
+        .typing-dot { animation: typingBounce 1.2s infinite ease-in-out; }
+        .typing-dot:nth-child(2) { animation-delay: 0.15s; }
+        .typing-dot:nth-child(3) { animation-delay: 0.30s; }
+        @keyframes typingBounce {
+            0%, 80%, 100% { transform: translateY(0); opacity: 0.4; }
+            40% { transform: translateY(-4px); opacity: 1; }
+        }
+    </style>
+</head>
+<body class="min-h-screen pb-28">
+
+    <div class="bg-slate-900 text-white text-xs md:text-sm py-2.5 px-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-center">
+        <div>
+            🤖 <span class="text-amber-300 font-bold">LIVE INTERACTIVE DEMO:</span>
+            
+            24/7 AI Receptionist trained automatically on <strong>Putzteufel</strong>'s real services & pricing.
+            
+        </div>
+        <a href="https://buy.stripe.com/eVqcMY3ribYA98Md0Y1RC01" target="_blank"
+           class="inline-flex items-center gap-2 bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white font-extrabold px-4 py-1.5 rounded-xl shadow transition transform hover:scale-105 text-xs">
+            💳 Instant Checkout & Setup →
+        </a>
+    </div>
+
+    <header class="bg-white border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 md:px-8 py-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+            <div>
+                <span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-blue-50 text-blue-700 border border-blue-200 mb-2">
+                    Commercial & Residential Cleaning Services
+                </span>
+                <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900">Putzteufel</h1>
+                <p class="text-slate-600 mt-2 max-w-2xl">Putzteufel is your local cleaning service provider in the heart of Frankfurt am Main, offering reliable, thorough, and flexible cleaning for private and commercial clients. From offices and residential buildings to construction sites, our trained team delivers tailored solutions with fair, individualized pricing.</p>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-sm space-y-1.5 min-w-[270px]">
+                <div class="font-bold text-slate-800 mb-1">📌 Extracted Business Info:</div>
+                <div class="text-slate-600">📞 <span class="font-semibold text-slate-900">+49 1573 3694649</span></div>
+                <div class="text-slate-600">🕒 <span>Flexible scheduling by appointment (including short-notice bookings)</span></div>
+                <div class="text-slate-600">📍 <span>Zeil 106, 60313 Frankfurt am Main</span></div>
+                <div class="pt-1">
+                    <a href="https://putzteufel.vercel.app/" target="_blank" class="text-blue-600 hover:underline text-xs font-semibold">
+                        🔗 Open official website →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 md:px-8 py-8 space-y-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
+                <div class="text-blue-600 font-extrabold text-lg">⚡ 2-Second Replies (24/7)</div>
+                <p class="text-slate-600 text-sm mt-1">
+                    Never lose prospective clients browsing after 6:00 PM or on weekends when the front desk is closed.
+                </p>
+            </div>
+            <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
+                <div class="text-emerald-600 font-extrabold text-lg">💰 Exact Services & Pricing</div>
+                <p class="text-slate-600 text-sm mt-1">
+                    Pre-trained on 9 real services/fees and 12 FAQs from your website.
+                </p>
+            </div>
+            <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
+                <div class="text-indigo-600 font-extrabold text-lg">📅 Automated Lead & Booking Capture</div>
+                <p class="text-slate-600 text-sm mt-1">
+                    Collects desired service, preferred day/time, name, and phone number in 30 seconds.
+                </p>
+            </div>
+        </div>
+
+        <section class="pr-0 lg:pr-[410px] space-y-6">
+            <div class="bg-slate-900 text-white rounded-3xl p-6 shadow-xl border border-slate-800">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <span class="text-xs font-extrabold uppercase tracking-wider bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 px-3 py-1 rounded-full">
+                        ⚡ NEW: Internal AI Business Ops Menu (Included)
+                    </span>
+                    <span class="text-xs text-slate-400">Click any button to preview live</span>
+                </div>
+                <h2 class="text-xl font-extrabold">1-Click Staff Automations via Telegram / Web</h2>
+                <p class="text-xs text-slate-300 mt-1 mb-4">
+                    Beyond answering customers 24/7, your team gets a private menu to automate quotes, supplier invoices, and booking alerts in 5 seconds:
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mb-4">
+                    <button type="button" onclick="runOpsDemo('quote')" class="text-left bg-slate-800 hover:bg-emerald-600/20 border border-slate-700 hover:border-emerald-400 rounded-xl p-3 transition">
+                        <div class="text-sm font-bold text-emerald-300">📄 Instant PDF Quote</div>
+                        <div class="text-[11px] text-slate-400 mt-0.5">Generate branded A4 estimate</div>
+                    </button>
+                    <button type="button" onclick="runOpsDemo('invoice')" class="text-left bg-slate-800 hover:bg-blue-600/20 border border-slate-700 hover:border-blue-400 rounded-xl p-3 transition">
+                        <div class="text-sm font-bold text-blue-300">📸 Invoice → Excel</div>
+                        <div class="text-[11px] text-slate-400 mt-0.5">OCR supplier bills + VAT sum</div>
+                    </button>
+                    <button type="button" onclick="runOpsDemo('telegram')" class="text-left bg-slate-800 hover:bg-amber-600/20 border border-slate-700 hover:border-amber-400 rounded-xl p-3 transition">
+                        <div class="text-sm font-bold text-amber-300">📲 Owner Lead Alert</div>
+                        <div class="text-[11px] text-slate-400 mt-0.5">Instant push to owner phone</div>
+                    </button>
+                </div>
+                <div id="opsDemoOutput" class="bg-slate-950/90 border border-slate-800 rounded-2xl p-4 text-xs font-mono text-emerald-300 leading-relaxed">
+                    ▶ Ready: Select one of the 3 internal AI automations above to preview how Putzteufel saves 8+ hours/week.
+                </div>
+            </div>
+
+            <div class="mb-5">
+                <h2 class="text-2xl font-extrabold text-slate-900">📋 Services & Fees Learned by Your AI Assistant</h2>
+                <p class="text-sm text-slate-500">Click any service card below to test the AI Receptionist!</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                
+                <div onclick="askFromCard('How much does Building Cleaning cost?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">Commercial & Residential</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">Building Cleaning</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Regular and thorough cleaning of residential and commercial buildings, tailored to keep every property spotless.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            Custom Quote / Free Consultation
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Ask AI →</span>
+                    </div>
+                </div>
+                
+                <div onclick="askFromCard('How much does Office Cleaning cost?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">Commercial Cleaning</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">Office Cleaning</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Clean workspaces for a professional environment—available daily, weekly, or on demand to suit your business schedule.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            Custom Quote / Free Consultation
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Ask AI →</span>
+                    </div>
+                </div>
+                
+                <div onclick="askFromCard('How much does Window & Glass Cleaning cost?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">Specialty Cleaning</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">Window & Glass Cleaning</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Streak-free cleaning for windows and glass surfaces, both interior and exterior.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            Custom Quote / Free Consultation
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Ask AI →</span>
+                    </div>
+                </div>
+                
+                <div onclick="askFromCard('How much does Stairwell Cleaning cost?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">Property Maintenance</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">Stairwell Cleaning</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Well-maintained entrance areas and stairwells for apartment buildings and commercial properties.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            Custom Quote / Free Consultation
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Ask AI →</span>
+                    </div>
+                </div>
+                
+                <div onclick="askFromCard('How much does Routine Maintenance Cleaning cost?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">Recurring Services</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">Routine Maintenance Cleaning</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Regular scheduled cleaning carried out according to an individualized cleaning plan.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            Custom Quote / Free Consultation
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Ask AI →</span>
+                    </div>
+                </div>
+                
+                <div onclick="askFromCard('How much does Deep Cleaning cost?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">Intensive Cleaning</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">Deep Cleaning</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Intensive top-to-bottom deep cleaning for rooms and surfaces that require special care and attention.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            Custom Quote / Free Consultation
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Ask AI →</span>
+                    </div>
+                </div>
+                
+                <div onclick="askFromCard('How much does Post-Construction & Final Cleaning cost?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">Construction & Handover</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">Post-Construction & Final Cleaning</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Construction site and final cleaning to ensure newly built or renovated spaces are completely ready for occupancy.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            Custom Quote / Free Consultation
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Ask AI →</span>
+                    </div>
+                </div>
+                
+                <div onclick="askFromCard('How much does Move-In / Move-Out Cleaning cost?')"
+                     class="cursor-pointer group bg-white hover:bg-blue-50/50 rounded-2xl p-4 border border-slate-200 hover:border-blue-400 transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">Residential & Relocation</span>
+                        <h3 class="font-bold text-slate-900 mt-1 group-hover:text-blue-700">Move-In / Move-Out Cleaning</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">Broom-clean and spotless handover for moving in or moving out—reliable and always on schedule.</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                            Custom Quote / Free Consultation
+                        </span>
+                        <span class="text-xs font-semibold text-blue-600">Ask AI →</span>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+    </main>
+
+    <!-- FLOATING CHAT WIDGET (BOTTOM-RIGHT) -->
+    <div id="chatWidgetContainer" class="fixed bottom-5 right-5 z-50 flex flex-col items-end">
+        <div id="chatWindow" class="w-[92vw] sm:w-[395px] h-[550px] max-h-[82vh] bg-white rounded-3xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden mb-3 transition-all duration-300">
+            <div class="bg-gradient-to-r from-blue-600 to-indigo-700 text-white px-5 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <div class="relative">
+                        <div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-lg font-bold">🤖</div>
+                        <span class="w-3 h-3 rounded-full bg-emerald-400 border-2 border-indigo-700 absolute bottom-0 right-0"></span>
+                    </div>
+                    <div>
+                        <div class="font-bold text-sm leading-tight">AI Receptionist — Putzteufel</div>
+                        <div class="text-[11px] text-blue-100">Online 24/7 • Instant Replies</div>
+                    </div>
+                </div>
+                <button onclick="toggleChat()" class="text-white/80 hover:text-white text-xl font-bold px-2">✕</button>
+            </div>
+
+            <div id="chatMessages" class="flex-1 p-4 overflow-y-auto chat-scroll space-y-3 bg-slate-50"></div>
+
+            <div id="quickReplies" class="px-3 py-2 bg-white border-t border-slate-100 flex gap-1.5 overflow-x-auto">
+                
+                <button onclick="sendQuickQuestion(this.innerText)"
+                        class="shrink-0 text-xs bg-blue-50 hover:bg-blue-100 text-blue-700 font-semibold px-3 py-1.5 rounded-full border border-blue-200 transition">
+                    Services & custom pricing
+                </button>
+                
+                <button onclick="sendQuickQuestion(this.innerText)"
+                        class="shrink-0 text-xs bg-blue-50 hover:bg-blue-100 text-blue-700 font-semibold px-3 py-1.5 rounded-full border border-blue-200 transition">
+                    Request a free quote or book
+                </button>
+                
+                <button onclick="sendQuickQuestion(this.innerText)"
+                        class="shrink-0 text-xs bg-blue-50 hover:bg-blue-100 text-blue-700 font-semibold px-3 py-1.5 rounded-full border border-blue-200 transition">
+                    Location & contact details
+                </button>
+                
+                <button onclick="sendQuickQuestion(this.innerText)"
+                        class="shrink-0 text-xs bg-blue-50 hover:bg-blue-100 text-blue-700 font-semibold px-3 py-1.5 rounded-full border border-blue-200 transition">
+                    Do you offer eco-friendly cleaning?
+                </button>
+                
+            </div>
+
+            <form onsubmit="handleChatSubmit(event)" class="p-3 bg-white border-t border-slate-200 flex items-center gap-2">
+                <input id="chatInput" type="text" autocomplete="off"
+                       placeholder="Ask about pricing, hours, or book an appointment..."
+                       class="flex-1 text-sm px-4 py-2.5 rounded-xl bg-slate-100 focus:bg-white border border-transparent focus:border-blue-500 focus:outline-none">
+                <button type="submit"
+                        class="bg-blue-600 hover:bg-blue-700 text-white font-bold px-4 py-2.5 rounded-xl text-sm transition shadow">
+                    Send
+                </button>
+            </form>
+        </div>
+
+        <button id="chatBubbleBtn" onclick="toggleChat()"
+                class="pulse-btn p-4 rounded-full bg-blue-600 hover:bg-blue-700 text-white shadow-xl flex items-center gap-2 font-bold text-sm">
+            <span class="text-xl">💬</span>
+            <span id="bubbleLabel" class="hidden">Chat with AI Reception</span>
+        </button>
+    </div>
+
+    <script>
+        const KB = {"lang": "en", "company_name": "Putzteufel", "industry": "Commercial & Residential Cleaning Services", "tagline": "Clean Work. Without Compromise.", "description": "Putzteufel is your local cleaning service provider in the heart of Frankfurt am Main, offering reliable, thorough, and flexible cleaning for private and commercial clients. From offices and residential buildings to construction sites, our trained team delivers tailored solutions with fair, individualized pricing.", "phone": "+49 1573 3694649", "email": "contact@putzteufel.vercel.app", "address": "Zeil 106, 60313 Frankfurt am Main", "schedule": "Flexible scheduling by appointment (including short-notice bookings)", "theme_hex": "#2563eb", "bot_greeting": "Welcome to Putzteufel in Frankfurt am Main! I am your 24/7 AI assistant—how can I help you today with a free custom quote, our cleaning services, or scheduling an appointment?", "quick_questions": ["Services & custom pricing", "Request a free quote or book", "Location & contact details", "Do you offer eco-friendly cleaning?"], "services": [{"category": "Commercial & Residential", "name": "Building Cleaning", "price": "Custom Quote / Free Consultation", "details": "Regular and thorough cleaning of residential and commercial buildings, tailored to keep every property spotless.", "keywords": ["building", "property", "commercial", "residential", "facility", "janitorial"]}, {"category": "Commercial Cleaning", "name": "Office Cleaning", "price": "Custom Quote / Free Consultation", "details": "Clean workspaces for a professional environment—available daily, weekly, or on demand to suit your business schedule.", "keywords": ["office", "workspace", "desk", "commercial", "business", "daily", "weekly"]}, {"category": "Specialty Cleaning", "name": "Window & Glass Cleaning", "price": "Custom Quote / Free Consultation", "details": "Streak-free cleaning for windows and glass surfaces, both interior and exterior.", "keywords": ["window", "glass", "streak-free", "facade", "interior", "exterior"]}, {"category": "Property Maintenance", "name": "Stairwell Cleaning", "price": "Custom Quote / Free Consultation", "details": "Well-maintained entrance areas and stairwells for apartment buildings and commercial properties.", "keywords": ["stairwell", "hallway", "entrance", "apartment", "common area", "property management"]}, {"category": "Recurring Services", "name": "Routine Maintenance Cleaning", "price": "Custom Quote / Free Consultation", "details": "Regular scheduled cleaning carried out according to an individualized cleaning plan.", "keywords": ["maintenance", "routine", "regular", "schedule", "cleaning plan", "upkeep"]}, {"category": "Intensive Cleaning", "name": "Deep Cleaning", "price": "Custom Quote / Free Consultation", "details": "Intensive top-to-bottom deep cleaning for rooms and surfaces that require special care and attention.", "keywords": ["deep", "intensive", "thorough", "spring cleaning", "sanitization"]}, {"category": "Construction & Handover", "name": "Post-Construction & Final Cleaning", "price": "Custom Quote / Free Consultation", "details": "Construction site and final cleaning to ensure newly built or renovated spaces are completely ready for occupancy.", "keywords": ["construction", "renovation", "post-construction", "final", "builders", "dust", "handover"]}, {"category": "Residential & Relocation", "name": "Move-In / Move-Out Cleaning", "price": "Custom Quote / Free Consultation", "details": "Broom-clean and spotless handover for moving in or moving out—reliable and always on schedule.", "keywords": ["move", "moving", "move-out", "move-in", "relocation", "end of tenancy", "handover"]}, {"category": "Textile & Surface Care", "name": "Carpet & Upholstery Cleaning", "price": "Custom Quote / Free Consultation", "details": "Professional refurbishment and deep care for carpets, upholstered furniture, and textiles.", "keywords": ["carpet", "upholstery", "sofa", "rug", "textile", "stain", "furniture"]}], "faqs": [{"question": "Where is Putzteufel located and which areas do you serve?", "answer": "Our office is located at Zeil 106, 60313 Frankfurt am Main. We serve private and commercial clients throughout Frankfurt am Main and the surrounding area.", "keywords": ["location", "address", "frankfurt", "area", "zeil", "where"]}, {"question": "How much do your cleaning services cost?", "answer": "Instead of rigid flat rates, we create fair, individualized quotes tailored to your property size and specific needs. Contact us by phone or WhatsApp for a free, non-binding estimate.", "keywords": ["price", "cost", "pricing", "quote", "estimate", "rates", "how much"]}, {"question": "Do you serve both private households and commercial businesses?", "answer": "Yes! We work with private homeowners and tenants as well as businesses, property management companies, and construction firms.", "keywords": ["private", "commercial", "business", "residential", "clients", "property management"]}, {"question": "How can I request a quote or book a cleaning?", "answer": "You can easily request a free quote via WhatsApp or by calling us directly at +49 1573 3694649. We respond quickly and personally.", "keywords": ["book", "appointment", "quote", "whatsapp", "call", "contact", "request"]}, {"question": "Can I book a cleaning appointment on short notice?", "answer": "Yes, we offer flexible scheduling and can also accommodate short-notice cleaning requests whenever needed.", "keywords": ["short notice", "urgent", "flexible", "availability", "fast", "soon"]}, {"question": "Are your cleaning staff trained and insured?", "answer": "Absolutely. Putzteufel works with an experienced, trained cleaning team and is fully insured, reliable, discreet, and punctual.", "keywords": ["insured", "trained", "staff", "team", "reliable", "trustworthy", "discreet"]}, {"question": "Do you offer eco-friendly cleaning products?", "answer": "Yes, we are happy to use environmentally friendly cleaning products upon request.", "keywords": ["eco", "eco-friendly", "green", "environment", "products", "chemicals", "sustainable"]}, {"question": "How often can you clean our offices?", "answer": "We adapt to your business needs—our office cleaning service is available daily, weekly, or on demand.", "keywords": ["office", "frequency", "daily", "weekly", "schedule", "how often"]}, {"question": "What is included in your move-in and move-out cleaning?", "answer": "Our move-in and move-out service ensures a punctual, broom-clean handover so your property is ready for inspection or new occupants.", "keywords": ["move-out", "move-in", "relocation", "handover", "broom-clean", "inspection"]}, {"question": "Do you clean both the inside and outside of windows?", "answer": "Yes, our window and glass cleaning service delivers streak-free results for both interior and exterior glass surfaces.", "keywords": ["window", "glass", "inside", "outside", "interior", "exterior"]}, {"question": "Can you handle cleaning after construction or renovation work?", "answer": "Yes, we offer specialized post-construction and final cleaning to make newly built or renovated spaces completely ready to move into.", "keywords": ["construction", "renovation", "post-construction", "builders", "dust", "new build"]}, {"question": "What if I need a cleaning task that isn't listed on your website?", "answer": "Just reach out to us with your requirements! We are happy to discuss custom cleaning tasks and find the right solution for your property.", "keywords": ["custom", "special", "other", "unlisted", "task", "solution"]}], "whatsapp_pitch": "Hello Putzteufel team! We built a free 24/7 AI Receptionist demo trained specifically on your Frankfurt cleaning services and custom quote workflow.\nIt instantly answers client questions about office, building, window, or post-construction cleaning and captures WhatsApp/phone quote leads even when your team is on-site.\nWould you like to test the free 30-second demo tailored for Putzteufel?\nReply YES and I'll send your private preview link right over!"};
+        const IS_EN = (KB.lang === 'en');
+        let chatOpen = true;
+        let bookingState = null;
+
+        function norm(str) {
+            return (str || '')
+                .toLowerCase()
+                .normalize('NFD')
+                .replace(/[\u0300-\u036f]/g, '')
+                .replace(/[^a-z0-9\s]/g, ' ')
+                .replace(/\s+/g, ' ')
+                .trim();
+        }
+
+        function toggleChat() {
+            const win = document.getElementById('chatWindow');
+            const lbl = document.getElementById('bubbleLabel');
+            chatOpen = !chatOpen;
+            win.style.display = chatOpen ? 'flex' : 'none';
+            lbl.classList.toggle('hidden', chatOpen);
+        }
+
+        function appendMessage(htmlText, sender = 'bot') {
+            const box = document.getElementById('chatMessages');
+            const wrap = document.createElement('div');
+            wrap.className = sender === 'user' ? 'flex justify-end' : 'flex justify-start';
+            const bubble = document.createElement('div');
+            bubble.className = sender === 'user'
+                ? 'max-w-[82%] bg-blue-600 text-white text-sm px-4 py-2.5 rounded-2xl rounded-br-sm shadow-sm'
+                : 'max-w-[88%] bg-white text-slate-800 text-sm px-4 py-3 rounded-2xl rounded-bl-sm border border-slate-200 shadow-sm leading-relaxed';
+            bubble.innerHTML = htmlText;
+            wrap.appendChild(bubble);
+            box.appendChild(wrap);
+            box.scrollTop = box.scrollHeight;
+        }
+
+        function showTyping() {
+            const box = document.getElementById('chatMessages');
+            const el = document.createElement('div');
+            el.id = 'typingIndicator';
+            el.className = 'flex justify-start';
+            el.innerHTML = `<div class="bg-white border border-slate-200 px-4 py-3 rounded-2xl rounded-bl-sm flex gap-1.5 items-center">
+                <span class="w-2 h-2 rounded-full bg-slate-400 typing-dot"></span>
+                <span class="w-2 h-2 rounded-full bg-slate-400 typing-dot"></span>
+                <span class="w-2 h-2 rounded-full bg-slate-400 typing-dot"></span>
+            </div>`;
+            box.appendChild(el);
+            box.scrollTop = box.scrollHeight;
+        }
+
+        function removeTyping() {
+            const el = document.getElementById('typingIndicator');
+            if (el) el.remove();
+        }
+
+        function computeBotReply(userRaw) {
+            const q = norm(userRaw);
+
+            if (bookingState) {
+                if (['anuleaza', 'renunta', 'stop', 'cancel'].includes(q)) {
+                    bookingState = null;
+                    return IS_EN
+                        ? 'Appointment request cancelled. How else can I help you today?'
+                        : 'Am anulat solicitarea de programare. Cu ce altceva vă pot ajuta?';
+                }
+                if (bookingState.step === 'service') {
+                    bookingState.service = userRaw.trim();
+                    bookingState.step = 'datetime';
+                    return IS_EN
+                        ? `Great! For <strong>${bookingState.service}</strong>, what day and time works best for you? (e.g., <em>Tomorrow afternoon</em> or <em>Thursday at 2 PM</em>)`
+                        : `Excelent! Pentru <strong>${bookingState.service}</strong>, în ce zi și interval orar v-ar fi comod? (ex: <em>Mâine după 15:00</em>)`;
+                }
+                if (bookingState.step === 'datetime') {
+                    bookingState.datetime = userRaw.trim();
+                    bookingState.step = 'contact';
+                    return IS_EN
+                        ? `Got it (${bookingState.datetime}). Please share your <strong>full name and phone number</strong> so our team can confirm your slot:`
+                        : `Perfect (${bookingState.datetime}). Lăsați-mi vă rog <strong>numele dvs. și numărul de telefon</strong> pentru confirmare:`;
+                }
+                if (bookingState.step === 'contact') {
+                    const s1 = bookingState.service, s2 = bookingState.datetime, s3 = userRaw.trim();
+                    bookingState = null;
+                    return IS_EN
+                        ? `✅ <strong>Appointment Request Received!</strong><br><br>• <strong>Service:</strong> ${s1}<br>• <strong>Preferred Time:</strong> ${s2}<br>• <strong>Contact:</strong> ${s3}<br><br>Our front desk at <strong>${KB.company_name}</strong> has been notified and will confirm shortly! 📞`
+                        : `✅ <strong>Solicitare înregistrată cu succes!</strong><br><br>• <strong>Serviciu:</strong> ${s1}<br>• <strong>Interval:</strong> ${s2}<br>• <strong>Contact:</strong> ${s3}<br><br>Echipa <strong>${KB.company_name}</strong> vă va confirma telefonic în cel mai scurt timp! 📞`;
+                }
+            }
+
+            if (/(programar|programez|rezerv|loc liber|consultatie|book|appointment|schedule a|slot)/.test(q) && !/(cat costa|pret|tarif|price|cost|much)/.test(q)) {
+                bookingState = { step: 'service', service: '', datetime: '' };
+                return IS_EN
+                    ? `I'd be happy to help you book an appointment at <strong>${KB.company_name}</strong>! 📅<br><br>Which service or treatment would you like to book?`
+                    : `Cu mare drag vă ajut cu o programare la <strong>${KB.company_name}</strong>! 📅<br><br>Pentru ce serviciu doriți programarea?`;
+            }
+
+            let matchedServices = [];
+            const stopWords = ['cat', 'costa', 'pret', 'tarif', 'aveti', 'pentru', 'how', 'much', 'does', 'cost', 'price', 'for', 'the', 'what', 'are'];
+            for (const srv of (KB.services || [])) {
+                let score = 0;
+                const sNameNorm = norm(srv.name);
+                const sCatNorm = norm(srv.category);
+                for (const word of q.split(' ')) {
+                    if (word.length < 3 || stopWords.includes(word)) continue;
+                    if (sNameNorm.includes(word)) score += 4;
+                    if (sCatNorm.includes(word)) score += 2;
+                    for (const kw of (srv.keywords || [])) {
+                        if (norm(kw).includes(word) || word.includes(norm(kw))) score += 3;
+                    }
+                }
+                if (score >= 3) matchedServices.push({ score, srv });
+            }
+            matchedServices.sort((a, b) => b.score - a.score);
+
+            if (matchedServices.length > 0 && !/(toate serviciile|lista preturi|services pricing|all services)/.test(q)) {
+                const top = matchedServices.slice(0, 3).map(x => x.srv);
+                let html = IS_EN ? `Here are the details for your inquiry:<br><br>` : `Iată detaliile găsite pentru solicitarea dvs.:<br><br>`;
+                for (const s of top) {
+                    html += `🔹 <strong>${s.name}</strong> — <span class="text-emerald-700 font-bold">${s.price}</span><br><span class="text-xs text-slate-500">${s.details || ''}</span><br><br>`;
+                }
+                html += IS_EN
+                    ? `Would you like to reserve a slot? Just type <strong>"Book appointment"</strong>.`
+                    : `Doriți o programare? Scrieți <strong>„Vreau programare”</strong>.`;
+                return html;
+            }
+
+            if (/(tarif|pret|cost|lista|servicii|tratamente|oferta|price|pricing|fees|services|rates)/.test(q)) {
+                const sample = (KB.services || []).slice(0, 5);
+                let html = IS_EN
+                    ? `At <strong>${KB.company_name}</strong>, here are some of our core services:<br><br>`
+                    : `La <strong>${KB.company_name}</strong> oferim următoarele servicii principale:<br><br>`;
+                for (const s of sample) {
+                    html += `• <strong>${s.name}</strong>: <span class="text-emerald-700 font-semibold">${s.price}</span><br>`;
+                }
+                html += IS_EN
+                    ? `<br>Ask me about any specific treatment or type <strong>"Book appointment"</strong>!`
+                    : `<br>Întrebați-mă de oricare serviciu anume sau scrieți <strong>„Vreau o programare”</strong>!`;
+                return html;
+            }
+
+            if (/(program|orar|deschis|inchis|weekend|hours|open|closed|address|unde|adresa|locatie|phone|telefon|contact)/.test(q)) {
+                return IS_EN
+                    ? `🕒 <strong>Hours:</strong> ${KB.schedule}<br>📍 <strong>Address:</strong> ${KB.address}<br>📞 <strong>Phone:</strong> ${KB.phone}<br>✉️ <strong>Email:</strong> ${KB.email}`
+                    : `🕒 <strong>Program:</strong> ${KB.schedule}<br>📍 <strong>Adresă:</strong> ${KB.address}<br>📞 <strong>Telefon:</strong> ${KB.phone}<br>✉️ <strong>Email:</strong> ${KB.email}`;
+            }
+
+            let bestFaq = null, bestFaqScore = 0;
+            for (const f of (KB.faqs || [])) {
+                let sc = 0;
+                const fqNorm = norm(f.question);
+                for (const w of q.split(' ')) {
+                    if (w.length < 3) continue;
+                    if (fqNorm.includes(w)) sc += 2;
+                    for (const kw of (f.keywords || [])) {
+                        if (norm(kw).includes(w) || w.includes(norm(kw))) sc += 3;
+                    }
+                }
+                if (sc > bestFaqScore) { bestFaqScore = sc; bestFaq = f; }
+            }
+            if (bestFaq && bestFaqScore >= 3) return bestFaq.answer;
+
+            return IS_EN
+                ? `I can instantly help you with:<br>• <strong>Pricing & details</strong> across our ${(KB.services || []).length} services<br>• <strong>Opening hours & address</strong> (${KB.schedule})<br>• <strong>Fast 30-second appointment booking</strong> (type "Book appointment")<br><br>Or call us directly at <strong>${KB.phone}</strong>!`
+                : `Vă pot ajuta imediat cu:<br>• <strong>Prețuri & detalii</strong> pentru cele ${(KB.services || []).length} servicii<br>• <strong>Program și locație</strong> (${KB.schedule})<br>• <strong>Programare rapidă în 30s</strong> (scrieți „Vreau programare”)<br><br>Sau ne puteți apela la <strong>${KB.phone}</strong>!`;
+        }
+
+        function processUserMessage(text) {
+            if (!text || !text.trim()) return;
+            if (!chatOpen) toggleChat();
+            appendMessage(text, 'user');
+            showTyping();
+            setTimeout(() => {
+                removeTyping();
+                appendMessage(computeBotReply(text), 'bot');
+            }, 450);
+        }
+
+        function handleChatSubmit(e) {
+            e.preventDefault();
+            const inp = document.getElementById('chatInput');
+            const val = inp.value;
+            inp.value = '';
+            processUserMessage(val);
+        }
+
+        function sendQuickQuestion(text) { processUserMessage(text); }
+        function askFromCard(text) { processUserMessage(text); }
+
+        function runOpsDemo(mode) {
+            const box = document.getElementById('opsDemoOutput');
+            if (!box) return;
+            const s0 = (KB.services && KB.services[0]) ? KB.services[0] : { name: IS_EN ? 'Core Service Package' : 'Pachet Servicii Principale', price: IS_EN ? '250 EUR' : '450 RON' };
+            if (mode === 'quote') {
+                box.innerHTML = IS_EN
+                    ? `✅ <strong>[PDF QUOTE GENERATED IN 3.2s]</strong><br>• Header: <strong>${KB.company_name}</strong> (${KB.phone})<br>• Item: ${s0.name} — <strong>${s0.price}</strong><br>• Output: <code>Quote_${KB.company_name.replace(/\W+/g,'_').slice(0,18)}.pdf</code> ready to forward on WhatsApp/Email.`
+                    : `✅ <strong>[DEVIZ PDF GENERAT ÎN 3.2s]</strong><br>• Antet: <strong>${KB.company_name}</strong> (${KB.phone})<br>• Linie ofertată: ${s0.name} — <strong>${s0.price}</strong><br>• Fișier: <code>Deviz_${KB.company_name.replace(/\W+/g,'_').slice(0,18)}.pdf</code> gata de trimis pe WhatsApp/Email.`;
+            } else if (mode === 'invoice') {
+                box.innerHTML = IS_EN
+                    ? `✅ <strong>[SUPPLIER INVOICE PHOTO → ACCOUNTING EXCEL]</strong><br>• Extracted Vendor, Tax/VAT ID, Line Items & Net/VAT split<br>• Appended to <code>Monthly_Expenses_Ledger.xlsx</code> with verified <code>=SUM()</code> formulas.`
+                    : `✅ <strong>[POZĂ FACTURĂ FURNIZOR → TABEL CONTABIL EXCEL]</strong><br>• Extras automat: Furnizor, CUI/CIF, linii produse, Bază + TVA<br>• Salvat în <code>Registru_Facturi.xlsx</code> cu formule <code>=SUM()</code> verificate.`;
+            } else {
+                box.innerHTML = IS_EN
+                    ? `✅ <strong>[INSTANT OWNER TELEGRAM / WHATSAPP ALERT]</strong><br>• New after-hours booking for <strong>${s0.name}</strong> captured at 21:40<br>• Client name, phone & preferred slot pushed straight to owner's phone with [Confirm 1-Click].`
+                    : `✅ <strong>[ALERTĂ INSTANTĂ PE TELEFONUL ADMINISTRATORULUI]</strong><br>• Programare nouă după program pt. <strong>${s0.name}</strong> preluată la ora 21:40<br>• Numele, telefonul și ziua dorită trimise direct pe Telegram cu buton [Confirmă].`;
+            }
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            appendMessage(KB.bot_greeting || (IS_EN ? 'Hello! How can I help you today?' : 'Bună ziua! Cu ce vă pot ajuta astăzi?'), 'bot');
+            // Afișăm și o întrebare demonstrativă + răspuns real ca screenshot-ul PNG din email să arate conversația live!
+            if (KB.services && KB.services.length > 0) {
+                const s0 = KB.services[0];
+                const sampleQ = IS_EN ? `What is the price for ${s0.name}?` : `Cât costă ${s0.name}?`;
+                appendMessage(sampleQ, 'user');
+                const sampleA = IS_EN
+                    ? `🔹 <strong>${s0.name}</strong> — <span class="text-emerald-700 font-bold">${s0.price}</span><br><span class="text-xs text-slate-500">${s0.details || ''}</span><br><br>Would you like me to book an appointment for you? 📅`
+                    : `🔹 <strong>${s0.name}</strong> — <span class="text-emerald-700 font-bold">${s0.price}</span><br><span class="text-xs text-slate-500">${s0.details || ''}</span><br><br>Doriți să vă rezerv o programare rapidă? 📅`;
+                appendMessage(sampleA, 'bot');
+            }
+        });
+    </script>
+</body>
+</html>
