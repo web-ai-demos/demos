@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web-ai-demos.github.io/demos/guides/dehumidifiers_for_basement_and_bedroom_guide/sitemap.xml
