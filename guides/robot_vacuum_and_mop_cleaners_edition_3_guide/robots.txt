@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web-ai-demos.github.io/demos/guides/robot_vacuum_and_mop_cleaners_edition_3_guide/sitemap.xml
