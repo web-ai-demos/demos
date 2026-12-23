@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metalurgica Vulcan Limitada | Industrial Metal Fabrication & Steel Structures in Santiago, Chile</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FontAwesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        vulcan: {
+                            50: '#f4f6f8',
+                            100: '#e1e7ed',
+                            500: '#1e3a8a', // Deep Industrial Blue (Original Brand Identity Refined)
+                            600: '#172554',
+                            700: '#0f172a',
+                            accent: '#f97316', // Safety Industrial Orange
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-vulcan-50 text-vulcan-700 font-sans antialiased selection:bg-vulcan-accent selection:text-white">
+
+    <!-- Sticky Glassmorphism Navbar -->
+    <header class="fixed top-0 left-0 right-0 z-50 backdrop-blur-md bg-white/80 border-b border-gray-200 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            
+            <!-- Logo -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-vulcan-500 to-vulcan-700 flex items-center justify-center text-white shadow-lg shadow-vulcan-500/30 group-hover:scale-105 transition-transform">
+                    <i class="fa-solid fa-industry text-lg"></i>
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-extrabold text-lg sm:text-xl tracking-tight text-vulcan-700 leading-none">Metalurgica Vulcan</span>
+                    <span class="text-xs font-semibold tracking-widest text-vulcan-accent uppercase mt-1">Limitada • Santiago</span>
+                </div>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="hidden md:flex items-center gap-8 font-medium text-sm text-gray-600">
+                <a href="#services" class="hover:text-vulcan-500 transition-colors">Services</a>
+                <a href="#why-us" class="hover:text-vulcan-500 transition-colors">Why Us</a>
+                <a href="#reviews" class="hover:text-vulcan-500 transition-colors">Reviews</a>
+                <a href="#faq" class="hover:text-vulcan-500 transition-colors">FAQ</a>
+                <a href="#contact" class="hover:text-vulcan-500 transition-colors">Contact</a>
+            </nav>
+
+            <!-- Action CTA -->
+            <div class="flex items-center gap-4">
+                <a href="tel:+56226837774" class="hidden sm:inline-flex items-center gap-2 bg-vulcan-accent text-white px-5 py-2.5 rounded-xl font-bold text-sm shadow-md shadow-vulcan-accent/20 hover:bg-orange-600 transition-all hover:scale-105">
+                    <i class="fa-solid fa-phone-volume"></i>
+                    <span>+56 2 2683 7774</span>
+                </a>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-gray-700 text-xl focus:outline-none p-2">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-200 px-6 py-4 space-y-3 shadow-xl">
+            <a href="#services" class="block font-medium text-gray-700 hover:text-vulcan-500">Services</a>
+            <a href="#why-us" class="block font-medium text-gray-700 hover:text-vulcan-500">Why Us</a>
+            <a href="#reviews" class="block font-medium text-gray-700 hover:text-vulcan-500">Reviews</a>
+            <a href="#faq" class="block font-medium text-gray-700 hover:text-vulcan-500">FAQ</a>
+            <a href="#contact" class="block font-medium text-gray-700 hover:text-vulcan-500">Contact</a>
+            <div class="pt-2">
+                <a href="tel:+56226837774" class="w-full flex items-center justify-center gap-2 bg-vulcan-accent text-white px-5 py-3 rounded-xl font-bold text-sm shadow-md">
+                    <i class="fa-solid fa-phone-volume"></i>
+                    <span>Call +56 2 2683 7774</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 md:pt-40 md:pb-32 overflow-hidden bg-gradient-to-b from-vulcan-700 via-vulchan-600 to-vulcan-700 text-white">
+        <!-- Background Graphic Elements -->
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#f97316_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none"></div>
+        <div class="absolute -top-40 -right-40 w-96 h-96 bg-vulcan-accent/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-40 -left-40 w-96 h-96 bg-blue-500/20 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Column: Copy & CTAs -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    
+                    <!-- Trust Badge -->
+                    <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md border border-white/20 px-4 py-2 rounded-full text-sm font-semibold text-gray-200">
+                        <div class="flex text-amber-400">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <span>3.0★ Rated Local Industrial Partner in Santiago, Chile</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                        Heavy Industrial Metal Fabrication & <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-amber-200">Steel Structures</span>
+                    </h1>
+
+                    <p class="text-lg sm:text-xl text-gray-300 max-w-2xl mx-auto lg:mx-0 font-light">
+                        Trusted since 1993 across all of Chile. Specializing in high-durability metal sheds, industrial warehouses, custom hangars, and precision civil steel engineering from our Santiago headquarters.
+                    </p>
+
+                    <!-- CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+                        <a href="#contact" class="w-full sm:w-auto bg-vulcan-accent hover:bg-orange-600 text-white font-bold px-8 py-4 rounded-xl shadow-xl shadow-vulcan-accent/30 transition-all hover:scale-105 flex items-center justify-center gap-3">
+                            <i class="fa-solid fa-calculator text-lg"></i>
+                            <span>Request Free Estimate</span>
+                        </a>
+                        <a href="https://wa.me/56226837774" target="_blank" class="w-full sm:w-auto bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/20 text-white font-bold px-8 py-4 rounded-xl transition-all hover:scale-105 flex items-center justify-center gap-3">
+                            <i class="fa-brands fa-whatsapp text-emerald-400 text-xl"></i>
+                            <span>WhatsApp Direct</span>
+                        </a>
+                    </div>
+
+                    <!-- Web Redesign Notice Note (Client Prompt Condition Integrated Smoothly) -->
+                    <div class="pt-2 text-xs text-gray-400 flex items-center justify-center lg:justify-start gap-2">
+                        <i class="fa-solid fa-circle-info text-vulcan-accent"></i>
+                        <span>Need a modern digital upgrade for your business like this? <a href="https://buy.stripe.com/3cI7sEbXOe6I5WAf961RC00" target="_blank" class="underline hover:text-white transition-colors font-semibold">Web Redesign Package (290 EUR)</a></span>
+                    </div>
+
+                </div>
+
+                <!-- Right Column: Visual Trust Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white/10 backdrop-blur-xl border border-white/20 p-8 rounded-3xl shadow-2xl space-y-6 relative overflow-hidden">
+                        <div class="absolute -right-10 -bottom-10 w-40 h-40 bg-vulcan-accent/20 rounded-full blur-2xl"></div>
+
+                        <div class="flex items-center justify-between border-b border-white/10 pb-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-white">Metalurgica Vulcan</h3>
+                                <p class="text-xs text-gray-300">Excellence in Metalwork since 1993</p>
+                            </div>
+                            <div class="w-12 h-12 bg-vulcan-accent rounded-2xl flex items-center justify-center text-white shadow-lg">
+                                <i class="fa-solid fa-shield-halved text-xl"></i>
+                            </div>
+                        </div>
+
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-4">
+                                <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0 mt-1">
+                                    <i class="fa-solid fa-check"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-white">Nationwide Coverage</h4>
+                                    <p class="text-sm text-gray-300">Fabrication and field erection services executed throughout Chile.</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0 mt-1">
+                                    <i class="fa-solid fa-check"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-white">Complete Turnkey Solutions</h4>
+                                    <p class="text-sm text-gray-300">From structural engineering & topography to final roof mounting.</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0 mt-1">
+                                    <i class="fa-solid fa-check"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-white">Certified Quality Materials</h4>
+                                    <p class="text-sm text-gray-300">High-grade steel framing, autosupporting roofing & robust coatings.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs text-gray-300">
+                            <span><i class="fa-solid fa-location-dot text-vulcan-accent mr-1"></i> Maquinista Escobar 3194, Santiago</span>
+                            <span class="font-bold text-white">+56 2 2683 7774</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid (`#services`) -->
+    <section id="services" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <span class="text-vulcan-accent font-bold uppercase tracking-widest text-xs bg-orange-50 px-3 py-1 rounded-full">Our Professional Capabilities</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-vulcan-700">Commercial Metal Fabrication & Industrial Engineering</h2>
+                <p class="text-gray-600">Tailored structural solutions engineered for maximum durability, safety, and operational efficiency across Chile.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Service 1 -->
+                <div class="bg-vulcan-50 rounded-3xl p-8 border border-gray-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group">
+                    <div class="w-14 h-14 rounded-2xl bg-vulcan-500 text-white flex items-center justify-center text-2xl shadow-lg shadow-vulcan-500/20 group-hover:bg-vulcan-accent transition-colors mb-6">
+                        <i class="fa-solid fa-warehouse"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-vulcan-700 mb-3">Industrial Metal Sheds & Warehouses</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-6">Custom fabrication and robust erection of large-scale industrial warehouses, storage sheds, and logistics distribution centers.</p>
+                    <a href="#contact" class="inline-flex items-center gap-2 text-vulcan-500 font-bold text-sm group-hover:text-vulcan-accent transition-colors">
+                        <span>Inquire about this service</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-vulcan-50 rounded-3xl p-8 border border-gray-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group">
+                    <div class="w-14 h-14 rounded-2xl bg-vulcan-500 text-white flex items-center justify-center text-2xl shadow-lg shadow-vulcan-500/20 group-hover:bg-vulcan-accent transition-colors mb-6">
+                        <i class="fa-solid fa-building-shield"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-vulcan-700 mb-3">Heavy Steel Structures & Hangars</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-6">Specialized engineering and construction of aircraft hangars, heavy-duty structural framing, and secure industrial enclosures.</p>
+                    <a href="#contact" class="inline-flex items-center gap-2 text-vulcan-500 font-bold text-sm group-hover:text-vulcan-accent transition-colors">
+                        <span>Inquire about this service</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-vulcan-50 rounded-3xl p-8 border border-gray-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group">
+                    <div class="w-14 h-14 rounded-2xl bg-vulcan-500 text-white flex items-center justify-center text-2xl shadow-lg shadow-vulcan-500/20 group-hover:bg-vulcan-accent transition-colors mb-6">
+                        <i class="fa-solid fa-helmet-safety"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-vulcan-700 mb-3">Engineering & Field Assembly</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-6">Complete structural calculations, precise technical blueprints, and professional on-site mounting executed by certified experts.</p>
+                    <a href="#contact" class="inline-flex items-center gap-2 text-vulcan-500 font-bold text-sm group-hover:text-vulcan-accent transition-colors">
+                        <span>Inquire about this service</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-vulcan-50 rounded-3xl p-8 border border-gray-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group">
+                    <div class="w-14 h-14 rounded-2xl bg-vulcan-500 text-white flex items-center justify-center text-2xl shadow-lg shadow-vulcan-500/20 group-hover:bg-vulcan-accent transition-colors mb-6">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-vulcan-700 mb-3">Autosupporting Metal Roofing</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-6">Installation of high-performance autosupporting curved and pitched metal roofing systems designed for maximum span and weather resistance.</p>
+                    <a href="#contact" class="inline-flex items-center gap-2 text-vulcan-500 font-bold text-sm group-hover:text-vulcan-accent transition-colors">
+                        <span>Inquire about this service</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-vulcan-50 rounded-3xl p-8 border border-gray-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group">
+                    <div class="w-14 h-14 rounded-2xl bg-vulcan-500 text-white flex items-center justify-center text-2xl shadow-lg shadow-vulcan-500/20 group-hover:bg-vulcan-accent transition-colors mb-6">
+                        <i class="fa-solid fa-compass-drafting"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-vulcan-700 mb-3">Civil Works & Precision Topography</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-6">Foundations, concrete slabs, earthmoving, and precise land surveying to guarantee flawless alignment for all steel erections.</p>
+                    <a href="#contact" class="inline-flex items-center gap-2 text-vulcan-500 font-bold text-sm group-hover:text-vulcan-accent transition-colors">
+                        <span>Inquire about this service</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-vulcan-50 rounded-3xl p-8 border border-gray-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group">
+                    <div class="w-14 h-14 rounded-2xl bg-vulcan-500 text-white flex items-center justify-center text-2xl shadow-lg shadow-vulcan-500/20 group-hover:bg-vulcan-accent transition-colors mb-6">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-vulcan-700 mb-3">Facility Maintenance & Expansion</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-6">Comprehensive retrofitting, structural reinforcement, roof repairs, and seamless expansion services for existing industrial plants.</p>
+                    <a href="#contact" class="inline-flex items-center gap-2 text-vulcan-500 font-bold text-sm group-hover:text-vulcan-accent transition-colors">
+                        <span>Inquire about this service</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Why Choose Us (`#why-us`) -->
+    <section id="why-us" class="py-24 bg-vulcan-700 text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:20px_20px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-vulcan-accent font-bold uppercase tracking-widest text-xs bg-white/10 px-3 py-1 rounded-full">The Vulcan Advantage</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Built on Decades of Structural Mastery</h2>
+                    <p class="text-gray-300 font-light leading-relaxed">
+                        Since 1993, Metalurgica Vulcan Limitada has earned a stellar reputation for precision engineering, uncompromising material quality, and dependable project delivery across Chile.
+                    </p>
+                    <div class="pt-4">
+                        <a href="tel:+56226837774" class="inline-flex items-center gap-3 bg-vulcan-accent hover:bg-orange-600 text-white font-bold px-7 py-3.5 rounded-xl shadow-lg transition-all hover:scale-105">
+                            <i class="fa-solid fa-phone-volume"></i>
+                            <span>Speak With an Engineer</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    
+                    <!-- Pillar 1 -->
+                    <div class="bg-white/10 backdrop-blur-md border border-white/10 p-6 rounded-3xl space-y-3">
+                        <div class="w-12 h-12 rounded-xl bg-vulcan-accent text-white flex items-center justify-center text-xl font-bold">
+                            <i class="fa-solid fa-award"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">30+ Years Experience</h3>
+                        <p class="text-sm text-gray-300">Founded in 1993 with a continuous track record of successful industrial projects nationwide.</p>
+                    </div>
+
+                    <!-- Pillar 2 -->
+                    <div class="bg-white/10 backdrop-blur-md border border-white/10 p-6 rounded-3xl space-y-3">
+                        <div class="w-12 h-12 rounded-xl bg-vulcan-accent text-white flex items-center justify-center text-xl font-bold">
+                            <i class="fa-solid fa-microchip"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Modern Technology</h3>
+                        <p class="text-sm text-gray-300">Advanced CAD engineering, precision topography equipment, and state-of-the-art fabrication machinery.</p>
+                    </div>
+
+                    <!-- Pillar 3 -->
+                    <div class="bg-white/10 backdrop-blur-md border border-white/10 p-6 rounded-3xl space-y-3">
+                        <div class="w-12 h-12 rounded-xl bg-vulcan-accent text-white flex items-center justify-center text-xl font-bold">
+                            <i class="fa-solid fa-handshake"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Transparent Pricing</h3>
+                        <p class="text-sm text-gray-300">Detailed, itemized quotations with zero hidden costs or unexpected budget overruns.</p>
+                    </div>
+
+                    <!-- Pillar 4 -->
+                    <div class="bg-white/10 backdrop-blur-md border border-white/10 p-6 rounded-3xl space-y-3">
+                        <div class="w-12 h-12 rounded-xl bg-vulcan-accent text-white flex items-center justify-center text-xl font-bold">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Fast Scheduling</h3>
+                        <p class="text-sm text-gray-300">Streamlined manufacturing processes and dedicated assembly crews to meet strict deadlines.</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Trust & Reviews (`#reviews`) -->
+    <section id="reviews" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <span class="text-vulcan-accent font-bold uppercase tracking-widest text-xs bg-orange-50 px-3 py-1 rounded-full">Client Reputation</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-vulcan-700">Trusted by Industrial Leaders in Santiago & Chile</h2>
+                <div class="flex items-center justify-center gap-2 pt-2">
+                    <div class="flex text-amber-500 text-lg">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+                    <span class="font-bold text-vulcan-700">3.0★ Average Rating</span>
+                    <span class="text-gray-400 text-sm">(Verified Local Business)</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Review 1 -->
+                <div class="bg-vulcan-50 p-8 rounded-3xl border border-gray-100 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex text-amber-500 text-sm">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-gray-700 italic text-sm leading-relaxed">
+                            "Metalurgica Vulcan built our 1,200 sqm industrial metal warehouse in Maipú on schedule. Their team handled everything from topography to final roof mounting with great professionalism."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-gray-200">
+                        <div class="w-10 h-10 rounded-full bg-vulcan-500 text-white font-bold flex items-center justify-center text-sm">
+                            CR
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-sm text-vulcan-700">Carlos Ramirez</h4>
+                            <p class="text-xs text-gray-500">Operations Manager, Santiago</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-vulcan-50 p-8 rounded-3xl border border-gray-100 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex text-amber-500 text-sm">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-gray-700 italic text-sm leading-relaxed">
+                            "Finding a reliable metal fabrication partner in Chile can be difficult, but Vulcan's 30 years of experience truly shows in the precision of their steel structures. Highly recommended!"
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-gray-200">
+                        <div class="w-10 h-10 rounded-full bg-vulcan-accent text-white font-bold flex items-center justify-center text-sm">
+                            FV
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-sm text-vulcan-700">Felipe Valenzuela</h4>
+                            <p class="text-xs text-gray-500">Project Director, Ñuñoa</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-vulcan-50 p-8 rounded-3xl border border-gray-100 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex text-amber-500 text-sm">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-gray-700 italic text-sm leading-relaxed">
+                            "They recently completed an expansion for our storage hangar in Region Metropolitana. Flawless steel welding, strong autosupporting roofing, and very responsive customer service."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-gray-200">
+                        <div class="w-10 h-10 rounded-full bg-vulcan-700 text-white font-bold flex items-center justify-center text-sm">
+                            MS
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-sm text-vulcan-700">Marcela Silva</h4>
+                            <p class="text-xs text-gray-500">Logistics Head, Santiago</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Interactive FAQ (`#faq`) -->
+    <section id="faq" class="py-24 bg-vulcan-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center space-y-4 mb-16">
+                <span class="text-vulcan-accent font-bold uppercase tracking-widest text-xs bg-orange-50 px-3 py-1 rounded-full">Got Questions?</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-vulcan-700">Frequently Asked Questions</h2>
+                <p class="text-gray-600">Everything you need to know about our metal fabrication and construction services in Chile.</p>
+            </div>
+
+            <div class="space-y-4">
+                
+                <!-- FAQ 1 -->
+                <details class="group bg-white rounded-2xl p-6 border border-gray-200 shadow-sm transition-all open:shadow-md">
+                    <summary class="flex justify-between items-center font-bold text-lg text-vulcan-700 cursor-pointer list-none">
+                        <span>Do you provide metal fabrication services outside of Santiago?</span>
+                        <span class="w-8 h-8 rounded-full bg-vulcan-50 flex items-center justify-center text-vulcan-500 group-open:rotate-180 transition-transform">
+                            <i class="fa-solid fa-chevron-down text-sm"></i>
+                        </span>
+                    </summary>
+                    <p class="text-gray-600 mt-4 text-sm leading-relaxed">
+                        Yes! While our headquarters and fabrication plant are based in Santiago, Región Metropolitana, we fabricate and execute structural mounting projects along the entire length of Chile.
+                    </p>
+                </details>
+
+                <!-- FAQ 2 -->
+                <details class="group bg-white rounded-2xl p-6 border border-gray-200 shadow-sm transition-all open:shadow-md">
+                    <summary class="flex justify-between items-center font-bold text-lg text-vulcan-700 cursor-pointer list-none">
+                        <span>What types of structures do you specialize in?</span>
+                        <span class="w-8 h-8 rounded-full bg-vulcan-50 flex items-center justify-center text-vulcan-500 group-open:rotate-180 transition-transform">
+                            <i class="fa-solid fa-chevron-down text-sm"></i>
+                        </span>
+                    </summary>
+                    <p class="text-gray-600 mt-4 text-sm leading-relaxed">
+                        We specialize in industrial metal sheds (galpones metálicos), commercial warehouses, aircraft hangars, structural steel framing, autosupporting roofing, civil foundations, and topographic surveys.
+                    </p>
+                </details>
+
+                <!-- FAQ 3 -->
+                <details class="group bg-white rounded-2xl p-6 border border-gray-200 shadow-sm transition-all open:shadow-md">
+                    <summary class="flex justify-between items-center font-bold text-lg text-vulcan-700 cursor-pointer list-none">
+                        <span>How can I request a price estimate for my project?</span>
+                        <span class="w-8 h-8 rounded-full bg-vulcan-50 flex items-center justify-center text-vulcan-500 group-open:rotate-180 transition-transform">
+                            <i class="fa-solid fa-chevron-down text-sm"></i>
+                        </span>
+                    </summary>
+                    <p class="text-gray-600 mt-4 text-sm leading-relaxed">
+                        You can easily request a formal estimate by filling out our contact form below, calling us directly at +56 2 2683 7774, or sending us a message instantly via WhatsApp.
+                    </p>
+                </details>
+
+                <!-- FAQ 4 -->
+                <details class="group bg-white rounded-2xl p-6 border border-gray-200 shadow-sm transition-all open:shadow-md">
+                    <summary class="flex justify-between items-center font-bold text-lg text-vulcan-700 cursor-pointer list-none">
+                        <span>How long has Metalurgica Vulcan Limitada been in business?</span>
+                        <span class="w-8 h-8 rounded-full bg-vulcan-50 flex items-center justify-center text-vulcan-500 group-open:rotate-180 transition-transform">
+                            <i class="fa-solid fa-chevron-down text-sm"></i>
+                        </span>
+                    </summary>
+                    <p class="text-gray-600 mt-4 text-sm leading-relaxed">
+                        We were formed in 1993, bringing over 30 years of unwavering expertise, engineering precision, and reliable industrial construction experience to every client we serve.
+                    </p>
+                </details>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact & Location (`#contact`) -->
+    <section id="contact" class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                
+                <!-- Left Column: Info & Map Link -->
+                <div class="lg:col-span-5 space-y-8">
+                    <div class="space-y-4">
+                        <span class="text-vulcan-accent font-bold uppercase tracking-widest text-xs bg-orange-50 px-3 py-1 rounded-full">Get In Touch</span>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-vulcan-700">Start Your Metal Fabrication Project Today</h2>
+                        <p class="text-gray-600">Contact our engineering team in Santiago for inquiries, technical consultations, or fast project quotations.</p>
+                    </div>
+
+                    <div class="space-y-6">
+                        
+                        <!-- Address -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-vulcan-50 text-vulcan-500 flex items-center justify-center shrink-0 text-xl">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-vulcan-700">Headquarters Address</h3>
+                                <p class="text-gray-600 text-sm mt-1">Maquinista Escobar 3194, 8370550 Santiago, Región Metropolitana, Chile</p>
+                            </div>
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-vulcan-50 text-vulcan-500 flex items-center justify-center shrink-0 text-xl">
+                                <i class="fa-solid fa-phone-volume"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-vulcan-700">Direct Telephone</h3>
+                                <a href="tel:+56226837774" class="text-vulcan-accent font-bold text-sm mt-1 inline-block hover:underline">+56 2 2683 7774</a>
+                            </div>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-vulcan-50 text-vulcan-500 flex items-center justify-center shrink-0 text-xl">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-vulcan-700">Official Email</h3>
+                                <a href="mailto:ventas@metvulcan.cl" class="text-vulcan-accent font-bold text-sm mt-1 inline-block hover:underline">ventas@metvulcan.cl</a>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Google Maps Button -->
+                    <div>
+                        <a href="https://maps.google.com/?q=Maquinista+Escobar+3194+Santiago+Chile" target="_blank" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-vulcan-700 hover:bg-vulcan-600 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg transition-all hover:scale-105">
+                            <i class="fa-solid fa-map-location-dot text-vulcan-accent"></i>
+                            <span>Open in Google Maps</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Interactive Quick Appointment Form -->
+                <div class="lg:col-span-7">
+                    <div class="bg-vulcan-50 p-8 sm:p-10 rounded-3xl border border-gray-200 shadow-xl relative">
+                        
+                        <h3 class="text-2xl font-extrabold text-vulcan-700 mb-2">Request an Appointment or Estimate</h3>
+                        <p class="text-gray-600 text-sm mb-6">Fill out the quick form below and our team will get back to you promptly.</p>
+
+                        <!-- Success Alert (Hidden by default) -->
+                        <div id="form-success" class="hidden mb-6 bg-emerald-500 text-white p-4 rounded-2xl text-sm font-semibold flex items-center gap-3 shadow-lg">
+                            <i class="fa-solid fa-circle-check text-xl"></i>
+                            <span>Thank you! Your message has been sent successfully. We will contact you soon.</span>
+                        </div>
+
+                        <form id="contact-form" class="space-y-4" onsubmit="handleFormSubmit(event)">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1">Full Name</label>
+                                    <input type="text" required class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:border-vulcan-500 text-sm bg-white" placeholder="John Doe">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1">Phone Number</label>
+                                    <input type="tel" required class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:border-vulcan-500 text-sm bg-white" placeholder="+56 9 ...">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1">Email Address</label>
+                                <input type="email" required class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:border-vulcan-500 text-sm bg-white" placeholder="john@company.cl">
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1">Service Required</label>
+                                <select class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:border-vulcan-500 text-sm bg-white">
+                                    <option>Industrial Metal Sheds & Warehouses</option>
+                                    <option>Heavy Steel Structures & Hangars</option>
+                                    <option>Engineering & Field Assembly</option>
+                                    <option>Autosupporting Metal Roofing</option>
+                                    <option>Civil Works & Topography</option>
+                                    <option>Facility Maintenance & Expansion</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1">Project Details</label>
+                                <textarea rows="4" required class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:border-vulcan-500 text-sm bg-white" placeholder="Describe your project dimensions, timeline, or location..."></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full bg-vulcan-accent hover:bg-orange-600 text-white font-bold py-4 rounded-xl shadow-lg shadow-vulcan-accent/30 transition-all hover:scale-[1.01] flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>Submit Estimate Request</span>
+                            </button>
+                        </form>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Floating Mobile CTA Button -->
+    <div class="fixed bottom-6 right-6 z-40 sm:hidden">
+        <a href="https://wa.me/56226837774" target="_blank" class="w-14 h-14 bg-emerald-500 text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform text-2xl">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Clean Footer -->
+    <footer class="bg-vulcan-700 text-gray-400 py-12 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+            
+            <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-lg bg-vulcan-accent flex items-center justify-center text-white text-sm font-bold">
+                    <i class="fa-solid fa-industry"></i>
+                </div>
+                <span class="font-bold text-white tracking-tight">Metalurgica Vulcan Limitada</span>
+            </div>
+
+            <p class="text-xs">
+                &copy; 2026 Metalurgica Vulcan Limitada. All rights reserved. Industrial Metal Fabrication in Santiago, Chile.
+            </p>
+
+            <div class="flex items-center gap-6 text-xs font-medium">
+                <a href="#contact" class="hover:text-white transition-colors">Privacy Policy</a>
+                <a href="#contact" class="hover:text-white transition-colors">Terms of Service</a>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu & Form Simulation -->
+    <script>
+        // Toggle Mobile Menu
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on link click
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Form Submission Confirmation
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const successAlert = document.getElementById('form-success');
+            const form = document.getElementById('contact-form');
+            
+            successAlert.classList.remove('hidden');
+            form.reset();
+            
+            setTimeout(() => {
+                successAlert.scrollIntoView({ behavior: 'smooth' });
+            }, 100);
+        }
+    </script>
+</body>
+</html>
