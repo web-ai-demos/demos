@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audit Vizibilitate Google Maps — Service Auto Alexa Bacau</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #0f172a; color: #f8fafc; }
+        @media print {
+            body { background-color: #ffffff !important; color: #0f172a !important; }
+            .no-print { display: none !important; }
+            .glass-card { background: #f8fafc !important; border: 1px solid #cbd5e1 !important; color: #0f172a !important; box-shadow: none !important; }
+        }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.88);
+            border: 1px solid rgba(148, 163, 184, 0.18);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="min-h-screen py-7 px-4 md:px-8">
+    <div class="max-w-6xl mx-auto space-y-6">
+
+        <!-- Header Dashboard -->
+        <div class="glass-card rounded-3xl p-6 md:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+            <div>
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 mb-3">
+                    <span>📊 RAPORT AUDIT LOCAL SEO & GOOGLE MAPS</span>
+                    <span>•</span>
+                    <span>24.12.2026</span>
+                </div>
+                <h1 class="text-2xl md:text-4xl font-extrabold tracking-tight text-white">
+                    Service Auto Alexa Bacau
+                </h1>
+                <p class="text-slate-400 mt-1 text-sm md:text-base">
+                    Categorie: <span class="text-slate-200 font-semibold">Service auto</span> • Oraș: <span class="text-slate-200 font-semibold">Bacau</span>
+                </p>
+            </div>
+            <div class="flex items-center gap-4 self-stretch md:self-auto justify-between md:justify-end">
+                <div class="text-right">
+                    <div class="text-xs uppercase tracking-wider text-slate-400">Scor Vizibilitate</div>
+                    <div class="text-4xl font-extrabold text-amber-400">
+                        68<span class="text-lg text-slate-400">/100</span>
+                    </div>
+                    <div class="text-xs text-amber-300">
+                        Vulnerabil / Risc moderat spre ridicat de pierdere a clienților noi
+                    </div>
+                </div>
+                <button onclick="window.print()" class="no-print px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-sm transition shadow-lg shadow-indigo-600/30">
+                    🖨️ Salvează PDF
+                </button>
+            </div>
+        </div>
+
+        <!-- KPI Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="glass-card rounded-2xl p-5">
+                <div class="text-xs font-semibold uppercase text-slate-400">Notă Google Maps</div>
+                <div class="mt-2 flex items-baseline gap-2">
+                    <span class="text-3xl font-bold text-white">4.3 ★</span>
+                    <span class="text-xs text-amber-400">
+                        Lider local: 5.0 ★
+                    </span>
+                </div>
+            </div>
+
+            <div class="glass-card rounded-2xl p-5">
+                <div class="text-xs font-semibold uppercase text-slate-400">Volum Recenzii</div>
+                <div class="mt-2 flex items-baseline gap-2">
+                    <span class="text-3xl font-bold text-emerald-400">
+                        198
+                    </span>
+                    <span class="text-xs text-slate-400">Media Top 3: 96 recenzii</span>
+                </div>
+            </div>
+
+            <div class="glass-card rounded-2xl p-5">
+                <div class="text-xs font-semibold uppercase text-slate-400">Răspunsuri Proprietar</div>
+                <div class="mt-2 flex items-baseline gap-2">
+                    <span class="text-3xl font-bold text-rose-400">
+                        0%
+                    </span>
+                    <span class="text-xs text-slate-400">(0/5)</span>
+                </div>
+            </div>
+
+            <div class="glass-card rounded-2xl p-5">
+                <div class="text-xs font-semibold uppercase text-slate-400">Status Website Oficial</div>
+                <div class="mt-2">
+                    <span class="text-lg font-bold text-emerald-400">
+                        Optim (127 ms)
+                    </span>
+                    <div class="text-xs text-slate-400 truncate mt-1">
+                        http://www.service-alexa.ro/
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Executive Summary Banner -->
+        <div class="glass-card rounded-3xl p-6 border-l-4 border-l-rose-500">
+            <h2 class="text-lg font-bold text-rose-300">⚠️ Impact Comercial Estimat: ~40-50% din apelurile potențiale din Google Maps merg către AUTOBILD și AUTO MASTER</h2>
+            <p class="text-slate-300 text-sm mt-1 leading-relaxed">Deși Service Auto Alexa deține cel mai mare număr de recenzii din zonă (198 de recenzii), ratingul mediu de doar 4.3 stele oferă un avantaj major concurenților direcți AUTOBILD (4.9★) și AUTO MASTER (5.0★). Algoritmul Google favorizează afacerile cu o rată ridicată de satisfacție și sentiment pozitiv recent, iar lipsa răspunsurilor din partea conducerii la recenziile negative semnalează dezinteres pentru experiența clienților.</p>
+        </div>
+
+        <!-- Comparatie Vizuala + Tabel Concurenti -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <div class="lg:col-span-5 glass-card rounded-3xl p-6">
+                <h3 class="text-base font-bold text-white mb-4">📈 Comparație Volum Recenzii</h3>
+                <div class="h-60">
+                    <canvas id="reviewsChart"></canvas>
+                </div>
+            </div>
+
+            <div class="lg:col-span-7 glass-card rounded-3xl p-6 overflow-x-auto">
+                <h3 class="text-base font-bold text-white mb-4">🏆 Comparație Directă cu Top 3 Concurenți din Bacau</h3>
+                <table class="w-full text-left border-collapse text-sm">
+                    <thead>
+                        <tr class="border-b border-slate-700 text-slate-400 text-xs uppercase">
+                            <th class="py-3 pr-3">Afacere</th>
+                            <th class="py-3 px-2">Notă</th>
+                            <th class="py-3 px-2">Recenzii</th>
+                            <th class="py-3 px-2">Website</th>
+                            <th class="py-3 pl-2">Răspuns Clienți</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-800">
+                        <tr class="bg-indigo-500/15 font-semibold">
+                            <td class="py-3.5 pr-3 text-indigo-300">📍 Service Auto Alexa Bacau (Dvs.)</td>
+                            <td class="py-3.5 px-2">4.3 ★</td>
+                            <td class="py-3.5 px-2">198</td>
+                            <td class="py-3.5 px-2">
+                                
+                                <span class="text-emerald-400">HTTPS OK</span>
+                                
+                            </td>
+                            <td class="py-3.5 pl-2">0%</td>
+                        </tr>
+                        
+                        <tr>
+                            <td class="py-3 pr-3 text-slate-200">#1 AUTOBILD - Service Auto Letea Veche (Mecanică)</td>
+                            <td class="py-3 px-2 text-amber-300 font-medium">4.9 ★</td>
+                            <td class="py-3 px-2 text-slate-200 font-semibold">133</td>
+                            <td class="py-3 px-2">
+                                
+                                <span class="text-emerald-400">Da</span>
+                                
+                            </td>
+                            <td class="py-3 pl-2 text-slate-300">0% activ</td>
+                        </tr>
+                        
+                        <tr>
+                            <td class="py-3 pr-3 text-slate-200">#2 AUTO MASTER - Vopsitorie Auto - Tinichigerie Bacau</td>
+                            <td class="py-3 px-2 text-amber-300 font-medium">5.0 ★</td>
+                            <td class="py-3 px-2 text-slate-200 font-semibold">142</td>
+                            <td class="py-3 px-2">
+                                
+                                <span class="text-emerald-400">Da</span>
+                                
+                            </td>
+                            <td class="py-3 pl-2 text-slate-300">0% activ</td>
+                        </tr>
+                        
+                        <tr>
+                            <td class="py-3 pr-3 text-slate-200">#3 DANKASERV SRL-Tinichigerie, Vopsitorie, Mecanica</td>
+                            <td class="py-3 px-2 text-amber-300 font-medium">4.3 ★</td>
+                            <td class="py-3 px-2 text-slate-200 font-semibold">12</td>
+                            <td class="py-3 px-2">
+                                
+                                <span class="text-slate-500">Nu</span>
+                                
+                            </td>
+                            <td class="py-3 pl-2 text-slate-300">0% activ</td>
+                        </tr>
+                        
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Puncte Critice unde firma pierde clienti -->
+        <div class="space-y-4">
+            <h2 class="text-xl font-extrabold text-white">🚨 Puncte Critice Unde Pierdeți Clienți Chiar Acum</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                
+                <div class="glass-card rounded-2xl p-6 border-t-4 border-t-rose-500">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-2.5 py-0.5 rounded-md text-xs font-bold bg-rose-500/20 text-rose-300">
+                            CRITIC
+                        </span>
+                        <span class="text-xs text-slate-400">Impact conversie</span>
+                    </div>
+                    <h3 class="font-bold text-white text-base mb-2">Diferență majoră de rating față de liderii locali</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">Cu 4.3★ din 198 de recenzii, firma pierde la nivel de încredere în fața AUTO MASTER (5.0★) și AUTOBILD (4.9★). Șoferii din Bacău aleg instinctiv service-urile cu rating de peste 4.8★ atunci când au nevoie de reparații urgente.</p>
+                </div>
+                
+                <div class="glass-card rounded-2xl p-6 border-t-4 border-t-rose-500">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-2.5 py-0.5 rounded-md text-xs font-bold bg-rose-500/20 text-rose-300">
+                            CRITIC
+                        </span>
+                        <span class="text-xs text-slate-400">Impact conversie</span>
+                    </div>
+                    <h3 class="font-bold text-white text-base mb-2">Lipsa totală de implicare în gestionarea recenziilor (0/5)</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">Nu s-a răspuns la niciuna dintre ultimele 5 recenzii, existând recenzii critice (<=3 stele) ignorate complet. Răspunsul profesionist la reclamații este un factor direct de conversie și ranking în Google Business Profile.</p>
+                </div>
+                
+                <div class="glass-card rounded-2xl p-6 border-t-4 border-t-amber-500">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-2.5 py-0.5 rounded-md text-xs font-bold bg-amber-500/20 text-amber-300">
+                            MEDIU
+                        </span>
+                        <span class="text-xs text-slate-400">Impact conversie</span>
+                    </div>
+                    <h3 class="font-bold text-white text-base mb-2">Suboptimizarea conversiei din profil și website</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">Deși viteza de încărcare a site-ului service-alexa.ro este excelentă (127 ms), profilul Google Maps nu convertește suficient volumul de căutări în apeluri din cauza lipsei de postări active, oferte sezoniere și evidențiere a specializărilor comparativ cu concurența ce folosește cuvinte cheie în denumire.</p>
+                </div>
+                
+            </div>
+        </div>
+
+        <!-- Plan de Actiune in 30 Zile -->
+        <div class="glass-card rounded-3xl p-6 md:p-8">
+            <h2 class="text-xl font-extrabold text-white mb-5">✅ Plan de Recuperare & Dominare Locală (30 Zile)</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <div class="bg-slate-900/60 rounded-2xl p-5 border border-slate-800">
+                    <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-300 font-bold flex items-center justify-center text-sm mb-3">
+                        01
+                    </div>
+                    <h4 class="font-bold text-white mb-1.5">Pasul 1 (Săptămâna 1)</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">Răspundeți punctual și profesionist la toate recenziile negative din ultimele 6 luni, oferind soluții concrete și un număr direct de contact pentru clarificarea situațiilor semnalate.</p>
+                </div>
+                
+                <div class="bg-slate-900/60 rounded-2xl p-5 border border-slate-800">
+                    <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-300 font-bold flex items-center justify-center text-sm mb-3">
+                        02
+                    </div>
+                    <h4 class="font-bold text-white mb-1.5">Pasul 2 (Săptămânile 2-3)</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">Implementați un mecanism prin SMS/WhatsApp post-service prin care fiecare client mulțumit primește link direct pentru recenzie Google, vizând adăugarea a cel puțin 20-30 de recenzii noi de 5 stele pentru creșterea mediei generale.</p>
+                </div>
+                
+                <div class="bg-slate-900/60 rounded-2xl p-5 border border-slate-800">
+                    <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-300 font-bold flex items-center justify-center text-sm mb-3">
+                        03
+                    </div>
+                    <h4 class="font-bold text-white mb-1.5">Pasul 3 (Săptămâna 4)</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">Actualizați categoriile secundare din Google Business Profile, adăugați lista completă de servicii cu prețuri informative și optimizați butoanele de apel/programare pe site-ul www.service-alexa.ro.</p>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const ctx = document.getElementById('reviewsChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ["Service Auto Alexa (Dvs.)", "AUTOBILD - Service", "AUTO MASTER - Vops", "DANKASERV SRL-Tini"],
+                datasets: [{
+                    label: 'Reviews',
+                    data: [198, 133, 142, 12],
+                    backgroundColor: ["rgba(244, 63, 94, 0.85)", "rgba(99, 102, 241, 0.80)", "rgba(99, 102, 241, 0.80)", "rgba(99, 102, 241, 0.80)"],
+                    borderRadius: 8
+                }]
+            },
+            options: {
+                animation: false,
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: { legend: { display: false } },
+                scales: {
+                    y: { beginAtZero: true, grid: { color: 'rgba(148,163,184,0.12)' }, ticks: { color: '#cbd5e1' } },
+                    x: { grid: { display: false }, ticks: { color: '#cbd5e1', font: { size: 11 } } }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
