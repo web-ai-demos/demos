@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="ro" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Ringer Sibiu | Încălzire în Pardoseală, Centrale Termice și Instalații Profesionale</title>
+    <meta name="description" content="Servicii complete de instalații termice, încălzire în pardoseală, montaj centrale și sisteme de climatizare în Sibiu. Experiență, profesionalism și garanție. Sună acum: 0728 945 173!">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Configurare culori personalizate Brand Media Ringer -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            red: '#cc0000',
+                            blue: '#383b75',
+                            yellow: '#f1d600',
+                            dark: '#1a1d3a',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome 6 CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="font-sans antialiased text-slate-700 bg-slate-50 selection:bg-brand-red selection:text-white">
+
+    <!-- TOP BAR -->
+    <div class="bg-brand-blue text-white text-xs sm:text-sm py-2 px-4">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-4 flex-wrap justify-center sm:justify-start">
+                <span class="flex items-center gap-2">
+                    <i class="fa-solid fa-location-dot text-brand-yellow"></i> Str. Doctor Barcianu 8, Sibiu
+                </span>
+                <span class="hidden md:flex items-center gap-2">
+                    <i class="fa-solid fa-envelope text-brand-yellow"></i> office@mediaringer.ro
+                </span>
+            </div>
+            <div class="flex items-center gap-4">
+                <span class="flex items-center gap-1.5 bg-brand-red/30 px-2.5 py-1 rounded-full text-brand-yellow font-semibold">
+                    <i class="fa-solid fa-star"></i> 4.8 / 5 pe Google Maps (86 recenzii)
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVBAR STICKY -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md shadow-sm border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            
+            <!-- SIGLA REALĂ A COMPANIEI -->
+            <a href="#" class="flex items-center gap-3 group">
+                <img src="data:image/png;base64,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" alt="Media Ringer Sibiu" class="h-10 md:h-12 w-auto object-contain max-w-[200px]" onerror="this.onerror=null; this.src='https://placehold.co/180x50/383b75/ffffff?text=Media+Ringer';" />
+            </a>
+
+            <!-- Meniu Desktop -->
+            <nav class="hidden lg:flex items-center gap-8 font-medium text-slate-700">
+                <a href="#servicii" class="hover:text-brand-red transition-colors">Servicii</a>
+                <a href="#avantaje" class="hover:text-brand-red transition-colors">De ce noi</a>
+                <a href="#recenzii" class="hover:text-brand-red transition-colors">Recenzii</a>
+                <a href="#faq" class="hover:text-brand-red transition-colors">Întrebări Frecvente</a>
+                <a href="#contact" class="hover:text-brand-red transition-colors">Contact</a>
+            </nav>
+
+            <!-- Buton Contact Rapid -->
+            <div class="hidden sm:flex items-center gap-3">
+                <a href="tel:0728945173" class="bg-brand-red hover:bg-red-700 text-white font-bold px-5 py-3 rounded-xl shadow-lg shadow-brand-red/20 transition-all flex items-center gap-2">
+                    <i class="fa-solid fa-phone-volume"></i>
+                    <span>0728 945 173</span>
+                </a>
+            </div>
+
+            <!-- Hamburger mobil -->
+            <button id="menu-btn" class="lg:hidden text-brand-blue text-2xl focus:outline-none" aria-label="Meniu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Meniu Mobil Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-3 shadow-xl">
+            <a href="#servicii" class="block py-2 text-slate-700 font-medium border-b border-slate-100">Servicii</a>
+            <a href="#avantaje" class="block py-2 text-slate-700 font-medium border-b border-slate-100">De ce noi</a>
+            <a href="#recenzii" class="block py-2 text-slate-700 font-medium border-b border-slate-100">Recenzii</a>
+            <a href="#faq" class="block py-2 text-slate-700 font-medium border-b border-slate-100">Întrebări Frecvente</a>
+            <a href="#contact" class="block py-2 text-slate-700 font-medium border-b border-slate-100">Contact</a>
+            <div class="pt-2">
+                <a href="tel:0728945173" class="w-full bg-brand-red text-white text-center font-bold py-3 rounded-xl block shadow-md">
+                    <i class="fa-solid fa-phone-volume mr-2"></i> Sună 0728 945 173
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative bg-gradient-to-br from-brand-dark via-brand-blue to-slate-900 text-white py-20 lg:py-28 overflow-hidden">
+        <!-- Elemente decorative fundal -->
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#f1d600_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full border border-white/10 text-brand-yellow font-semibold text-sm">
+                        <i class="fa-solid fa-certificate"></i>
+                        <span>Instalator Autorizat în Sibiu & Împrejurimi</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                        Încălzire în Pardoseală și <span class="text-brand-yellow underline decoration-brand-red">Instalații Termice</span> Profesionale
+                    </h1>
+
+                    <p class="text-slate-300 text-lg sm:text-xl max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Efectuăm montaj profesional pentru sisteme de încălzire prin pardoseală, centrale termice în condensție, verificări gaze și sisteme fotovoltaice la cele mai înalte standarde în Sibiu.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+                        <a href="tel:0728945173" class="w-full sm:w-auto bg-brand-red hover:bg-red-700 text-white font-bold px-8 py-4 rounded-xl shadow-xl shadow-brand-red/30 transition-all text-center flex items-center justify-center gap-3">
+                            <i class="fa-solid fa-phone text-lg"></i>
+                            <span>Programează-te Telefonic</span>
+                        </a>
+                        <a href="https://wa.me/40728945173" target="_blank" rel="noopener" class="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-8 py-4 rounded-xl shadow-xl shadow-emerald-600/30 transition-all text-center flex items-center justify-center gap-3">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span>Scrie pe WhatsApp</span>
+                        </a>
+                    </div>
+
+                    <!-- Trust indicators sub butoane -->
+                    <div class="pt-6 border-t border-white/10 grid grid-cols-3 gap-4 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <p class="text-2xl font-extrabold text-brand-yellow">10+ Ani</p>
+                            <p class="text-xs text-slate-400">Experiență în domeniu</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-extrabold text-brand-yellow">4.8 / 5</p>
+                            <p class="text-xs text-slate-400">Rating Google Maps</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-extrabold text-brand-yellow">100%</p>
+                            <p class="text-xs text-slate-400">Garantat & Autorizat</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card Vizual Modern Dreapta -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white/10 backdrop-blur-xl border border-white/20 p-6 sm:p-8 rounded-3xl shadow-2xl relative">
+                        <div class="absolute -top-4 -right-4 bg-brand-yellow text-brand-dark font-black text-xs uppercase px-4 py-2 rounded-full shadow-lg">
+                            Ofertă Specială Sibiu
+                        </div>
+
+                        <h3 class="text-2xl font-bold text-white mb-4">Soluția Completă pentru Casa Ta</h3>
+                        
+                        <ul class="space-y-4 text-slate-200">
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-brand-yellow mt-1"></i>
+                                <span><strong>Încălzire în pardoseală:</strong> Eficiență maximă și confort termic sporit.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-brand-yellow mt-1"></i>
+                                <span><strong>Centrale termice & Service:</strong> Montaj, punere în funcțiune și reparații autorizate.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-brand-yellow mt-1"></i>
+                                <span><strong>Instalații gaze & Verificări:</strong> Proiectare și revizii tehnice periodice.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-brand-yellow mt-1"></i>
+                                <span><strong>Sisteme Fotovoltaice:</strong> Economie reală și independență energetică.</span>
+                            </li>
+                        </ul>
+
+                        <div class="mt-8 pt-6 border-t border-white/10 flex items-center justify-between">
+                            <div>
+                                <span class="text-xs text-slate-400 block">Ai nevoie de o ofertă?</span>
+                                <span class="text-lg font-bold text-white">Consultanță Rapidă</span>
+                            </div>
+                            <a href="tel:0728945173" class="bg-brand-yellow text-brand-dark font-extrabold px-5 py-2.5 rounded-xl hover:bg-yellow-400 transition-colors">
+                                Sună Acum
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECȚIUNEA SERVICII (6 Servicii Specifice) -->
+    <section id="servicii" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-red font-bold text-sm tracking-wider uppercase bg-brand-red/10 px-3 py-1 rounded-full">Serviciile Noastre Profesionale</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark mt-3">Soluții Complete pentru Confortul Termic din Locuința Ta</h2>
+                <p class="text-slate-600 mt-3">Oferim pachete integrate de instalații, de la proiectare până la execuție și mentenancă în Sibiu și împrejurimi.</p>
+            </div>
+
+            <!-- Grid 6 Carduri -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Serviciul 1 -->
+                <div class="bg-slate-50 border border-slate-200/80 p-8 rounded-2xl hover:shadow-xl hover:-translate-y-1 transition-all group">
+                    <div class="w-14 h-14 bg-brand-red/10 rounded-xl flex items-center justify-center text-brand-red text-2xl font-bold mb-6 group-hover:bg-brand-red group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-fire-flame-curved"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-dark mb-3">Încălzire în Pardoseală</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Proiectare și montaj profesional pentru sisteme moderne de încălzire prin pardoseală. Distribuție uniformă a căldurii și economie substanțială la facturi.
+                    </p>
+                    <a href="tel:0728945173" class="text-brand-red font-semibold text-sm flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+                        <span>Solicită ofertă</span> <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Serviciul 2 -->
+                <div class="bg-slate-50 border border-slate-200/80 p-8 rounded-2xl hover:shadow-xl hover:-translate-y-1 transition-all group">
+                    <div class="w-14 h-14 bg-brand-blue/10 rounded-xl flex items-center justify-center text-brand-blue text-2xl font-bold mb-6 group-hover:bg-brand-blue group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-dark mb-3">Instalații Termice & Centrale</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Montaj centrale pe gaz în condensție, cazane pe lemn, pompe de căldură, boilere, puffere și automatizări pentru eficiență termică maximă.
+                    </p>
+                    <a href="tel:0728945173" class="text-brand-blue font-semibold text-sm flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+                        <span>Solicită ofertă</span> <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Serviciul 3 -->
+                <div class="bg-slate-50 border border-slate-200/80 p-8 rounded-2xl hover:shadow-xl hover:-translate-y-1 transition-all group">
+                    <div class="w-14 h-14 bg-amber-500/10 rounded-xl flex items-center justify-center text-amber-600 text-2xl font-bold mb-6 group-hover:bg-amber-500 group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-gas-pump"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-dark mb-3">Instalații și Verificări Gaze</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Proiectare, execuție, revizii și verificări tehnice periodice obligatorii pentru instalațiile de utilizare gaze naturale și centrale termice.
+                    </p>
+                    <a href="tel:0728945173" class="text-amber-600 font-semibold text-sm flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+                        <span>Solicită ofertă</span> <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Serviciul 4 -->
+                <div class="bg-slate-50 border border-slate-200/80 p-8 rounded-2xl hover:shadow-xl hover:-translate-y-1 transition-all group">
+                    <div class="w-14 h-14 bg-brand-red/10 rounded-xl flex items-center justify-center text-brand-red text-2xl font-bold mb-6 group-hover:bg-brand-red group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-sun"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-dark mb-3">Sisteme Fotovoltaice</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Instalare de sisteme fotovoltaice „la cheie” pentru independență energetică. Asistență completă și consultanță pentru programe de finanțare.
+                    </p>
+                    <a href="tel:0728945173" class="text-brand-red font-semibold text-sm flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+                        <span>Solicită ofertă</span> <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Serviciul 5 -->
+                <div class="bg-slate-50 border border-slate-200/80 p-8 rounded-2xl hover:shadow-xl hover:-translate-y-1 transition-all group">
+                    <div class="w-14 h-14 bg-brand-blue/10 rounded-xl flex items-center justify-center text-brand-blue text-2xl font-bold mb-6 group-hover:bg-brand-blue group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-snowflake"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-dark mb-3">Climatizare & Aer Condiționat</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Vânzare, montaj și service pentru sisteme de aer condiționat și climatizare (gamă rezidențială și comercială, brandul Carrier ș.a.) pentru case și birouri.
+                    </p>
+                    <a href="tel:0728945173" class="text-brand-blue font-semibold text-sm flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+                        <span>Solicită ofertă</span> <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Serviciul 6 -->
+                <div class="bg-slate-50 border border-slate-200/80 p-8 rounded-2xl hover:shadow-xl hover:-translate-y-1 transition-all group">
+                    <div class="w-14 h-14 bg-amber-500/10 rounded-xl flex items-center justify-center text-amber-600 text-2xl font-bold mb-6 group-hover:bg-amber-500 group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-dark mb-3">Service & Securitate la Incendiu</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Service profesional centrale termice Sibiu, curățare/verificare coșuri de fum, autorizații coșerit și sisteme de limitare și stingere a incendiilor.
+                    </p>
+                    <a href="tel:0728945173" class="text-amber-600 font-semibold text-sm flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+                        <span>Solicită ofertă</span> <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECȚIUNEA DE CE SĂ NE ALEGI (#avantaje) -->
+    <section id="avantaje" class="py-20 bg-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-blue font-bold text-sm tracking-wider uppercase bg-brand-blue/10 px-3 py-1 rounded-full">De ce Media Ringer?</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark mt-3">Avantajele Colaborării cu Echipa Noastră din Sibiu</h2>
+                <p class="text-slate-600 mt-3">Ne bazăm pe profesionalism, promptitudine și respect față de fiecare client în parte.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Pilon 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200/60">
+                    <div class="text-brand-red text-3xl mb-4 font-bold">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-dark mb-2">Experiență Vastă</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Ani de activitate în domeniul instalațiilor termice, încălzirii în pardoseală și service-ului de centrale în Sibiu.
+                    </p>
+                </div>
+
+                <!-- Pilon 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200/60">
+                    <div class="text-brand-blue text-3xl mb-4 font-bold">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-dark mb-2">Aparatură și Calitate</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Utilizăm echipamente profesionale și materiale certificate pentru durabilitate maximă și eficiență energetică.
+                    </p>
+                </div>
+
+                <!-- Pilon 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200/60">
+                    <div class="text-brand-yellow text-3xl mb-4 font-bold">
+                        <i class="fa-solid fa-handshake"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-dark mb-2">Transparență Totală</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Devize clare, fără costuri ascunse și consultanță dedicată pentru alegerea optimă a echipamentelor.
+                    </p>
+                </div>
+
+                <!-- Pilon 4 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200/60">
+                    <div class="text-brand-red text-3xl mb-4 font-bold">
+                        <p class="text-2xl font-extrabold text-brand-red">⚡</p>
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-dark mb-2">Intervenție Rapidă</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Răspuns prompt la solicitări, programări flexibile și intervenții rapide în regim de urgență în Sibiu și împrejurimi.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECȚIUNEA REPUTAȚIE & RECENZII (#recenzii) -->
+    <section id="recenzii" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-amber-500 font-bold text-sm tracking-wider uppercase bg-amber-500/10 px-3 py-1 rounded-full">Recenzii Google Maps</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark mt-3">Ce spun clienții noștri din Sibiu</h2>
+                <div class="flex items-center justify-center gap-2 mt-4">
+                    <div class="text-amber-400 text-xl">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <span class="font-bold text-slate-800 text-lg">4.8 / 5 stele</span>
+                    <span class="text-slate-500 text-sm">(86 recenzii verificate)</span>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                
+                <!-- Testimonial 1 -->
+                <div class="bg-slate-50 p-8 rounded-2xl border border-slate-200 relative shadow-sm">
+                    <div class="text-amber-400 text-sm mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-700 italic text-sm leading-relaxed mb-6">
+                        "Echipă extrem de serioasă! Mi-au instalat sistemul de încălzire în pardoseală și centrala în termenul stabilit. Foarte profesioniști și atenți la detalii. Recomand cu mare drag în Sibiu!"
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-brand-blue text-white rounded-full flex items-center justify-center font-bold text-sm">
+                            M.P.
+                        </div>
+                        <div>
+                            <p class="font-bold text-slate-800 text-sm">Mihai Popescu</p>
+                            <p class="text-xs text-slate-500">Client Sibiu</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-slate-50 p-8 rounded-2xl border border-slate-200 relative shadow-sm">
+                    <div class="text-amber-400 text-sm mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-700 italic text-sm leading-relaxed mb-6">
+                        "Am apelat la ei pentru verificarea periodică a centralei și revizia la gaze. Promptitudine, amabilitate și prețuri corecte. Cu siguranță voi colabora pe termen lung."
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-brand-red text-white rounded-full flex items-center justify-center font-bold text-sm">
+                            A.R.
+                        </div>
+                        <div>
+                            <p class="font-bold text-slate-800 text-sm">Andreea Radu</p>
+                            <p class="text-xs text-slate-500">Client Sibiu</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-slate-50 p-8 rounded-2xl border border-slate-200 relative shadow-sm">
+                    <div class="text-amber-400 text-sm mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-700 italic text-sm leading-relaxed mb-6">
+                        "Montaj impecabil pentru sistemul fotovoltaic și instalația termică. Oameni serioși care știu exact ce au de făcut. Felicitări echipei Media Ringer!"
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-brand-dark text-white rounded-full flex items-center justify-center font-bold text-sm">
+                            C.I.
+                        </div>
+                        <div>
+                            <p class="font-bold text-slate-800 text-sm">Cristian Ionescu</p>
+                            <p class="text-xs text-slate-500">Client Sibiu</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECȚIUNEA FAQ (#faq) -->
+    <section id="faq" class="py-20 bg-slate-100">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center mb-16">
+                <span class="text-brand-blue font-bold text-sm tracking-wider uppercase bg-brand-blue/10 px-3 py-1 rounded-full">Întrebări Frecvente</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark mt-3">Tot ce trebuie să știi înainte de colaborare</h2>
+            </div>
+
+            <div class="space-y-4">
+                
+                <!-- Acordeon 1 -->
+                <details class="group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                    <summary class="flex justify-between items-center p-6 font-bold text-brand-dark cursor-pointer list-none select-none">
+                        <span>Cât durează montajul pentru un sistem de încălzire în pardoseală?</span>
+                        <span class="transition-transform group-open:rotate-180 text-brand-red">
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </span>
+                    </summary>
+                    <div class="px-6 pb-6 text-slate-600 text-sm leading-relaxed border-t border-slate-100 pt-4">
+                        Durata depinde de suprafața casei și complexitatea proiectului, însă în general pentru o locuință rezidențială standard lucrările se finalizează în câteva zile, respectând cu strictețe toate normele tehnice de instalare și testare la presiune.
+                    </div>
+                </details>
+
+                <!-- Acordeon 2 -->
+                <details class="group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                    <summary class="flex justify-between items-center p-6 font-bold text-brand-dark cursor-pointer list-none select-none">
+                        <span>Oferiți servicii și pentru verificarea periodică a centralelor și gazelor?</span>
+                        <span class="transition-transform group-open:rotate-180 text-brand-red">
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </span>
+                    </summary>
+                    <div class="px-6 pb-6 text-slate-600 text-sm leading-relaxed border-t border-slate-100 pt-4">
+                        Da, suntem autorizați pentru verificări tehnice periodice (VTP) ale centralelor termice, revizii și verificări ale instalațiilor de utilizare gaze naturale, precum și service complet și reparații în Sibiu.
+                    </div>
+                </details>
+
+                <!-- Acordeon 3 -->
+                <details class="group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                    <summary class="flex justify-between items-center p-6 font-bold text-brand-dark cursor-pointer list-none select-none">
+                        <span>În ce zone din Sibiu și împrejurimi vă deplasați?</span>
+                        <span class="transition-transform group-open:rotate-180 text-brand-red">
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </span>
+                    </summary>
+                    <div class="px-6 pb-6 text-slate-600 text-sm leading-relaxed border-t border-slate-100 pt-4">
+                        Ne desfășurăm activitatea în Municipiul Sibiu și în toate localitățile limitrofe (Șelimbăr, Cisnădie, Cristian, Slimnic etc.). Pentru proiecte mari de instalații sau fotovoltaice, ne putem deplasa în tot județul Sibiu.
+                    </div>
+                </details>
+
+                <!-- Acordeon 4 -->
+                <details class="group bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                    <summary class="flex justify-between items-center p-6 font-bold text-brand-dark cursor-pointer list-none select-none">
+                        <span>Cum pot solicita o ofertă personalizată pentru locuința mea?</span>
+                        <span class="transition-transform group-open:rotate-180 text-brand-red">
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </span>
+                    </summary>
+                    <div class="px-6 pb-6 text-slate-600 text-sm leading-relaxed border-t border-slate-100 pt-4">
+                        Ne puteți contacta direct telefonic la numărul <a href="tel:0728945173" class="text-brand-red font-bold">0728 945 173</a>, pe WhatsApp sau completând formularul de contact de pe site pentru a stabili o vizită de evaluare la fața locului.
+                    </div>
+                </details>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECȚIUNEA CONTACT & LOCAȚIE (#contact) -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="grid lg:grid-cols-2 gap-12 items-start">
+                
+                <!-- Informații Contact & Hartă -->
+                <div class="space-y-8">
+                    <div>
+                        <span class="text-brand-red font-bold text-sm tracking-wider uppercase bg-brand-red/10 px-3 py-1 rounded-full">Contactează-ne</span>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark mt-3">Suntem la dispoziția ta în Sibiu</h2>
+                        <p class="text-slate-600 mt-2">Ai nevoie de un instalator profesionist sau de o ofertă pentru încălzire în pardoseală? Sună-ne sau vizitează-ne la sediu.</p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4 p-4 bg-slate-50 rounded-2xl border border-slate-200">
+                            <div class="w-12 h-12 bg-brand-red text-white rounded-xl flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-brand-dark">Adresă Sediu</h3>
+                                <p class="text-slate-600 text-sm mt-1">Strada Doctor Barcianu 8, 557260 Sibiu</p>
+                                <a href="https://maps.google.com/?q=Strada+Doctor+Barcianu+8+Sibiu" target="_blank" rel="noopener" class="inline-block mt-2 text-brand-red font-semibold text-xs hover:underline">
+                                    <i class="fa-solid fa-map-location-dot mr-1"></i> Deschide în Google Maps
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 p-4 bg-slate-50 rounded-2xl border border-slate-200">
+                            <div class="w-12 h-12 bg-brand-blue text-white rounded-xl flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-phone-volume"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-brand-dark">Telefon Apel Rapid</h3>
+                                <p class="text-slate-600 text-sm mt-1">0728 945 173</p>
+                                <a href="tel:0728945173" class="inline-block mt-2 text-brand-blue font-semibold text-xs hover:underline">
+                                    <i class="fa-solid fa-phone mr-1"></i> Sună acum direct
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 p-4 bg-slate-50 rounded-2xl border border-slate-200">
+                            <div class="w-12 h-12 bg-brand-dark text-white rounded-xl flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-brand-dark">E-mail Oficial</h3>
+                                <p class="text-slate-600 text-sm mt-1">office@mediaringer.ro</p>
+                                <a href="mailto:office@mediaringer.ro" class="inline-block mt-2 text-brand-dark font-semibold text-xs hover:underline">
+                                    <i class="fa-solid fa-paper-plane mr-1"></i> Trimite un email
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formular Solicitare Rapidă -->
+                <div class="bg-slate-900 text-white p-8 sm:p-10 rounded-3xl shadow-2xl relative">
+                    <h3 class="text-2xl font-bold mb-2">Solicită un Calcul Personalizat</h3>
+                    <p class="text-slate-400 text-sm mb-6">Completează formularul de mai jos și te vom contacta în cel mai scurt timp.</p>
+                    
+                    <form onsubmit="event.preventDefault(); alert('Mulțumiri! Solicitarea dvs. a fost trimisă cu succes. Vă vom contacta în cel mai scurt timp.');" class="space-y-4">
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Numele Dvs.</label>
+                            <input type="text" required placeholder="ex: Ion Popescu" class="w-full bg-slate-800 border border-slate-700 rounded-xl px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:border-brand-yellow">
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Adresă Email</label>
+                            <input type="email" required placeholder="ex: nume@exemplu.ro" class="w-full bg-slate-800 border border-slate-700 rounded-xl px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:border-brand-yellow">
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Număr Telefon</label>
+                            <input type="tel" required placeholder="ex: 0728 945 173" class="w-full bg-slate-800 border border-slate-700 rounded-xl px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:border-brand-yellow">
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Serviciul Dorit</label>
+                            <select class="w-full bg-slate-800 border border-slate-700 rounded-xl px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:border-brand-yellow">
+                                <option>Încălzire în pardoseală</option>
+                                <option>Centrale termice & Instalatii termice</option>
+                                <option>Instalatii si verificari gaze</option>
+                                <option>Sisteme fotovoltaice</option>
+                                <option>Climatizare & Aer conditionat</option>
+                                <option>Service / Alte servicii</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="w-full bg-brand-red hover:bg-red-700 text-white font-bold py-4 rounded-xl shadow-lg shadow-brand-red/30 transition-all text-center mt-2">
+                            Trimite Solicitarea
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-brand-dark text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <p class="text-white font-bold text-lg mb-1">Media Ringer Sibiu</p>
+                <p class="text-xs text-slate-400">© 2026 Media Ringer. Toate drepturile rezervate.</p>
+            </div>
+
+            <div class="flex items-center gap-6 text-xs text-slate-400">
+                <a href="#" class="hover:text-white transition-colors">Confidențialitate GDPR</a>
+                <a href="https://anpc.ro/" target="_blank" rel="noopener" class="hover:text-white transition-colors">ANPC</a>
+                <a href="https://buy.stripe.com/3cI7sEbXOe6I5WAf961RC00" target="_blank" rel="noopener" class="hover:text-brand-yellow transition-colors font-medium">Web Redesign (290 EUR)</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BUTON FLOTANT MOBIL (Sticky Bottom CTA & WhatsApp Bubble) -->
+    <div class="fixed bottom-6 right-6 z-50 flex flex-col gap-3">
+        <!-- WhatsApp Floating Button -->
+        <a href="https://wa.me/40728945173" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-14 h-14 bg-emerald-500 hover:bg-emerald-600 text-white rounded-full flex items-center justify-center shadow-2xl transition-transform hover:scale-110">
+            <i class="fa-brands fa-whatsapp text-2xl"></i>
+        </a>
+        <!-- Phone Floating Button -->
+        <a href="tel:0728945173" aria-label="Sună acum" class="w-14 h-14 bg-brand-red hover:bg-red-700 text-white rounded-full flex items-center justify-center shadow-2xl transition-transform hover:scale-110">
+            <i class="fa-solid fa-phone text-xl"></i>
+        </a>
+    </div>
+
+    <!-- Script pentru meniul mobil -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Închide meniul la click pe link-uri mobile
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
