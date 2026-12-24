@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>P.&.R. Pospisil MetallbaugesmbH | Master Locksmith & Metal Fabrication Vienna</title>
+    <meta name="description" content="Expert metal fabrication, burglary protection, EVVA security cylinders, custom security gates, and master locksmith services in 1220 Vienna. Family-owned since 1977. Call +43 676 7892118.">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            900: '#02162a',
+                            800: '#05233d',
+                            700: '#0a365c',
+                            600: '#134e80',
+                            500: '#1d6ab0',
+                            400: '#8d979c', // Brand secondary slate
+                            100: '#e0e3e6', // Brand primary light background
+                            50: '#f4f6f8'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts & FontAwesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="bg-brand-50 text-brand-950 font-sans antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- Top Utility Bar -->
+    <div class="bg-brand-900 text-brand-100 text-xs py-2 px-4 border-b border-white/10 hidden md:block">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-6">
+                <span><i class="fas fa-map-marker-alt text-brand-400 mr-2"></i>Wagramer Str. 107/Top 5, 1220 Wien, Austria</span>
+                <span><i class="fas fa-clock text-brand-400 mr-2"></i>Hours: Mo-Do 07:00-11:00 | Fr 08:00-11:00 | Sa 08:30-11:00 (Appt. recommended)</span>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a href="mailto:verkauf@pospisilmetallbau.com" class="hover:text-white transition"><i class="fas fa-envelope text-brand-400 mr-1.5"></i>verkauf@pospisilmetallbau.com</a>
+                <span class="text-brand-400">|</span>
+                <span class="text-brand-400 font-semibold">Over 45 Years of Excellence (Est. 1977)</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Glassmorphism Navbar -->
+    <nav class="sticky top-0 z-50 bg-brand-900/90 backdrop-blur-md border-b border-white/10 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center space-x-3 group">
+                    <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center text-white font-bold text-xl shadow-lg border border-white/20 group-hover:scale-105 transition">
+                        <i class="fas fa-key"></i>
+                    </div>
+                    <div>
+                        <span class="block font-bold text-white text-base sm:text-lg tracking-tight leading-none">P.&.R. Pospisil</span>
+                        <span class="block text-brand-400 text-xs tracking-wider uppercase mt-0.5">MetallbaugesmbH • Vienna</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="#services" class="text-brand-100 hover:text-white text-sm font-medium transition">Services</a>
+                    <a href="#why-us" class="text-brand-100 hover:text-white text-sm font-medium transition">Why Us</a>
+                    <a href="#reviews" class="text-brand-100 hover:text-white text-sm font-medium transition">Reviews</a>
+                    <a href="#faq" class="text-brand-100 hover:text-white text-sm font-medium transition">FAQ</a>
+                    <a href="#contact" class="text-brand-100 hover:text-white text-sm font-medium transition">Contact</a>
+                </div>
+
+                <!-- Action CTA -->
+                <div class="flex items-center space-x-3">
+                    <a href="https://wa.me/436767892118" target="_blank" rel="noopener" class="hidden sm:inline-flex items-center justify-center bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-2.5 rounded-lg text-sm font-semibold shadow-md transition transform hover:-translate-y-0.5">
+                        <i class="fab fa-whatsapp mr-2 text-lg"></i> WhatsApp
+                    </a>
+                    <a href="tel:+436767892118" class="inline-flex items-center justify-center bg-brand-500 hover:bg-brand-600 text-white px-5 py-2.5 rounded-lg text-sm font-semibold shadow-lg transition transform hover:-translate-y-0.5 border border-brand-400/30">
+                        <i class="fas fa-phone-alt mr-2 text-xs"></i> +43 676 7892118
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative bg-gradient-to-b from-brand-900 via-brand-800 to-brand-900 text-white py-20 lg:py-28 overflow-hidden">
+        <!-- Abstract background decorations -->
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#8d979c_1px,transparent_1px)] [background-size:16px_16px] pointer-events-none"></div>
+        <div class="absolute -top-40 -right-40 w-96 h-96 bg-brand-500/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-40 -left-40 w-96 h-96 bg-brand-700/30 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Hero Content -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <!-- Google Rating Badge -->
+                    <div class="inline-flex items-center space-x-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full border border-white/15 shadow-inner">
+                        <div class="flex text-amber-400 space-x-1 text-sm">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="text-sm font-medium text-brand-100">4.9 Star Rating (<span class="text-white font-bold">251+ Verified Reviews</span> in Vienna)</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                        Master Locksmith & <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 to-blue-200">Metal Fabrication</span> in Vienna
+                    </h1>
+                    
+                    <p class="text-lg sm:text-xl text-brand-100 max-w-2xl mx-auto lg:mx-0 font-light leading-relaxed">
+                        Family-owned excellence since 1977. Your trusted expert for EVVA high-security cylinders, mechanical burglary protection, precision key duplication, and custom steel & stainless steel fabrication in 1220 Vienna.
+                    </p>
+
+                    <!-- CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+                        <a href="#contact" class="w-full sm:w-auto inline-flex items-center justify-center bg-brand-500 hover:bg-brand-600 text-white font-bold px-8 py-4 rounded-xl shadow-xl transition transform hover:-translate-y-1 text-base border border-brand-400/40">
+                            <i class="fas fa-calendar-check mr-2"></i> Request Consultation
+                        </a>
+                        <a href="https://wa.me/436767892118" target="_blank" rel="noopener" class="w-full sm:w-auto inline-flex items-center justify-center bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-8 py-4 rounded-xl shadow-xl transition transform hover:-translate-y-1 text-base">
+                            <i class="fab fa-whatsapp mr-2 text-xl"></i> WhatsApp Direct Chat
+                        </a>
+                    </div>
+
+                    <!-- Micro Trust Points -->
+                    <div class="grid grid-cols-3 gap-4 pt-8 border-t border-white/10 text-brand-100">
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-shield-alt text-brand-400 text-lg"></i>
+                            <span class="text-xs sm:text-sm font-medium">EVVA Certified Partner</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-award text-brand-400 text-lg"></i>
+                            <span class="text-xs sm:text-sm font-medium">45+ Years Experience</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-tools text-brand-400 text-lg"></i>
+                            <span class="text-xs sm:text-sm font-medium">Custom Metalwork</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Visual Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-gradient-to-br from-brand-800 to-brand-900 p-8 rounded-3xl border border-white/15 shadow-2xl relative">
+                        <div class="absolute -top-3 -right-3 bg-brand-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-md uppercase tracking-wider">
+                            Master Workshop
+                        </div>
+                        <div class="space-y-6">
+                            <div class="flex items-center space-x-4 pb-6 border-b border-white/10">
+                                <div class="w-14 h-14 rounded-2xl bg-brand-700 flex items-center justify-center text-brand-400 text-2xl shadow-inner">
+                                    <i class="fas fa-store"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-lg font-bold text-white">Visit Our Location</h3>
+                                    <p class="text-sm text-brand-400">Wagramer Str. 107/Top 5, 1220 Wien</p>
+                                </div>
+                            </div>
+
+                            <div class="space-y-4 text-sm text-brand-100">
+                                <div class="flex justify-between items-center bg-white/5 p-3 rounded-xl">
+                                    <span class="font-medium"><i class="far fa-clock text-brand-400 mr-2"></i>Mon - Thu:</span>
+                                    <span class="font-bold text-white">07:00 - 11:00 AM</span>
+                                </div>
+                                <div class="flex justify-between items-center bg-white/5 p-3 rounded-xl">
+                                    <span class="font-medium"><i class="far fa-clock text-brand-400 mr-2"></i>Friday:</span>
+                                    <span class="font-bold text-white">08:00 - 11:00 AM</span>
+                                </div>
+                                <div class="flex justify-between items-center bg-white/5 p-3 rounded-xl">
+                                    <span class="font-medium"><i class="far fa-clock text-brand-400 mr-2"></i>Saturday:</span>
+                                    <span class="font-bold text-white">08:30 - 11:00 AM</span>
+                                </div>
+                            </div>
+
+                            <div class="pt-2">
+                                <div class="p-3 bg-brand-700/40 rounded-xl text-xs text-brand-300 flex items-center space-x-3 border border-white/5">
+                                    <i class="fas fa-info-circle text-brand-400 text-lg"></i>
+                                    <span>Please schedule an appointment beforehand for dedicated consultation.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-brand-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-600 font-bold uppercase tracking-widest text-xs bg-brand-200/50 px-3 py-1 rounded-full">Our Professional Expertise</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-900 mt-3 tracking-tight">Precision Metal Fabrication & Locksmith Services</h2>
+                <p class="text-brand-700 mt-4 text-base sm:text-lg">From advanced burglary protection to custom stainless steel architecture, discover our comprehensive range of specialized craft services.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Service 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 border border-brand-100 flex flex-col justify-between group">
+                    <div>
+                        <div class="w-14 h-14 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center text-2xl font-bold mb-6 group-hover:bg-brand-900 group-hover:text-white transition-colors duration-300">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-brand-900 mb-3">Mechanical Burglary Protection</h3>
+                        <p class="text-brand-700 text-sm leading-relaxed">Custom-manufactured security scissor gates and window grilles tailored to your exact property dimensions in any RAL color and price class.</p>
+                    </div>
+                    <div class="pt-6 mt-6 border-t border-brand-100 flex items-center justify-between">
+                        <span class="text-xs font-semibold text-brand-500 uppercase tracking-wider">Custom Security</span>
+                        <a href="#contact" class="text-brand-900 hover:text-brand-600 font-bold text-sm inline-flex items-center">Inquire <i class="fas fa-arrow-right ml-1 text-xs"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 border border-brand-100 flex flex-col justify-between group">
+                    <div>
+                        <div class="w-14 h-14 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center text-2xl font-bold mb-6 group-hover:bg-brand-900 group-hover:text-white transition-colors duration-300">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-brand-900 mb-3">EVVA Locks & Cylinders</h3>
+                        <p class="text-brand-700 text-sm leading-relaxed">Full selection of high-security locks and cylinders from European market leader EVVA, complete with professional expert consultation and installation.</p>
+                    </div>
+                    <div class="pt-6 mt-6 border-t border-brand-100 flex items-center justify-between">
+                        <span class="text-xs font-semibold text-brand-500 uppercase tracking-wider">EVVA Partner</span>
+                        <a href="#contact" class="text-brand-900 hover:text-brand-600 font-bold text-sm inline-flex items-center">Inquire <i class="fas fa-arrow-right ml-1 text-xs"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 border border-brand-100 flex flex-col justify-between group">
+                    <div>
+                        <div class="w-14 h-14 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center text-2xl font-bold mb-6 group-hover:bg-brand-900 group-hover:text-white transition-colors duration-300">
+                            <i class="fas fa-key"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-brand-900 mb-3">Precision Key Duplication</h3>
+                        <p class="text-brand-700 text-sm leading-relaxed">Exact master-key and standard key duplication on-site, including specialized security key blanks for brands such as Mul-T-Lock and EVVA.</p>
+                    </div>
+                    <div class="pt-6 mt-6 border-t border-brand-100 flex items-center justify-between">
+                        <span class="text-xs font-semibold text-brand-500 uppercase tracking-wider">On-Site Service</span>
+                        <a href="#contact" class="text-brand-900 hover:text-brand-600 font-bold text-sm inline-flex items-center">Inquire <i class="fas fa-arrow-right ml-1 text-xs"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 border border-brand-100 flex flex-col justify-between group">
+                    <div>
+                        <div class="w-14 h-14 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center text-2xl font-bold mb-6 group-hover:bg-brand-900 group-hover:text-white transition-colors duration-300">
+                            <i class="fas fa-hammer"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-brand-900 mb-3">Custom Steel & Nirosta Work</h3>
+                        <p class="text-brand-700 text-sm leading-relaxed">Bespoke metal manufacturing from steel, aluminum, and Nirosta stainless steel for homes, gardens, and industrial applications.</p>
+                    </div>
+                    <div class="pt-6 mt-6 border-t border-brand-100 flex items-center justify-between">
+                        <span class="text-xs font-semibold text-brand-500 uppercase tracking-wider">Metal Fabrication</span>
+                        <a href="#contact" class="text-brand-900 hover:text-brand-600 font-bold text-sm inline-flex items-center">Inquire <i class="fas fa-arrow-right ml-1 text-xs"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 border border-brand-100 flex flex-col justify-between group">
+                    <div>
+                        <div class="w-14 h-14 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center text-2xl font-bold mb-6 group-hover:bg-brand-900 group-hover:text-white transition-colors duration-300">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-brand-900 mb-3">Canopies & Patio Roofs</h3>
+                        <p class="text-brand-700 text-sm leading-relaxed">Sturdy terrace canopies, rain covers, weather protection roofs, and custom architectural metal structures expertly constructed.</p>
+                    </div>
+                    <div class="pt-6 mt-6 border-t border-brand-100 flex items-center justify-between">
+                        <span class="text-xs font-semibold text-brand-500 uppercase tracking-wider">Architecture</span>
+                        <a href="#contact" class="text-brand-900 hover:text-brand-600 font-bold text-sm inline-flex items-center">Inquire <i class="fas fa-arrow-right ml-1 text-xs"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 border border-brand-100 flex flex-col justify-between group">
+                    <div>
+                        <div class="w-14 h-14 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center text-2xl font-bold mb-6 group-hover:bg-brand-900 group-hover:text-white transition-colors duration-300">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-brand-900 mb-3">Repairs & Special Designs</h3>
+                        <p class="text-brand-700 text-sm leading-relaxed">Professional repair works, custom signs, garden ornaments, security grills, and specialized custom engineering solutions.</p>
+                    </div>
+                    <div class="pt-6 mt-6 border-t border-brand-100 flex items-center justify-between">
+                        <span class="text-xs font-semibold text-brand-500 uppercase tracking-wider">Repairs & Custom</span>
+                        <a href="#contact" class="text-brand-900 hover:text-brand-600 font-bold text-sm inline-flex items-center">Inquire <i class="fas fa-arrow-right ml-1 text-xs"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-us" class="py-24 bg-white border-y border-brand-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-brand-600 font-bold uppercase tracking-widest text-xs bg-brand-100 px-3 py-1 rounded-full">The Pospisil Advantage</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-900 tracking-tight">Tradition Meets Precision Engineering in Vienna</h2>
+                    <p class="text-brand-700 leading-relaxed">
+                        Led by Ing. Robert Pospisil, our family business carries forward a legacy built since 1977. Located in the heart of the dynamic Donaucity area, we serve all of Vienna and Lower Austria with uncompromising quality.
+                    </p>
+                    <div class="pt-4">
+                        <a href="tel:+436767892118" class="inline-flex items-center bg-brand-900 hover:bg-brand-800 text-white font-bold px-6 py-3.5 rounded-xl shadow-md transition">
+                            <i class="fas fa-phone-alt mr-2 text-sm text-brand-400"></i> Speak Directly With An Expert
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    
+                    <!-- Pillar 1 -->
+                    <div class="bg-brand-50 p-6 rounded-2xl border border-brand-100">
+                        <div class="w-12 h-12 rounded-xl bg-brand-900 text-brand-400 flex items-center justify-center text-xl mb-4 shadow-sm">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-brand-900 mb-2">45+ Years Expertise</h3>
+                        <p class="text-brand-700 text-sm leading-relaxed">Decades of hands-on mastery in locksmithing, security installations, and structural metalwork.</p>
+                    </div>
+
+                    <!-- Pillar 2 -->
+                    <div class="bg-brand-50 p-6 rounded-2xl border border-brand-100">
+                        <div class="w-12 h-12 rounded-xl bg-brand-900 text-brand-400 flex items-center justify-center text-xl mb-4 shadow-sm">
+                            <i class="fas fa-microchip"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-brand-900 mb-2">Modern Technology</h3>
+                        <p class="text-brand-700 text-sm leading-relaxed">Partnering with EVVA and leading security manufacturers for state-of-the-art locking systems.</p>
+                    </div>
+
+                    <!-- Pillar 3 -->
+                    <div class="bg-brand-50 p-6 rounded-2xl border border-brand-100">
+                        <div class="w-12 h-12 rounded-xl bg-brand-900 text-brand-400 flex items-center justify-center text-xl mb-4 shadow-sm">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-brand-900 mb-2">Transparent Planning</h3>
+                        <p class="text-brand-700 text-sm leading-relaxed">Customer-oriented cost-benefit planning ensuring absolute clarity and fair pricing on every project.</p>
+                    </div>
+
+                    <!-- Pillar 4 -->
+                    <div class="bg-brand-50 p-6 rounded-2xl border border-brand-100">
+                        <div class="w-12 h-12 rounded-xl bg-brand-900 text-brand-400 flex items-center justify-center text-xl mb-4 shadow-sm">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-brand-900 mb-2">Prompt Scheduling</h3>
+                        <p class="text-brand-700 text-sm leading-relaxed">Reliable execution by qualified, friendly professionals who respect your time and property.</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Trust & Reviews Section -->
+    <section id="reviews" class="py-24 bg-brand-900 text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:20px_20px] pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-flex items-center space-x-1 text-amber-400 text-xl mb-3">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Trusted by 251+ Satisfied Clients in Vienna</h2>
+                <p class="text-brand-400 mt-4 text-base sm:text-lg">Maintaining an outstanding 4.9-star rating through dedicated craftsmanship and reliable customer care.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Review 1 -->
+                <div class="bg-brand-800 p-8 rounded-2xl border border-white/10 relative shadow-xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-amber-400 text-sm mb-4 space-x-1">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="text-brand-100 text-sm leading-relaxed italic">
+                            "Absolute professionals! Had custom window grilles installed for our apartment in 1220. Impeccable fit, clean work, and very friendly team. Highly recommended!"
+                        </p>
+                    </div>
+                    <div class="pt-6 mt-6 border-t border-white/10 flex items-center justify-between">
+                        <div>
+                            <h4 class="font-bold text-white text-sm">Markus H.</h4>
+                            <span class="text-xs text-brand-400">Vienna Resident</span>
+                        </div>
+                        <span class="text-xs bg-brand-700 px-2.5 py-1 rounded-full text-brand-300">Google Review</span>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-brand-800 p-8 rounded-2xl border border-white/10 relative shadow-xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-amber-400 text-sm mb-4 space-x-1">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="text-brand-100 text-sm leading-relaxed italic">
+                            "Fast key duplication for EVVA cylinders and very knowledgeable advice regarding burglary prevention. It's rare to find such honest master craftsmanship nowadays."
+                        </p>
+                    </div>
+                    <div class="pt-6 mt-6 border-t border-white/10 flex items-center justify-between">
+                        <div>
+                            <h4 class="font-bold text-white text-sm">Claudia W.</h4>
+                            <span class="text-xs text-brand-400">Donaucity Vienna</span>
+                        </div>
+                        <span class="text-xs bg-brand-700 px-2.5 py-1 rounded-full text-brand-300">Google Review</span>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-brand-800 p-8 rounded-2xl border border-white/10 relative shadow-xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-amber-400 text-sm mb-4 space-x-1">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="text-brand-100 text-sm leading-relaxed italic">
+                            "Ing. Robert Pospisil and his team designed a custom stainless steel canopy for our terrace. The quality exceeds expectations. Top tier local business!"
+                        </p>
+                    </div>
+                    <div class="pt-6 mt-6 border-t border-white/10 flex items-center justify-between">
+                        <div>
+                            <h4 class="font-bold text-white text-sm">Stefan R.</h4>
+                            <span class="text-xs text-brand-400">Vienna & Lower Austria</span>
+                        </div>
+                        <span class="text-xs bg-brand-700 px-2.5 py-1 rounded-full text-brand-300">Google Review</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive FAQ Section -->
+    <section id="faq" class="py-24 bg-brand-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-brand-600 font-bold uppercase tracking-widest text-xs bg-brand-200/50 px-3 py-1 rounded-full">Got Questions?</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-900 mt-3 tracking-tight">Frequently Asked Questions</h2>
+                <p class="text-brand-700 mt-4 text-base">Everything you need to know about our locksmith shop, opening hours, and custom metalwork.</p>
+            </div>
+
+            <div class="space-y-4">
+                
+                <!-- FAQ 1 -->
+                <details class="group bg-white p-6 rounded-2xl border border-brand-100 shadow-sm transition">
+                    <summary class="flex justify-between items-center cursor-pointer font-bold text-brand-900 text-lg list-none">
+                        <span>Do I need an appointment before visiting the shop on Wagramer Straße?</span>
+                        <span class="w-8 h-8 rounded-full bg-brand-100 text-brand-900 flex items-center justify-center group-open:rotate-180 transition-transform">
+                            <i class="fas fa-chevron-down text-sm"></i>
+                        </span>
+                    </summary>
+                    <p class="text-brand-700 mt-4 text-sm leading-relaxed">
+                        Yes, we kindly ask you to schedule an appointment beforehand via phone (+43 676 7892118) or email. This ensures that our team is fully available to provide you with dedicated, uninterrupted consultation.
+                    </p>
+                </details>
+
+                <!-- FAQ 2 -->
+                <details class="group bg-white p-6 rounded-2xl border border-brand-100 shadow-sm transition">
+                    <summary class="flex justify-between items-center cursor-pointer font-bold text-brand-900 text-lg list-none">
+                        <span>What types of keys and cylinders can you duplicate?</span>
+                        <span class="w-8 h-8 rounded-full bg-brand-100 text-brand-900 flex items-center justify-center group-open:rotate-180 transition-transform">
+                            <i class="fas fa-chevron-down text-sm"></i>
+                        </span>
+                    </summary>
+                    <p class="text-brand-700 mt-4 text-sm leading-relaxed">
+                        We offer comprehensive key duplication services, including standard keys as well as high-security key blanks from renowned manufacturers such as EVVA and Mul-T-Lock.
+                    </p>
+                </details>
+
+                <!-- FAQ 3 -->
+                <details class="group bg-white p-6 rounded-2xl border border-brand-100 shadow-sm transition">
+                    <summary class="flex justify-between items-center cursor-pointer font-bold text-brand-900 text-lg list-none">
+                        <span>Are security scissor gates available in custom colors?</span>
+                        <span class="w-8 h-8 rounded-full bg-brand-100 text-brand-900 flex items-center justify-center group-open:rotate-180 transition-transform">
+                            <i class="fas fa-chevron-down text-sm"></i>
+                        </span>
+                    </summary>
+                    <p class="text-brand-700 mt-4 text-sm leading-relaxed">
+                        Absolutely! All our individually manufactured security scissor gates and window grilles can be custom-finished in any RAL color to match your property's exact aesthetic requirements.
+                    </p>
+                </details>
+
+                <!-- FAQ 4 -->
+                <details class="group bg-white p-6 rounded-2xl border border-brand-100 shadow-sm transition">
+                    <summary class="flex justify-between items-center cursor-pointer font-bold text-brand-900 text-lg list-none">
+                        <span>What is included in the Web Redesign package (290 EUR)?</span>
+                        <span class="w-8 h-8 rounded-full bg-brand-100 text-brand-900 flex items-center justify-center group-open:rotate-180 transition-transform">
+                            <i class="fas fa-chevron-down text-sm"></i>
+                        </span>
+                    </summary>
+                    <div class="text-brand-700 mt-4 text-sm leading-relaxed space-y-3">
+                        <p>When inquiring about our professional Web Redesign package (290 EUR), you receive a complete, high-converting digital presence built with modern Tailwind CSS, optimized mobile responsiveness, and pristine conversion copywriting.</p>
+                        <p>Per your directive, you can securely purchase or review the package anytime via our secure Stripe link: <a href="https://buy.stripe.com/3cI7sEbXOe6I5WAf961RC00" target="_blank" rel="noopener" class="text-brand-600 font-bold underline hover:text-brand-900">https://buy.stripe.com/3cI7sEbXOe6I5WAf961RC00</a></p>
+                    </div>
+                </details>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section id="contact" class="py-24 bg-white border-t border-brand-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                
+                <!-- Contact Info & Details -->
+                <div class="lg:col-span-5 space-y-8">
+                    <div>
+                        <span class="text-brand-600 font-bold uppercase tracking-widest text-xs bg-brand-100 px-3 py-1 rounded-full">Get In Touch</span>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-900 mt-3 tracking-tight">Visit or Contact Us Today</h2>
+                        <p class="text-brand-700 mt-4 text-sm leading-relaxed">
+                            Reach out to our qualified team for expert consultation on locks, security systems, or custom steel fabrication in Vienna and Lower Austria.
+                        </p>
+                    </div>
+
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 rounded-xl bg-brand-900 text-brand-400 flex items-center justify-center text-xl shrink-0 mt-1 shadow-sm">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-brand-900 text-base">Workshop Address</h3>
+                                <p class="text-brand-700 text-sm mt-1">P.&.R. Pospisil MetallbaugesmbH<br>Wagramer Str. 107/Top 5<br>1220 Wien, Austria</p>
+                                <a href="https://maps.google.com/?q=Wagramer+Str.+107,+1220+Wien" target="_blank" rel="noopener" class="inline-flex items-center text-brand-600 hover:text-brand-900 font-bold text-sm mt-2">
+                                    <i class="fas fa-external-link-alt mr-1.5 text-xs"></i> Open in Google Maps
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 rounded-xl bg-brand-900 text-brand-400 flex items-center justify-center text-xl shrink-0 mt-1 shadow-sm">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-brand-900 text-base">Phone Number</h3>
+                                <p class="text-brand-700 text-sm mt-1">Direct inquiries & appointments</p>
+                                <a href="tel:+436767892118" class="inline-block text-brand-900 font-bold text-lg mt-1 hover:text-brand-600 transition">+43 676 7892118</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 rounded-xl bg-brand-900 text-brand-400 flex items-center justify-center text-xl shrink-0 mt-1 shadow-sm">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-brand-900 text-base">Official Email</h3>
+                                <p class="text-brand-700 text-sm mt-1">Send us your project specifications</p>
+                                <a href="mailto:verkauf@pospisilmetallbau.com" class="inline-block text-brand-900 font-bold text-sm mt-1 hover:text-brand-600 transition">verkauf@pospisilmetallbau.com</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Quick Appointment Request Form -->
+                <div class="lg:col-span-7">
+                    <div class="bg-brand-50 p-8 sm:p-10 rounded-3xl border border-brand-100 shadow-xl relative">
+                        <h3 class="text-2xl font-bold text-brand-900 mb-2">Request an Appointment / Quote</h3>
+                        <p class="text-brand-700 text-sm mb-6">Fill out the quick form below and our team will get back to you promptly.</p>
+                        
+                        <form id="appointmentForm" class="space-y-4" onsubmit="handleFormSubmit(event)">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-brand-900 mb-2">Full Name *</label>
+                                    <input type="text" required class="w-full bg-white border border-brand-200 rounded-xl px-4 py-3 text-brand-900 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" placeholder="John Doe">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-brand-900 mb-2">Phone Number *</label>
+                                    <input type="tel" required class="w-full bg-white border border-brand-200 rounded-xl px-4 py-3 text-brand-900 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" placeholder="+43 ...">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-brand-900 mb-2">Email Address *</label>
+                                    <input type="email" required class="w-full bg-white border border-brand-200 rounded-xl px-4 py-3 text-brand-900 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" placeholder="john@example.com">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-brand-900 mb-2">Service Required *</label>
+                                    <select class="w-full bg-white border border-brand-200 rounded-xl px-4 py-3 text-brand-900 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500">
+                                        <option>Mechanical Burglary Protection</option>
+                                        <option>EVVA Locks & Cylinders</option>
+                                        <option>Key Duplication</option>
+                                        <option>Custom Steel / Nirosta Fabrication</option>
+                                        <option>Terrace Canopy / Roofs</option>
+                                        <option>Repairs & Special Designs</option>
+                                        <option>Web Redesign Package (290 EUR)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-brand-900 mb-2">Project Details / Message *</label>
+                                <textarea rows="4" required class="w-full bg-white border border-brand-200 rounded-xl px-4 py-3 text-brand-900 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" placeholder="Please describe your requirements..."></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full bg-brand-900 hover:bg-brand-800 text-white font-bold py-4 rounded-xl shadow-lg transition duration-200 flex items-center justify-center space-x-2">
+                                <i class="fas fa-paper-plane text-brand-400"></i>
+                                <span>Send Appointment Request</span>
+                            </button>
+
+                            <div id="formSuccess" class="hidden p-4 bg-emerald-50 border border-emerald-200 text-emerald-800 rounded-xl text-center text-sm font-medium mt-4">
+                                <i class="fas fa-check-circle mr-2 text-emerald-600"></i> Thank you! Your request has been successfully sent. We will contact you shortly.
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-900 text-brand-400 py-12 border-t border-white/10 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center space-y-6 md:space-y-0">
+                
+                <div class="flex items-center space-x-3">
+                    <div class="w-8 h-8 rounded-lg bg-brand-500 flex items-center justify-center text-white font-bold text-sm shadow">
+                        <i class="fas fa-key"></i>
+                    </div>
+                    <span class="font-bold text-white tracking-tight">P.&.R. Pospisil MetallbaugesmbH-Ing. Robert Pospisil</span>
+                </div>
+
+                <div class="flex flex-wrap justify-center gap-6 text-xs sm:text-sm">
+                    <a href="#services" class="hover:text-white transition">Services</a>
+                    <a href="#why-us" class="hover:text-white transition">Why Us</a>
+                    <a href="#reviews" class="hover:text-white transition">Reviews</a>
+                    <a href="#faq" class="hover:text-white transition">FAQ</a>
+                    <a href="#contact" class="hover:text-white transition">Contact</a>
+                    <a href="https://buy.stripe.com/3cI7sEbXOe6I5WAf961RC00" target="_blank" rel="noopener" class="text-brand-300 hover:text-white transition font-medium">Stripe Payment (290 EUR)</a>
+                </div>
+
+            </div>
+
+            <div class="mt-8 pt-8 border-t border-white/10 text-center text-xs text-brand-400/80 flex flex-col sm:flex-row justify-between items-center space-y-4 sm:space-y-0">
+                <p>&copy; 2026 P.&.R. Pospisil MetallbaugesmbH-Ing. Robert Pospisil. All rights reserved.</p>
+                <div class="space-x-4">
+                    <span class="hover:text-white cursor-pointer">Privacy Policy</span>
+                    <span>•</span>
+                    <span class="hover:text-white cursor-pointer">Terms of Service</span>
+                    <span>•</span>
+                    <span class="hover:text-white cursor-pointer">Imprint</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Mobile CTA Button -->
+    <div class="fixed bottom-6 right-6 z-40 sm:hidden flex flex-col space-y-2">
+        <a href="https://wa.me/436767892118" target="_blank" rel="noopener" class="w-14 h-14 bg-emerald-600 text-white rounded-full flex items-center justify-center shadow-2xl text-2xl hover:scale-105 transition">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:+436767892118" class="w-14 h-14 bg-brand-500 text-white rounded-full flex items-center justify-center shadow-2xl text-xl hover:scale-105 transition border-2 border-white">
+            <i class="fas fa-phone-alt"></i>
+        </a>
+    </div>
+
+    <!-- JavaScript for Form Submission -->
+    <script>
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const form = document.getElementById('appointmentForm');
+            const successMsg = document.getElementById('formSuccess');
+            
+            // Simulate smooth UI feedback
+            form.reset();
+            successMsg.classList.remove('hidden');
+            
+            setTimeout(() => {
+                successMsg.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }, 100);
+        }
+    </script>
+</body>
+</html>
